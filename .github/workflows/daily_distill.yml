@@ -1,0 +1,72 @@
+name: Daily Distill Feed & Pages Deploy
+
+on:
+  schedule:
+    # 00:15 UTC = 05:45 AM Sri Lanka Standard Time (SLST, UTC+5:30) every day
+    - cron: '15 0 * * *'
+  push:
+    branches: [ main ]
+    paths:
+      - 'index.html'
+      - 'manifest.json'
+      - 'newsfeed.py'
+      - 'categories.json'
+      - '.github/workflows/daily_distill.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch fresh Sri Lanka & Global Distill stories (SLST)
+        env:
+          TZ: Asia/Colombo
+        run: |
+          python newsfeed.py --force
+
+      - name: Commit updated feed cache to main
+        run: |
+          git config user.name "distill-bot"
+          git config user.email "distill-bot@users.noreply.github.com"
+          git add feed_cache.json feed_cache.js
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(feed): daily 05:45 SLST edition update [skip ci]"
+            git push
+          fi
+
+      - name: Prepare clean static site bundle
+        run: |
+          mkdir -p _site
+          cp index.html manifest.json feed_cache.json feed_cache.js _site/
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '_site'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

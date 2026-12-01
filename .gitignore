@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+birthdays.json
+birthday_guardian.py
+test_birthday_guardian.py
+register_scheduled_tasks.ps1
+state.json
+_site/

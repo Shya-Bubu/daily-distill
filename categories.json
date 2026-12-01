@@ -1,0 +1,126 @@
+{
+  "site_title": "Distill",
+  "site_subtitle": "Personal technical, research, and Sri Lanka ecosystem reader",
+  "hermes_notes": "Add or edit categories here anytime (directly or via Hermes gisele-sync). Each category supports reddit_subs, arxiv_cats, rss_urls, google_news_queries, and match_keywords.",
+  "muted_keywords": [
+    "celebrity",
+    "horoscope",
+    "gossip",
+    "cricket live score",
+    "betting",
+    "casino"
+  ],
+  "categories": [
+    {
+      "id": "sri-lanka",
+      "title": "Sri Lanka: Tech, Industry & Policy",
+      "short_title": "Sri Lanka",
+      "description": "Local engineering companies (WSO2, Sysco LABS, LSEG, Zone24x7, Vega, CodeGen), digital economy policy, TRCSL, PUCSL/CEB energy grid, and R&D.",
+      "enabled": true,
+      "max_items": 14,
+      "rss_urls": [
+        {
+          "url": "https://www.readme.lk/feed/",
+          "label": "ReadMe LK",
+          "filter_keywords": []
+        }
+      ],
+      "google_news_queries": [
+        {
+          "query": "(site:economynext.com OR site:ft.lk) AND (tech OR digital OR power OR solar OR CEB OR telecom OR AI OR engineering OR export OR policy) when:7d",
+          "label": "EconomyNext / Daily FT"
+        },
+        {
+          "query": "(\"Sri Lanka\") AND (WSO2 OR \"Sysco LABS\" OR Zone24x7 OR \"Vega Innovations\" OR CodeGen OR LSEG OR SLASSCOM) when:7d",
+          "label": "LK Engineering Cos"
+        },
+        {
+          "query": "(\"Sri Lanka\") AND (\"Digital Economy\" OR TRCSL OR PUCSL OR \"Ceylon Electricity Board\" OR \"renewable energy\" OR AI OR \"University of Peradeniya\") when:7d",
+          "label": "LK Policy & Grid"
+        }
+      ],
+      "reddit_subs": [],
+      "arxiv_cats": [],
+      "match_keywords": ["sri lanka", "colombo", "peradeniya", "wso2", "ceb", "trcsl"]
+    },
+    {
+      "id": "ai-agents",
+      "title": "AI, ML & Autonomous Agents",
+      "short_title": "AI & Agents",
+      "description": "Frontier and local LLMs, quantization, inference compilers, multimodal architectures, and machine learning research.",
+      "enabled": true,
+      "max_items": 14,
+      "reddit_subs": [
+        { "sub": "LocalLLaMA", "min_score": 18 },
+        { "sub": "MachineLearning", "min_score": 12 }
+      ],
+      "arxiv_cats": [
+        { "cat": "cs.AI", "max_results": 10 },
+        { "cat": "cs.LG", "max_results": 8 }
+      ],
+      "rss_urls": [],
+      "google_news_queries": [],
+      "match_keywords": [
+        "llm", "gpt", "claude", "gemini", "qwen", "llama", "deepseek", "transformer",
+        "quantiz", "inference", "npu", "agent", "neural", "machine learning", "compiler"
+      ]
+    },
+    {
+      "id": "dsp-comms",
+      "title": "Signal Processing, RF & Comms",
+      "short_title": "DSP & Comms",
+      "description": "DSP algorithms, spectral analysis, EEG/biomedical signals, wireless communications, antennas, and electromagnetics.",
+      "enabled": true,
+      "max_items": 12,
+      "reddit_subs": [
+        { "sub": "DSP", "min_score": 2 },
+        { "sub": "RTLSDR", "min_score": 8 }
+      ],
+      "arxiv_cats": [
+        { "cat": "eess.SP", "max_results": 12 }
+      ],
+      "rss_urls": [],
+      "google_news_queries": [],
+      "match_keywords": [
+        "dsp", "fft", "kalman", "filter", "spectral", "radar", "sdr", "rf", "ofdm",
+        "modulation", "antenna", "waveguide", "eeg", "bci", "biomedical", "acoustic"
+      ]
+    },
+    {
+      "id": "embedded-control",
+      "title": "Embedded, Silicon & Control",
+      "short_title": "Embedded & Control",
+      "description": "FPGA/RTL, RISC-V, Edge-AI silicon, microcontrollers, PCB hardware, robotics, control systems, and electrical machines.",
+      "enabled": true,
+      "max_items": 12,
+      "reddit_subs": [
+        { "sub": "FPGA", "min_score": 3 },
+        { "sub": "electronics", "min_score": 10 },
+        { "sub": "ControlTheory", "min_score": 2 }
+      ],
+      "arxiv_cats": [
+        { "cat": "eess.SY", "max_results": 8 }
+      ],
+      "rss_urls": [],
+      "google_news_queries": [],
+      "match_keywords": [
+        "fpga", "verilog", "risc-v", "asic", "stm32", "esp32", "pcb", "kicad", "mosfet",
+        "inverter", "motor", "control system", "pid", "state-space", "robotics", "firmware"
+      ]
+    },
+    {
+      "id": "systems-pulse",
+      "title": "Systems & Engineering Essays",
+      "short_title": "Systems",
+      "description": "High-signal Hacker News engineering deep-dives, C++/Rust/Python performance, operating systems, and architecture.",
+      "enabled": true,
+      "max_items": 12,
+      "include_hacker_news": true,
+      "reddit_subs": [],
+      "arxiv_cats": [],
+      "rss_urls": [],
+      "google_news_queries": [],
+      "match_keywords": []
+    }
+  ]
+}

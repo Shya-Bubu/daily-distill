@@ -1,0 +1,9 @@
+{
+  "name": "Shya Distill Reader",
+  "short_name": "Distill",
+  "description": "Personal technical, research, and Sri Lanka ecosystem reader",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#0f2e3d"
+}

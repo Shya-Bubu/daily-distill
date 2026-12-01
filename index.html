@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#101720" id="meta-theme-color" />
+  <link rel="manifest" href="manifest.json" />
+  <title>Distill | Personal Reader</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('shya_distill_theme');
+        var theme = (saved === 'light' || saved === 'dark') ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    /* Authentic Distill.pub Design Tokens (Light Paper & QA-Verified Dark Obsidian) */
+    :root,
+    html[data-theme="light"] {
+      --bg-page: #ffffff;
+      --bg-appendix: #f7f8fa;
+      --bg-sheet: #ffffff;
+      --bg-masthead: #0f2e3d;
+      --text-masthead: rgba(255, 255, 255, 0.92);
+      --text-masthead-muted: rgba(255, 255, 255, 0.68);
+      --border-masthead: rgba(0, 0, 0, 0.12);
+
+      --ink-title: rgba(0, 0, 0, 0.86);
+      --ink-body: rgba(0, 0, 0, 0.66);
+      --ink-muted: rgba(0, 0, 0, 0.48);
+      --ink-faint: rgba(0, 0, 0, 0.34);
+
+      --link-accent: #004276;
+      --link-hover: #0066b2;
+      --rule-hairline: rgba(0, 0, 0, 0.10);
+      --rule-strong: rgba(0, 0, 0, 0.20);
+      --btn-bg: rgba(0, 0, 0, 0.035);
+      --btn-bg-hover: rgba(0, 66, 118, 0.09);
+      --btn-border: rgba(0, 0, 0, 0.14);
+      --overlay-bg: rgba(15, 23, 32, 0.45);
+    }
+
+    html[data-theme="dark"] {
+      --bg-page: #0d1117;
+      --bg-appendix: #090d12;
+      --bg-sheet: #131922;
+      --bg-masthead: #101720;
+      --text-masthead: #e6edf3;
+      --text-masthead-muted: #94a3b8;
+      --border-masthead: #1e2734;
+
+      --ink-title: #e6edf3;
+      --ink-body: #9ca8b8;
+      --ink-muted: #707e91;
+      --ink-faint: #505d70;
+
+      --link-accent: #6cb6ff;
+      --link-hover: #96ccff;
+      --rule-hairline: #1d2532;
+      --rule-strong: #2d384a;
+      --btn-bg: #141b25;
+      --btn-bg-hover: #1c2635;
+      --btn-border: #283344;
+      --overlay-bg: rgba(0, 0, 0, 0.68);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background: var(--bg-page);
+      color: var(--ink-title);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg-page);
+      color: var(--ink-title);
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* Distill Top Masthead */
+    .d-masthead {
+      background: var(--bg-masthead);
+      border-bottom: 1px solid var(--border-masthead);
+      height: 54px;
+      display: flex;
+      align-items: center;
+    }
+
+    .d-container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .d-masthead-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .d-wordmark {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+      font-size: 21px;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      color: var(--text-masthead);
+    }
+
+    .d-masthead-actions {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13.5px;
+      color: var(--text-masthead-muted);
+    }
+
+    .d-nav-btn {
+      color: var(--text-masthead-muted);
+      padding: 6px 2px;
+      transition: color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .d-nav-btn:hover {
+      color: var(--text-masthead);
+    }
+
+    /* Sticky Category Filter Strip (Optimized for Pixel 7 thumb horizontal scroll) */
+    .d-filter-bar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--bg-page);
+      border-bottom: 1px solid var(--rule-hairline);
+    }
+
+    .d-filter-list {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      padding: 12px 0;
+    }
+
+    .d-filter-list::-webkit-scrollbar {
+      display: none;
+    }
+
+    .d-tab {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      padding-bottom: 4px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .d-tab:hover {
+      color: var(--ink-title);
+    }
+
+    .d-tab[aria-selected="true"] {
+      color: var(--ink-title);
+      font-weight: 600;
+      border-bottom-color: var(--link-accent);
+    }
+
+    .d-tab-count {
+      font-size: 12px;
+      color: var(--ink-faint);
+      margin-left: 4px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Main Editorial Content */
+    main {
+      flex: 1;
+      padding: 36px 0 56px;
+    }
+
+    .d-category-section {
+      padding: 28px 0 34px;
+      border-bottom: 1px solid var(--rule-strong);
+      display: grid;
+      grid-template-columns: 230px minmax(0, 1fr);
+      gap: 44px;
+      align-items: start;
+    }
+
+    .d-category-section:first-child {
+      padding-top: 4px;
+    }
+
+    .d-category-section:last-child {
+      border-bottom: none;
+    }
+
+    .d-category-aside {
+      position: sticky;
+      top: 62px;
+    }
+
+    .d-category-title {
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1.32;
+      letter-spacing: -0.01em;
+      color: var(--ink-title);
+      margin-bottom: 8px;
+    }
+
+    .d-category-desc {
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+    }
+
+    .d-mark-cat-btn {
+      font-size: 12px;
+      color: var(--ink-muted);
+      border-bottom: 1px dotted var(--rule-strong);
+      padding-bottom: 1px;
+    }
+
+    .d-mark-cat-btn:hover {
+      color: var(--link-accent);
+      border-bottom-color: var(--link-accent);
+    }
+
+    /* Article List */
+    .d-article-list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .d-article {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule-hairline);
+      transition: opacity 0.16s ease, transform 0.16s ease;
+    }
+
+    .d-article:first-child {
+      padding-top: 0;
+    }
+
+    .d-article:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .d-article.sinking {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+
+    .d-article-title {
+      font-size: 18.5px;
+      font-weight: 600;
+      line-height: 1.38;
+      letter-spacing: -0.012em;
+      color: var(--ink-title);
+      display: inline-block;
+      margin-bottom: 6px;
+      overflow-wrap: anywhere;
+    }
+
+    .d-article-title:hover {
+      color: var(--link-hover);
+    }
+
+    .d-article-summary {
+      font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+      font-size: 15.2px;
+      line-height: 1.62;
+      color: var(--ink-body);
+      margin-bottom: 11px;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .d-article-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .d-meta-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
+    .d-source {
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .d-discuss-link {
+      color: var(--link-accent);
+    }
+
+    .d-discuss-link:hover {
+      text-decoration: underline;
+    }
+
+    .d-read-btn {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      background: var(--btn-bg);
+      border: 1px solid var(--btn-border);
+      border-radius: 3px;
+      padding: 5px 11px;
+      min-height: 30px;
+      white-space: nowrap;
+      transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .d-read-btn:hover {
+      background: var(--btn-bg-hover);
+      color: var(--ink-title);
+      border-color: var(--link-accent);
+    }
+
+    .d-empty-cat {
+      font-size: 14px;
+      color: var(--ink-muted);
+      font-style: italic;
+      padding: 6px 0;
+    }
+
+    /* Lowest Point: Distill Appendix Style Read Archive */
+    .d-appendix {
+      background: var(--bg-appendix);
+      border-top: 1px solid var(--rule-strong);
+      padding: 34px 0 64px;
+      font-size: 14px;
+    }
+
+    .d-appendix-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--rule-hairline);
+      margin-bottom: 14px;
+    }
+
+    .d-appendix-title {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+
+    .d-appendix-controls {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .d-appendix-controls button:hover {
+      color: var(--ink-title);
+      text-decoration: underline;
+    }
+
+    .d-read-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--rule-hairline);
+      opacity: 0.64;
+    }
+
+    .d-read-row:hover {
+      opacity: 0.92;
+    }
+
+    .d-read-title {
+      font-size: 14.5px;
+      color: var(--ink-body);
+      text-decoration: line-through;
+      text-decoration-color: var(--ink-faint);
+    }
+
+    .d-read-cat {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-left: 8px;
+      display: inline-block;
+    }
+
+    .d-undo-btn {
+      font-size: 12px;
+      color: var(--link-accent);
+      white-space: nowrap;
+      padding: 4px 6px;
+    }
+
+    /* Category Drawer Modal */
+    .d-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: var(--overlay-bg);
+      z-index: 50;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .d-modal-backdrop.open {
+      display: flex;
+    }
+
+    .d-modal {
+      width: 100%;
+      max-width: 480px;
+      max-height: 88vh;
+      overflow-y: auto;
+      background: var(--bg-sheet);
+      border: 1px solid var(--rule-strong);
+      border-radius: 4px;
+      padding: 24px;
+    }
+
+    .d-modal h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .d-modal p.sub {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
+    }
+
+    .d-field {
+      margin-bottom: 14px;
+    }
+
+    .d-field label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-body);
+      margin-bottom: 5px;
+    }
+
+    .d-field input {
+      width: 100%;
+      padding: 9px 11px;
+      font-size: 14px;
+      background: var(--bg-page);
+      color: var(--ink-title);
+      border: 1px solid var(--btn-border);
+      border-radius: 3px;
+    }
+
+    .d-field input:focus {
+      outline: none;
+      border-color: var(--link-accent);
+    }
+
+    .d-modal-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--rule-hairline);
+    }
+
+    .d-primary-btn {
+      background: var(--link-accent);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 15px;
+      border-radius: 3px;
+    }
+
+    html[data-theme="dark"] .d-primary-btn {
+      color: #090d12;
+    }
+
+    .d-chip-list {
+      margin-top: 18px;
+      border-top: 1px solid var(--rule-hairline);
+      padding-top: 14px;
+    }
+
+    .d-chip-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 0;
+      font-size: 13.5px;
+      border-bottom: 1px solid var(--rule-hairline);
+    }
+
+    /* Mobile Layout (Tuned for Google Pixel 7: 412px viewport) */
+    @media (max-width: 859px) {
+      .d-container {
+        padding: 0 18px;
+      }
+
+      .d-masthead {
+        height: 50px;
+      }
+
+      .d-wordmark {
+        font-size: 19px;
+      }
+
+      .d-masthead-actions {
+        gap: 14px;
+        font-size: 13px;
+      }
+
+      main {
+        padding: 20px 0 42px;
+      }
+
+      .d-category-section {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+        padding: 22px 0 28px;
+      }
+
+      .d-category-aside {
+        position: static;
+        padding-bottom: 10px;
+        border-bottom: 1px solid var(--rule-hairline);
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+      }
+
+      .d-mark-cat-btn {
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+
+      .d-category-title {
+        font-size: 17px;
+        margin-bottom: 2px;
+      }
+
+      .d-category-desc {
+        font-size: 12.5px;
+        margin-bottom: 2px;
+      }
+
+      .d-article {
+        padding: 18px 0;
+      }
+
+      .d-article-title {
+        font-size: 17px;
+        line-height: 1.4;
+      }
+
+      .d-article-summary {
+        font-size: 14.5px;
+        line-height: 1.58;
+      }
+
+      .d-read-btn {
+        min-height: 40px;
+        padding: 8px 15px;
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="d-masthead">
+    <div class="d-container d-masthead-inner">
+      <a href="#" class="d-wordmark" id="site-title">Distill</a>
+      <div class="d-masthead-actions">
+        <button type="button" class="d-nav-btn" id="btn-open-cats">+ Category</button>
+        <span id="unread-summary" style="font-variant-numeric: tabular-nums;">0 unread</span>
+        <button type="button" class="d-nav-btn" id="btn-theme" aria-label="Toggle Light and Dark Theme">Light</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="d-filter-bar" aria-label="Categories">
+    <div class="d-container">
+      <div class="d-filter-list" id="category-tabs" role="tablist"></div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="d-container" id="articles-root"></div>
+  </main>
+
+  <footer class="d-appendix" id="read-appendix">
+    <div class="d-container">
+      <div class="d-appendix-header">
+        <span class="d-appendix-title" id="read-heading">Read (0)</span>
+        <div class="d-appendix-controls">
+          <button type="button" id="btn-toggle-read">Hide</button>
+          <button type="button" id="btn-clear-read">Clear read history</button>
+        </div>
+      </div>
+      <div id="read-list"></div>
+    </div>
+  </footer>
+
+  <!-- Minimal Customize / Add Category Modal -->
+  <div class="d-modal-backdrop" id="cat-modal" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+    <div class="d-modal">
+      <h2 id="modal-heading">Categories</h2>
+      <p class="sub">Add any topic you enjoy. Custom categories fetch live stories immediately and can also be synced to Hermes.</p>
+
+      <form id="add-cat-form">
+        <div class="d-field">
+          <label for="cat-name">Category Title</label>
+          <input id="cat-name" type="text" placeholder="e.g. Formula 1, Biomedical EEG, Startups LK" required />
+        </div>
+        <div class="d-field">
+          <label for="cat-query">Keywords (comma-separated)</label>
+          <input id="cat-query" type="text" placeholder="e.g. Formula 1, Ferrari, Hamilton" required />
+        </div>
+        <div class="d-field">
+          <label for="cat-sub">Optional Subreddit</label>
+          <input id="cat-sub" type="text" placeholder="e.g. formula1 (optional)" />
+        </div>
+        <div class="d-modal-actions">
+          <button type="button" class="d-read-btn" id="btn-close-cats">Close</button>
+          <div style="display:flex; gap:8px;">
+            <button type="button" class="d-read-btn" id="btn-copy-hermes" title="Copy command for Hermes WhatsApp sync">Copy for Hermes</button>
+            <button type="submit" class="d-primary-btn" id="btn-save-cat">Add Category</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="d-chip-list" id="manage-cat-list"></div>
+    </div>
+  </div>
+
+  <script src="feed_cache.js"></script>
+  <script>
+    (function () {
+      var READ_KEY = 'shya_distill_read_v1';
+      var CUSTOM_CATS_KEY = 'shya_distill_custom_cats_v1';
+      var HIDDEN_CATS_KEY = 'shya_distill_hidden_cats_v1';
+      var THEME_KEY = 'shya_distill_theme';
+
+      var state = {
+        feed: window.__DISTILL_FEED__ || { categories: [] },
+        readMap: loadJson(READ_KEY, {}),
+        customCats: loadJson(CUSTOM_CATS_KEY, []),
+        hiddenCats: loadJson(HIDDEN_CATS_KEY, {}),
+        activeTab: 'all',
+        showReadList: true
+      };
+
+      function loadJson(key, fallback) {
+        try {
+          var raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function saveJson(key, val) {
+        try {
+          localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {}
+      }
+
+      function esc(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function applyThemeUI() {
+        var cur = document.documentElement.getAttribute('data-theme') || 'dark';
+        var btn = document.getElementById('btn-theme');
+        var meta = document.getElementById('meta-theme-color');
+        btn.textContent = cur === 'dark' ? 'Light theme' : 'Dark theme';
+        if (meta) meta.setAttribute('content', cur === 'dark' ? '#101720' : '#0f2e3d');
+      }
+
+      document.getElementById('btn-theme').addEventListener('click', function () {
+        var cur = document.documentElement.getAttribute('data-theme') || 'dark';
+        var next = cur === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+        applyThemeUI();
+      });
+
+      function allMergedCategories() {
+        var base = (state.feed.categories || []).slice();
+        var existingIds = {};
+        base.forEach(function (c) { existingIds[c.id] = true; });
+        state.customCats.forEach(function (cc) {
+          if (!existingIds[cc.id]) base.push(cc);
+        });
+        return base.filter(function (c) { return !state.hiddenCats[c.id]; });
+      }
+
+      function markRead(item, catTitle, articleEl) {
+        if (articleEl) {
+          articleEl.classList.add('sinking');
+          setTimeout(function () {
+            state.readMap[item.id] = {
+              id: item.id,
+              title: item.title,
+              url: item.url,
+              source_label: item.source_label,
+              catTitle: catTitle,
+              ts: Date.now()
+            };
+            saveJson(READ_KEY, state.readMap);
+            renderAll();
+          }, 150);
+        } else {
+          state.readMap[item.id] = {
+            id: item.id,
+            title: item.title,
+            url: item.url,
+            source_label: item.source_label,
+            catTitle: catTitle,
+            ts: Date.now()
+          };
+          saveJson(READ_KEY, state.readMap);
+        }
+      }
+
+      function unmarkRead(id) {
+        delete state.readMap[id];
+        saveJson(READ_KEY, state.readMap);
+        renderAll();
+      }
+
+      function renderTabs(cats) {
+        var tabsEl = document.getElementById('category-tabs');
+        var totalUnread = 0;
+        cats.forEach(function (c) {
+          (c.items || []).forEach(function (it) {
+            if (!state.readMap[it.id]) totalUnread++;
+          });
+        });
+        document.getElementById('unread-summary').textContent = totalUnread + ' unread';
+
+        var html = '<button type="button" role="tab" class="d-tab" data-tab="all" aria-selected="' +
+          (state.activeTab === 'all') + '">All<span class="d-tab-count">' + totalUnread + '</span></button>';
+
+        cats.forEach(function (c) {
+          var unreadCount = (c.items || []).filter(function (it) { return !state.readMap[it.id]; }).length;
+          var shortTab = c.short_title || c.title.split(':')[0];
+          html += '<button type="button" role="tab" class="d-tab" data-tab="' + esc(c.id) + '" aria-selected="' +
+            (state.activeTab === c.id) + '">' + esc(shortTab) + '<span class="d-tab-count">' + unreadCount + '</span></button>';
+        });
+
+        tabsEl.innerHTML = html;
+        Array.prototype.forEach.call(tabsEl.querySelectorAll('.d-tab'), function (btn) {
+          btn.addEventListener('click', function () {
+            state.activeTab = btn.getAttribute('data-tab') || 'all';
+            renderAll();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        });
+      }
+
+      function renderMain(cats) {
+        var root = document.getElementById('articles-root');
+        var visibleCats = state.activeTab === 'all'
+          ? cats
+          : cats.filter(function (c) { return c.id === state.activeTab; });
+
+        if (!visibleCats.length) {
+          root.innerHTML = '<p class="d-empty-cat">No active categories selected.</p>';
+          return;
+        }
+
+        var out = '';
+        visibleCats.forEach(function (cat) {
+          var unreadItems = (cat.items || []).filter(function (it) { return !state.readMap[it.id]; });
+          out += '<section class="d-category-section" data-cat-sec="' + esc(cat.id) + '">';
+          out += '<aside class="d-category-aside">';
+          out += '<h2 class="d-category-title">' + esc(cat.title) + '</h2>';
+          if (cat.description) {
+            out += '<p class="d-category-desc">' + esc(cat.description) + '</p>';
+          }
+          if (unreadItems.length > 0) {
+            out += '<button type="button" class="d-mark-cat-btn" data-clear-cat="' + esc(cat.id) + '">Mark section read (' + unreadItems.length + ')</button>';
+          }
+          out += '</aside>';
+
+          out += '<div class="d-article-list">';
+          if (unreadItems.length === 0) {
+            out += '<p class="d-empty-cat">All caught up in this category.</p>';
+          } else {
+            unreadItems.forEach(function (it) {
+              out += '<article class="d-article" data-item-id="' + esc(it.id) + '">';
+              out += '<h3><a class="d-article-title" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.title) + '</a></h3>';
+              if (it.summary) {
+                out += '<p class="d-article-summary">' + esc(it.summary) + '</p>';
+              }
+              out += '<div class="d-article-meta">';
+              out += '<div class="d-meta-left">';
+              out += '<span class="d-source">' + esc(it.source_label || '') + '</span>';
+              if (it.discussion_url) {
+                out += '<a class="d-discuss-link" href="' + esc(it.discussion_url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.discussion_label || 'Discussion') + '</a>';
+              }
+              out += '</div>';
+              out += '<button type="button" class="d-read-btn" data-mark-id="' + esc(it.id) + '" data-cat-id="' + esc(cat.id) + '">Mark read</button>';
+              out += '</div>';
+              out += '</article>';
+            });
+          }
+          out += '</div></section>';
+        });
+
+        root.innerHTML = out;
+
+        // Bind Mark Read buttons
+        var itemLookup = {};
+        var catTitleLookup = {};
+        cats.forEach(function (c) {
+          catTitleLookup[c.id] = c.title;
+          (c.items || []).forEach(function (it) { itemLookup[it.id] = it; });
+        });
+
+        Array.prototype.forEach.call(root.querySelectorAll('[data-mark-id]'), function (btn) {
+          btn.addEventListener('click', function () {
+            var id = btn.getAttribute('data-mark-id');
+            var cid = btn.getAttribute('data-cat-id');
+            var artEl = btn.closest('.d-article');
+            if (itemLookup[id]) markRead(itemLookup[id], catTitleLookup[cid] || '', artEl);
+          });
+        });
+
+        Array.prototype.forEach.call(root.querySelectorAll('[data-clear-cat]'), function (btn) {
+          btn.addEventListener('click', function () {
+            var cid = btn.getAttribute('data-clear-cat');
+            var target = cats.find(function (c) { return c.id === cid; });
+            if (!target) return;
+            (target.items || []).forEach(function (it) {
+              if (!state.readMap[it.id]) markRead(it, target.title, null);
+            });
+            renderAll();
+          });
+        });
+      }
+
+      function renderReadAppendix(cats) {
+        // Also ensure any read items present in current feed get metadata hydrated
+        cats.forEach(function (c) {
+          (c.items || []).forEach(function (it) {
+            if (state.readMap[it.id] && !state.readMap[it.id].title) {
+              state.readMap[it.id].title = it.title;
+              state.readMap[it.id].url = it.url;
+              state.readMap[it.id].catTitle = c.title;
+            }
+          });
+        });
+
+        var readEntries = Object.keys(state.readMap)
+          .map(function (k) { return state.readMap[k]; })
+          .filter(function (x) { return x && x.title; })
+          .sort(function (a, b) { return (b.ts || 0) - (a.ts || 0); });
+
+        document.getElementById('read-heading').textContent = 'Read (' + readEntries.length + ')';
+        var listEl = document.getElementById('read-list');
+        var toggleBtn = document.getElementById('btn-toggle-read');
+        toggleBtn.textContent = state.showReadList ? 'Hide' : 'Show';
+
+        if (!state.showReadList) {
+          listEl.innerHTML = '';
+          return;
+        }
+
+        if (readEntries.length === 0) {
+          listEl.innerHTML = '<p class="d-empty-cat">Items you mark as read sink down here out of your way.</p>';
+          return;
+        }
+
+        var html = '';
+        readEntries.slice(0, 80).forEach(function (r) {
+          html += '<div class="d-read-row">';
+          html += '<div><a class="d-read-title" href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer">' + esc(r.title) + '</a>';
+          if (r.catTitle) html += '<span class="d-read-cat">' + esc(r.catTitle) + '</span>';
+          html += '</div>';
+          html += '<button type="button" class="d-undo-btn" data-undo-id="' + esc(r.id) + '">Restore</button>';
+          html += '</div>';
+        });
+        listEl.innerHTML = html;
+
+        Array.prototype.forEach.call(listEl.querySelectorAll('[data-undo-id]'), function (btn) {
+          btn.addEventListener('click', function () {
+            unmarkRead(btn.getAttribute('data-undo-id'));
+          });
+        });
+      }
+
+      function renderManageModal() {
+        var list = document.getElementById('manage-cat-list');
+        var base = (state.feed.categories || []).concat(
+          state.customCats.filter(function (cc) {
+            return !(state.feed.categories || []).some(function (b) { return b.id === cc.id; });
+          })
+        );
+        var html = '';
+        base.forEach(function (c) {
+          var hidden = !!state.hiddenCats[c.id];
+          var isCustom = state.customCats.some(function (cc) { return cc.id === c.id; });
+          html += '<div class="d-chip-row">';
+          html += '<span style="' + (hidden ? 'opacity:0.45;text-decoration:line-through;' : '') + '">' + esc(c.title) + '</span>';
+          html += '<div style="display:flex;gap:10px;">';
+          html += '<button type="button" class="d-undo-btn" data-toggle-cat="' + esc(c.id) + '">' + (hidden ? 'Show' : 'Hide') + '</button>';
+          if (isCustom) {
+            html += '<button type="button" class="d-undo-btn" style="color:#f87171;" data-del-cat="' + esc(c.id) + '">Remove</button>';
+          }
+          html += '</div></div>';
+        });
+        list.innerHTML = html;
+
+        Array.prototype.forEach.call(list.querySelectorAll('[data-toggle-cat]'), function (b) {
+          b.addEventListener('click', function () {
+            var id = b.getAttribute('data-toggle-cat');
+            if (state.hiddenCats[id]) delete state.hiddenCats[id]; else state.hiddenCats[id] = true;
+            saveJson(HIDDEN_CATS_KEY, state.hiddenCats);
+            renderAll();
+            renderManageModal();
+          });
+        });
+
+        Array.prototype.forEach.call(list.querySelectorAll('[data-del-cat]'), function (b) {
+          b.addEventListener('click', function () {
+            var id = b.getAttribute('data-del-cat');
+            state.customCats = state.customCats.filter(function (x) { return x.id !== id; });
+            saveJson(CUSTOM_CATS_KEY, state.customCats);
+            if (state.activeTab === id) state.activeTab = 'all';
+            renderAll();
+            renderManageModal();
+          });
+        });
+      }
+
+      function renderAll() {
+        applyThemeUI();
+        var cats = allMergedCategories();
+        if (state.activeTab !== 'all' && !cats.some(function (c) { return c.id === state.activeTab; })) {
+          state.activeTab = 'all';
+        }
+        renderTabs(cats);
+        renderMain(cats);
+        renderReadAppendix(cats);
+      }
+
+      // Footer buttons
+      document.getElementById('btn-toggle-read').addEventListener('click', function () {
+        state.showReadList = !state.showReadList;
+        renderAll();
+      });
+
+      document.getElementById('btn-clear-read').addEventListener('click', function () {
+        state.readMap = {};
+        saveJson(READ_KEY, state.readMap);
+        renderAll();
+      });
+
+      // Modal controls & Live Category Creation
+      var modal = document.getElementById('cat-modal');
+      document.getElementById('btn-open-cats').addEventListener('click', function () {
+        renderManageModal();
+        modal.classList.add('open');
+      });
+      document.getElementById('btn-close-cats').addEventListener('click', function () {
+        modal.classList.remove('open');
+      });
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) modal.classList.remove('open');
+      });
+
+      document.getElementById('btn-copy-hermes').addEventListener('click', function () {
+        var name = document.getElementById('cat-name').value.trim() || 'New Topic';
+        var query = document.getElementById('cat-query').value.trim() || name;
+        var sub = document.getElementById('cat-sub').value.trim();
+        var msg = 'Hermes newsletter update: add category "' + name + '" with keywords [' + query + ']' +
+          (sub ? ' and subreddit r/' + sub.replace(/^r\//, '') : '');
+        if (navigator.clipboard) navigator.clipboard.writeText(msg);
+        var btn = document.getElementById('btn-copy-hermes');
+        btn.textContent = 'Copied!';
+        setTimeout(function () { btn.textContent = 'Copy for Hermes'; }, 1800);
+      });
+
+      function fetchClientStoriesForCustomCat(catObj) {
+        var q = encodeURIComponent(catObj.query || catObj.title);
+        return fetch('https://hn.algolia.com/api/v1/search_by_date?tags=story&numericFilters=points>5&hitsPerPage=10&query=' + q)
+          .then(function (r) { return r.json(); })
+          .then(function (d) {
+            var items = (d.hits || []).map(function (h) {
+              var u = h.url || ('https://news.ycombinator.com/item?id=' + h.objectID);
+              var dom = 'news.ycombinator.com';
+              try { dom = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {}
+              return {
+                id: 'custom-hn-' + h.objectID,
+                title: String(h.title || '').replace(/\u2014|\u2013/g, '-'),
+                url: u,
+                discussion_url: 'https://news.ycombinator.com/item?id=' + h.objectID,
+                discussion_label: 'HN (' + (h.num_comments || 0) + ')',
+                source_label: dom,
+                summary: ''
+              };
+            }).filter(function (x) { return x.title; });
+            catObj.items = items;
+            saveJson(CUSTOM_CATS_KEY, state.customCats);
+            renderAll();
+          }).catch(function () {});
+      }
+
+      document.getElementById('add-cat-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var title = document.getElementById('cat-name').value.trim();
+        var query = document.getElementById('cat-query').value.trim() || title;
+        var sub = document.getElementById('cat-sub').value.trim();
+        if (!title) return;
+        var btn = document.getElementById('btn-save-cat');
+        btn.textContent = 'Adding...';
+
+        // Try local Python server endpoint first; fallback gracefully on static GitHub Pages / Vercel
+        fetch('/api/add-category', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ title: title, query: query, subreddit: sub })
+        }).then(function (r) {
+          if (!r.ok) throw new Error('static_host');
+          return r.json();
+        }).then(function (res) {
+          if (res && res.feed) state.feed = res.feed;
+          btn.textContent = 'Add Category';
+          e.target.reset();
+          modal.classList.remove('open');
+          renderAll();
+        }).catch(function () {
+          var slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || ('cat-' + Date.now());
+          var newCat = {
+            id: slug,
+            title: title,
+            description: 'Custom category: ' + query,
+            query: query,
+            items: []
+          };
+          state.customCats = state.customCats.filter(function (c) { return c.id !== slug; }).concat([newCat]);
+          saveJson(CUSTOM_CATS_KEY, state.customCats);
+          state.activeTab = slug;
+          btn.textContent = 'Add Category';
+          e.target.reset();
+          modal.classList.remove('open');
+          renderAll();
+          fetchClientStoriesForCustomCat(newCat);
+        });
+      });
+
+      // Also check fresh feed_cache.json on hosted pages so browser doesn't hold stale JS cache
+      fetch('feed_cache.json?t=' + Math.floor(Date.now() / 300000), { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (fresh) {
+          if (fresh && fresh.categories) {
+            state.feed = fresh;
+            renderAll();
+          }
+        }).catch(function () {});
+
+      // Refresh any saved custom categories on load
+      state.customCats.forEach(function (cc) {
+        fetchClientStoriesForCustomCat(cc);
+      });
+
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
