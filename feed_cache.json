@@ -1,10 +1,10 @@
 {
   "site_title": "Distill",
   "site_subtitle": "Personal technical, research, and Sri Lanka ecosystem reader",
-  "fetched_at_iso": "2026-12-01T07:54:16.011424+05:30",
-  "fetched_at_slst": "2026-12-01 07:54:16 SLST",
-  "fetch_duration_seconds": 8.61,
-  "wire_kb": 308.9,
+  "fetched_at_iso": "2026-12-01T07:55:49.797211+05:30",
+  "fetched_at_slst": "2026-12-01 07:55:49 SLST",
+  "fetch_duration_seconds": 9.04,
+  "wire_kb": 322.5,
   "total_items": 64,
   "categories": [
     {
@@ -14,6 +14,28 @@
       "description": "Local engineering companies (WSO2, Sysco LABS, LSEG, Zone24x7, Vega, CodeGen), digital economy policy, TRCSL, PUCSL/CEB energy grid, and R&D.",
       "items": [
         {
+          "id": "sri-lanka-5926ae16dc47",
+          "title": "AI-Driven Cyberattacks Push Global Cybersecurity Industry Beyond Capacity",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTm9wSHg2aVZsUG5HbFAzRENOLW0yamlVNkpMb2hGUms0SnFtZGZINk1ZQmlPSjVHUEIwdzVOa0QtV1RtNk1WNmxrS1hmOVBnbHZaMXYwQkJYQU9OYUo2UmZ0VlNrM3ZDZHc5LU1BWHlnYTVHVF9CMDZ5S0ROdkFsWVFGZXZnQndHTkZyVm5GRjJvdm9ZSFRDWU9EVnJOZw?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Sri Lanka Guardian",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 156.69
+        },
+        {
+          "id": "sri-lanka-febbefe1b607",
+          "title": "AI Mathematics Breakthroughs Raise New Threat to Global Internet Security",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd2hWaHZfdnBUREJENm1NV3k1UVlJNWUwSVZhT09EWmIweWMtdXZsOGxKU3RIVEVGUlVZRkR6cWZVaXliWS12ZmRyNHczdmlJdng1bDIzSllaYkI3dFpyendMNWh2cjRIYThHWGprZDFxOEhwTGZILTZOQXJfLTQ4Q29SVWd6NjVNbUhwRzBENk1IMXNaQm9DS0JUeklGQQ?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Sri Lanka Guardian",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 143.87
+        },
+        {
           "id": "sri-lanka-c418d268a8d1",
           "title": "SLASSCOM Xcellerate Hackathon champions next generation of university innovators",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPczlaUFlrUUJiQmUxU1dPVElaeThibnZrWTVkYjVzVmQ0OTVocGdIZndpQTJsQmJTWEw4T1JOQmZSN0JMb0wxRm9LckhxUmVZN09TaDZJMTlzSndTTThPZHVBcERRMDRZeERhbEtDZHBiSE0yTzg1b2NIbmdZQ241cUdSdlFCRlVyWU53TnMzQzZCMHhhVXQzQ05reWNlTTFjdWQxVXN6OEtMRUc4eW50dVQtdHFYc3o1TlIwUDBkbmxKdmtPNTJPRkZB?oc=5",
@@ -22,18 +44,7 @@
           "source_label": "Ceylon Daily News",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 143.5
-        },
-        {
-          "id": "sri-lanka-848d49cf8686",
-          "title": "Sri Lanka : Public Services Largely Unaffected by Trade Unions Action",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeVZUOXpuRWg4aGVqVmxiS1ZTdkpwaHlzb1hudkNjUmpCWVhvajRxMk01eWs5d0JnUEZzTmY3ZzR2a1NtMHNfOFpTVWM1cXhOaTVqTDRBcjZDLXh1Y0oyX2Y4X18tYVl2bFZQTXNRcVZ6cXdFU0pZMkswYlkyaWgxYnhXMzViWVN6dzNOUWU0SkplZ04tdFF6Yw?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "DD News",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 121.47
+          "rank_score": 143.42
         },
         {
           "id": "sri-lanka-324e05ededaf",
@@ -44,7 +55,18 @@
           "source_label": "Fibre2Fashion",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 115.18
+          "rank_score": 117.15
+        },
+        {
+          "id": "sri-lanka-f9012551e266",
+          "title": "Sri Lanka’s Looming Power Crisis Are We Heading Back into Darkness? - Daily Mirror",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSU9SbjJxbWJFaWh5ekFCYUQwTVZwMzduaW1PdWNfMW5KblkycEd3ZXdHMldpOXcxR0liY1Zaemw3aWNkelQxVGpMbGFBOXNPb0QtZkNpTnZmMExQbVlaZk9UUHNaZDhLMXpKa1BOeWFUTkhXamdmUG9LNEdaaklUMVR5cW5pdmhuQnpkdFZvUUZQLVEwRU5DcFlmRkJjSDdxa0UtZmlXZ24zcnRjQkhha3N0ejRWZ1B6?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Sri Lanka",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 116.7
         },
         {
           "id": "sri-lanka-062023c343f4",
@@ -55,7 +77,7 @@
           "source_label": "Magzter",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 113.27
+          "rank_score": 113.75
         },
         {
           "id": "sri-lanka-3ae8a91acccd",
@@ -66,7 +88,7 @@
           "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 113.19
+          "rank_score": 113.16
         },
         {
           "id": "sri-lanka-abac6bc8837e",
@@ -77,18 +99,18 @@
           "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 107.59
+          "rank_score": 107.57
         },
         {
-          "id": "sri-lanka-214b0e21a85b",
-          "title": "Sri Lanka Tourism Promotion Bureau and Aleph Strengthen Partnership to Drive Sri Lanka's Tourism Growth Through Google's Digital Power",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSnRUaFBpbktDSWVsaW8xTzA2VEtndFFpb2l1SUdDUGZ3UXRHVlJtS2NfU25wY0lfSTJlbWt1bjhmZm1oVy1aZUZTYnk2WnlnZVMzb2F5YXVNcW9xSHdlUWl5S0RxaXFBNTZHVTM2NkhOY3kxUFpvc3l6amFKNHcxSVNvTEMwTWVPcEU4dmVfZ1p3UjZnN0VoYnVCZUZkOHd3QXJHRmpEX295UFI3UlFFRHpsMjVQa0pmNEdxWXhBaUthUXIyOWZnWHFZVzJiUEc4Sm1kcS14TzJKZUJMbGZXa0VsQy1ieFJ3UGZILXAxdWtLTU1odTB6cmln?oc=5",
+          "id": "sri-lanka-89894c072470",
+          "title": "Sri Lanka faces risk of power cuts and tariff hikes during 2027 dry season, experts warn",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUnFuYkxUVGVramVVdnVTcFpxcHRnM1ozZmNaMmN5cFBsQTVPZ25WZ0psSkNYcXhHVTg3eGN4QXNCcmI4NXFzT0tTTjdfZHppNEExdmpCS1V6V3VRUU4xb2lBU2pfZ2Jqd1hDQlZXWnVWd195RVdEa19FM3R2amJURFktcVNhb1FRS0RvNngyV2wwUHptQ192SHRuZ1RQWXZwWkg1WGptcW9IUXRfX2M5R3YxczRLbjdxRE0xeVo5cnlUWTQ?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
-          "source_label": "Newswire",
+          "source_label": "Hiru News",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 105.91
+          "rank_score": 107.31
         },
         {
           "id": "sri-lanka-be28c4d8f195",
@@ -99,7 +121,7 @@
           "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 100.73
+          "rank_score": 100.71
         },
         {
           "id": "sri-lanka-123c85283213",
@@ -110,29 +132,7 @@
           "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 99.82
-        },
-        {
-          "id": "sri-lanka-e4d19b6bb895",
-          "title": "Sri Lanka targets 89 pct debt-to-GDP ratio this year after S&P, Fitch upgrades",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZlYyQWZ6S0t5bjBMVmlPV1RuYUplQnhWUmRzYXdTV3JCdThzSDllRjVhUUwtQ1dnb1pyQ0szR1lUWXZNUFc5cTRlckV6NUdwQzJjc2Z3QXhlQ0lfbTBWOGhwcXY1WERkWHgxTF82ZEpRQmwtTWdGTl83MjNDR3VmS1JEempFY0VzdS13YUdLTVRDNmI2aXVwTVlsaXJyUXUyUGY4QWpqMWd4Qjl6?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "EconomyNext",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 91.92
-        },
-        {
-          "id": "sri-lanka-79657473dfa4",
-          "title": "World Bank Group launches first Sri Lankan rupee financing facility",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNEJQWHgybW1renJfc3pXbWVyNnY1ZTQ0SjJiNkdrZHN2dTFrRV9PdXA0dXJtWXZtY2VMZGxKbUZEUWo3N0ZNbDJSRDF6MWJQcnJ4eDV2LWQ5VldUM055ZEgyMFN5ZjBaaFFneldVWXd5NS16MWwxMnVmTnE5X0h6YW44SjlaTXA1aWtDUXQxQQ?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Island.lk",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 89.54
+          "rank_score": 99.81
         },
         {
           "id": "sri-lanka-a89e1add785a",
@@ -143,18 +143,18 @@
           "source_label": "Island.lk",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 88.86
+          "rank_score": 94.85
         },
         {
-          "id": "sri-lanka-1cb798423dda",
-          "title": "New era for 42-year-old Galadari Hotel",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMFpLVWpZY1FkOC1rQktQTVYwQVdxeXc0R0JYRUhadUxRd2pJQ2ZiUUdZY0FjM05QNVoyS1htLWMwLTlrZF9ZdWF4NGF0NHQ5U1NHWXFDWkVsQ1FIYjlIVTRhdXFQaUdNM1NjLVJTa29rVGx1RlN6TDJZWVlPT2sxVE1FZmw1Wmx5Smd0TF9GS2xrMVR3bjZQVUZHZGNJU1BT?oc=5",
+          "id": "sri-lanka-e4d19b6bb895",
+          "title": "Sri Lanka targets 89 pct debt-to-GDP ratio this year after S&P, Fitch upgrades",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZlYyQWZ6S0t5bjBMVmlPV1RuYUplQnhWUmRzYXdTV3JCdThzSDllRjVhUUwtQ1dnb1pyQ0szR1lUWXZNUFc5cTRlckV6NUdwQzJjc2Z3QXhlQ0lfbTBWOGhwcXY1WERkWHgxTF82ZEpRQmwtTWdGTl83MjNDR3VmS1JEempFY0VzdS13YUdLTVRDNmI2aXVwTVlsaXJyUXUyUGY4QWpqMWd4Qjl6?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
-          "source_label": "The Sunday Times, Sri Lanka",
+          "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 86.35
+          "rank_score": 91.91
         },
         {
           "id": "sri-lanka-d2b09d996500",
@@ -165,7 +165,7 @@
           "source_label": "Newswire",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 84.11
+          "rank_score": 84.61
         }
       ]
     },
@@ -185,7 +185,7 @@
           "source_label": "crowdgpt.net",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 421.27
+          "rank_score": 421.03
         },
         {
           "id": "reddit-LocalLLaMA-1y9l7my",
@@ -197,7 +197,7 @@
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
           "summary": "so i finally upgraded from my m1 pro with 16gb. thought about it for way too long. i was locked in on 48gb because a decent model fits in there and that's all i need right last minute i went 64gb anyway, felt very smart about it and the people in...",
-          "rank_score": 409.1
+          "rank_score": 408.64
         },
         {
           "id": "reddit-LocalLLaMA-1y9l5he",
@@ -209,7 +209,7 @@
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
           "summary": "So my work involves putting guardrails on models to ensure academic integrity and a recent area of research has been adversarial images. This is image is trained against qwen to activate neurons that make the model more likely to let the student...",
-          "rank_score": 392.02
+          "rank_score": 391.58
         },
         {
           "id": "hn-50699217",
@@ -221,7 +221,7 @@
           "source_label": "weights-as-code.pages.dev",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 376.41
+          "rank_score": 376.22
         },
         {
           "id": "reddit-LocalLLaMA-1y9n12i",
@@ -233,7 +233,7 @@
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
           "summary": "[](reddit.com would love to do more than just say thanks. I'm thinking of two ways right now: 1. A harness that records all prompts, tool calls, diffs, responses, etc. Each code change being committed at that moment behind the scenes (along with...",
-          "rank_score": 354.7
+          "rank_score": 354.23
         },
         {
           "id": "hn-50702171",
@@ -245,7 +245,7 @@
           "source_label": "newsletter.maartengrootendorst.com",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 334.02
+          "rank_score": 333.8
         },
         {
           "id": "hn-50707490",
@@ -257,7 +257,7 @@
           "source_label": "bel.belfortlabs.com",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 332.8
+          "rank_score": 332.4
         },
         {
           "id": "reddit-LocalLLaMA-1y9nkj3",
@@ -269,7 +269,7 @@
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
           "summary": "I've been paying more attention to how LLMs are being ranked, since I'm the author of ai-leaderboard.dev so I want to highlight some issues in the famous Artificial Analysis (AA) ranking. This is not an attempt to downplay AA's role in...",
-          "rank_score": 332.45
+          "rank_score": 331.98
         },
         {
           "id": "reddit-LocalLLaMA-1y9m1qe",
@@ -281,7 +281,7 @@
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
           "summary": "**gemma-4-31B-it-uncensored-heretic-v2:** Safetensors: huggingface.co GGUFs: huggingface.co **Scarlett-Opus-Uncensored-Heretic-Native-MTP-Preserved:** Safetensors: huggingface.co GGUFs: huggingface.co...",
-          "rank_score": 301.32
+          "rank_score": 300.95
         },
         {
           "id": "reddit-MachineLearning-1y90cix",
@@ -293,7 +293,7 @@
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "I opened a thread about upcoming results at AAAI '27. Wishing you all the best, guys.",
-          "rank_score": 268.07
+          "rank_score": 267.97
         },
         {
           "id": "reddit-MachineLearning-1y8ks0w",
@@ -305,7 +305,7 @@
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "x.com I gave Claude, GPT and Gemini one rule: build a chess engine whose position evaluation is a neural network, but no training, no fitting, no auto-tuning. They had to write every weight themselves, as code, then play test games and iterate....",
-          "rank_score": 258.97
+          "rank_score": 258.91
         },
         {
           "id": "reddit-MachineLearning-1y9h20n",
@@ -317,7 +317,7 @@
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "Abstract: It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training...",
-          "rank_score": 244.31
+          "rank_score": 244.11
         },
         {
           "id": "reddit-MachineLearning-1y9iiq0",
@@ -329,7 +329,7 @@
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "Hey everyone, I’ve been thinking about picking up AI Engineering: Building Applications with Foundation Models by Chip Huyen, and I’d love to get some honest feedback from people who have actually read it. Since it came out at the end of 2024, my...",
-          "rank_score": 238.49
+          "rank_score": 238.27
         },
         {
           "id": "reddit-MachineLearning-1y926y5",
@@ -341,7 +341,7 @@
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "In february there was a boom in autoresearch like karpathy's auto loops and other open source loops coming on github. But lately seems like the hype has ended. Does anybody still use those agentic loops in their daily workflows. If no, then why...",
-          "rank_score": 197.03
+          "rank_score": 196.95
         }
       ]
     },
@@ -361,7 +361,7 @@
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
           "summary": "Setup: CarLinkit UHD + RTLSDR V4 + FiiO KB1 keyboard + modified SDR++. Finally, while driving, I can tune the radio to specific bands with a single click, and use the keyboard to fine-tune the frequency without having to tap on the screen. My...",
-          "rank_score": 266.38
+          "rank_score": 266.23
         },
         {
           "id": "reddit-RTLSDR-1y9jxwv",
@@ -373,7 +373,7 @@
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
           "summary": "Hello everyone, I found the rtl-sdr V4 dongle being sold on a local shop so I wanted to get it but unfortunately the kit with dipole antennas is sold out so idk what antenna to get. Here are the antennas the shop has: pajenicko.cz Should I get...",
-          "rank_score": 202.74
+          "rank_score": 202.54
         },
         {
           "id": "reddit-RTLSDR-1y8qwlp",
@@ -385,7 +385,7 @@
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
           "summary": "github.com",
-          "rank_score": 158.27
+          "rank_score": 158.23
         },
         {
           "id": "reddit-RTLSDR-1y8flpz",
@@ -397,7 +397,7 @@
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
           "summary": "I've been building Skydial, a web app for listening to the public KiwiSDR receivers around the world: lmnop.games Pick a dot on the globe (800+ receivers) and you get a live 3D waterfall. Tap a ridge and it tunes to that station in the right...",
-          "rank_score": 153.71
+          "rank_score": 153.68
         },
         {
           "id": "reddit-RTLSDR-1y7hc7b",
@@ -409,7 +409,7 @@
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
           "summary": "kucu.io",
-          "rank_score": 137.98
+          "rank_score": 137.96
         },
         {
           "id": "reddit-DSP-1y7y61k",
@@ -421,7 +421,7 @@
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "I have seen some video of a very interesting explanation of how Ukraine attacked the Crimea bridge. And it was talking to some very advanced DSP stuff. Is that Ukraine tech or they’re getting help from somewhere?",
-          "rank_score": 129.06
+          "rank_score": 129.04
         },
         {
           "id": "reddit-DSP-1y5k4or",
@@ -433,7 +433,7 @@
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "Hi community, I might have to move soon, so I'm trying to downsize on my textbook collections. Which of these would be best to keep as good reference for years to come? Should I just keep all of them, or one or two? I would appreciate your...",
-          "rank_score": 124.9
+          "rank_score": 124.89
         },
         {
           "id": "reddit-DSP-1y3pqor",
@@ -445,7 +445,7 @@
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "Hello all, I was recently hired as a Radar Signal Processing Engineer. During onboarding, I was working on MIMO, linear algebra, field issues, light data science. Our team just got reorganized, and the roles were split up. Each person is now...",
-          "rank_score": 115.08
+          "rank_score": 115.07
         },
         {
           "id": "reddit-DSP-1y5rdvn",
@@ -457,7 +457,7 @@
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "Hello everyone, I recently finished my semester with Signals and Systems, and looking at my end semester exam it doesn't seem likely I'll be getting good marks in that. Next semester we have DSP which according to our professors is amongst the...",
-          "rank_score": 109.93
+          "rank_score": 109.92
         },
         {
           "id": "reddit-DSP-1y4nt1e",
@@ -472,18 +472,6 @@
           "rank_score": 107.1
         },
         {
-          "id": "arxiv-eess-SP-arxiv.org",
-          "title": "Time-Domain Rate-Invariant Comb Decimators by Cascading the Euler-Frobenius Polynomial",
-          "url": "https://arxiv.org/abs/arxiv.org",
-          "discussion_url": "https://arxiv.org/pdf/arxiv.org",
-          "discussion_label": "PDF",
-          "source_kind": "arxiv",
-          "source_label": "arXiv:eess.SP (Ealwan Lee)",
-          "category_id": "dsp-comms",
-          "summary": "The pass-band droop of an Nth-order comb (CIC) decimator depends on the decimation factor M, and so do the closed-form coefficients of its low-rate droop compensator. A recent derating method removes this dependency to first order with a symmetric...",
-          "rank_score": 93.3
-        },
-        {
           "id": "reddit-RTLSDR-1y93wf1",
           "title": "High z Antenna guide/help",
           "url": "https://www.reddit.com/r/RTLSDR/comments/1y93wf1/high_z_antenna_guidehelp/",
@@ -493,7 +481,19 @@
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
           "summary": "I'm looking to receive up to 30 MHz on my RSPB2 Pro, but I'm new to SDR and a bit confused about the best setup. I have a limited space - about the size of an outdoor garage for my SDR room. Should I build an antenna or buy one? Also, would it be...",
-          "rank_score": 130.3
+          "rank_score": 130.24
+        },
+        {
+          "id": "reddit-RTLSDR-1y6z28w",
+          "title": "Questions regarding PlutoSDR clone",
+          "url": "https://www.reddit.com/r/RTLSDR/comments/1y6z28w/questions_regarding_plutosdr_clone/",
+          "discussion_url": "",
+          "discussion_label": "20 comments",
+          "source_kind": "reddit",
+          "source_label": "r/RTLSDR",
+          "category_id": "dsp-comms",
+          "summary": "So I recently thought of extending the capabilities of my existing RTL-SDR a bit, and I found this PlutoSDR clone from opensourcesdrlab. Is there anything I should note or know before buying it? It comes with a small whip, and I also have the...",
+          "rank_score": 129.25
         }
       ]
     },
@@ -513,7 +513,7 @@
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "",
-          "rank_score": 198.6
+          "rank_score": 198.56
         },
         {
           "id": "reddit-FPGA-1y9grec",
@@ -525,7 +525,7 @@
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "Hey! I've been working on this project for quite a long time, and I've finally made a major update to my 8-bit ALP (Arithmetic Logic Processor) written entirely in Verilog. This is a significantly improved version compared to my previous builds....",
-          "rank_score": 178.08
+          "rank_score": 177.94
         },
         {
           "id": "reddit-FPGA-1y97wyj",
@@ -537,7 +537,31 @@
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "I recently worked on a few projects for extremely high volume data processing and compression work. It involved a couple FPGAs that each had dedicated DDR and then a CPU to support at the top level. I believe there are multiple FPGA development...",
-          "rank_score": 169.11
+          "rank_score": 169.03
+        },
+        {
+          "id": "reddit-ControlTheory-1y5c95e",
+          "title": "Lyapunov stability and PID control, explained visually (free study slides)",
+          "url": "https://www.reddit.com/gallery/1y5c95e",
+          "discussion_url": "https://www.reddit.com/r/ControlTheory/comments/1y5c95e/lyapunov_stability_and_pid_control_explained/",
+          "discussion_label": "7 comments",
+          "source_kind": "reddit",
+          "source_label": "r/ControlTheory",
+          "category_id": "embedded-control",
+          "summary": "I've been studying Lyapunov stability and PID control through the animated videos of **Prof. Giordano Scarciotti** (Imperial College London, YouTube channel *Prof Gio*), and put together two slide decks for my own study: * **Lyapunov stability...",
+          "rank_score": 167.08
+        },
+        {
+          "id": "reddit-ControlTheory-1y79g6t",
+          "title": "What’s your main motivation to study control theory?",
+          "url": "https://www.reddit.com/r/ControlTheory/comments/1y79g6t/whats_your_main_motivation_to_study_control_theory/",
+          "discussion_url": "",
+          "discussion_label": "32 comments",
+          "source_kind": "reddit",
+          "source_label": "r/ControlTheory",
+          "category_id": "embedded-control",
+          "summary": "I’m looking for a source of motivation myself. What do you plan to do with this skill? Why control theory? Why not machine learning or robotics or something?",
+          "rank_score": 157.39
         },
         {
           "id": "reddit-FPGA-1y9em85",
@@ -549,7 +573,7 @@
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "Hey guys, I'm a first year CE student interested in FPGA dev. I have a board (arty a7) and wanted to expriment more with it over dec/jan break, but I'm travelling and am kinda uncomfortable bringing it with me internationally. Im fixing up an old...",
-          "rank_score": 154.89
+          "rank_score": 154.78
         },
         {
           "id": "reddit-FPGA-1y7e5f7",
@@ -561,7 +585,43 @@
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "Hey! I'm a second-year ECS student and recently got a Vicharak ShrikeFi board. Looking for some interesting project ideas that combine an MCU and FPGA, preferably something practical and challenging. Would love to hear your suggestions or...",
-          "rank_score": 148.29
+          "rank_score": 148.27
+        },
+        {
+          "id": "reddit-ControlTheory-1y8i10d",
+          "title": "Testing long-run consistency of an EKF on a hybrid production-line model",
+          "url": "https://www.reddit.com/r/ControlTheory/comments/1y8i10d/testing_longrun_consistency_of_an_ekf_on_a_hybrid/",
+          "discussion_url": "",
+          "discussion_label": "7 comments",
+          "source_kind": "reddit",
+          "source_label": "r/ControlTheory",
+          "category_id": "embedded-control",
+          "summary": "We run an extended Kalman filter on a production-line model: six physical states (oil temperature, pressure, seal wear, bearing damage, welder temperature, electrode tip wear) augmented with two model-error states for the energy balances....",
+          "rank_score": 133.36
+        },
+        {
+          "id": "reddit-ControlTheory-1y85k9b",
+          "title": "Boys are we cooked",
+          "url": "https://www.reddit.com/r/ControlTheory/comments/1y85k9b/boys_are_we_cooked/",
+          "discussion_url": "",
+          "discussion_label": "12 comments",
+          "source_kind": "reddit",
+          "source_label": "r/ControlTheory",
+          "category_id": "embedded-control",
+          "summary": "If Claude can solve the Riemann hypothesis, this shit can stabilize and estimate a system using solid engineering judgment. Are we cooked? I just signed an offer for GNC Engi and I’m not trynna go unemployed in 3 years haha",
+          "rank_score": 131.57
+        },
+        {
+          "id": "reddit-ControlTheory-1y7wjc9",
+          "title": "Position PID controller causing erratic fish-like behaviour",
+          "url": "https://v.redd.it/yklveph84f4i1",
+          "discussion_url": "https://www.reddit.com/r/ControlTheory/comments/1y7wjc9/position_pid_controller_causing_erratic_fishlike/",
+          "discussion_label": "13 comments",
+          "source_kind": "reddit",
+          "source_label": "r/ControlTheory",
+          "category_id": "embedded-control",
+          "summary": "# Overview I have been coding a PID control system for a 2D birotor drone in python, using pygame to display the simulated drone graphically. The controller achieves its goal of moving the drone towards the mouse position, but causes it to...",
+          "rank_score": 130.72
         },
         {
           "id": "reddit-FPGA-1y7pza1",
@@ -573,7 +633,7 @@
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "How crucial is a Master's degree for a future career? I would like to work in FPGA design, but there's a chance I won't be able to get into the Master's program I want (the number of spots is limited, and there are more of us than spots...",
-          "rank_score": 144.45
+          "rank_score": 144.43
         },
         {
           "id": "reddit-FPGA-1y8tfd3",
@@ -585,67 +645,7 @@
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "Hi, I am a second-year EE, and I'm taking a logic design course this semester, and it really caught my interest. However, the upper-year FPGA courses are only required for CE students, and the prof won't let EEs take them as an elective until...",
-          "rank_score": 142.33
-        },
-        {
-          "id": "reddit-FPGA-1y95hk3",
-          "title": "Testing a module in FPGA",
-          "url": "https://www.reddit.com/r/FPGA/comments/1y95hk3/testing_a_module_in_fpga/",
-          "discussion_url": "",
-          "discussion_label": "4 comments",
-          "source_kind": "reddit",
-          "source_label": "r/FPGA",
-          "category_id": "embedded-control",
-          "summary": "My filter has been tested correctly in RTL simulation using my MATLAB test vectors. How could I test it in actual FPGA using the same test vectors? I could retrieve the output (testing result) via a text file (SDR on Ultrascale+ device ARM+FPGA...",
-          "rank_score": 141.45
-        },
-        {
-          "id": "reddit-FPGA-1y94t92",
-          "title": "ITCH Orderbook on FPGA, would like feedback before i run it on the board.",
-          "url": "https://i.redd.it/jmmop3288q4i1.png",
-          "discussion_url": "https://www.reddit.com/r/FPGA/comments/1y94t92/itch_orderbook_on_fpga_would_like_feedback_before/",
-          "discussion_label": "1 comments",
-          "source_kind": "reddit",
-          "source_label": "r/FPGA",
-          "category_id": "embedded-control",
-          "summary": "I built an FPGA that reads NASDAQ ITCH data off 1G Ethernet, rebuilds the order book for one stock, and sends the best bid and offer back as a UDP packet after every update. It runs on an old XUPV5 board I borrowed from my college lab. That means...",
-          "rank_score": 130.43
-        },
-        {
-          "id": "reddit-FPGA-1y9i7sd",
-          "title": "Avoid impure SystemVerilog functions: simulation/synthesis mismatches and a Vivado synthesis bug",
-          "url": "https://www.reddit.com/r/FPGA/comments/1y9i7sd/avoid_impure_systemverilog_functions/",
-          "discussion_url": "",
-          "discussion_label": "Thread",
-          "source_kind": "reddit",
-          "source_label": "r/FPGA",
-          "category_id": "embedded-control",
-          "summary": "A function that reads a module-scope variable instead of taking it as an argument is legal SystemVerilog, but tools handle it inconsistently: * `always_comb` re-evaluates when the hidden variable changes; `always @*` and `assign` don't. In Icarus...",
-          "rank_score": 126.1
-        },
-        {
-          "id": "reddit-FPGA-1y7ybj0",
-          "title": "Verilog RTL Accelerator on FPGA",
-          "url": "https://www.linkedin.com/pulse/fpgas-beat-verilator-kevin-cameron-q3lyc/",
-          "discussion_url": "https://www.reddit.com/r/FPGA/comments/1y7ybj0/verilog_rtl_accelerator_on_fpga/",
-          "discussion_label": "10 comments",
-          "source_kind": "reddit",
-          "source_label": "r/FPGA",
-          "category_id": "embedded-control",
-          "summary": "Best to get Claude to drive it for you if you try it out.",
-          "rank_score": 121.55
-        },
-        {
-          "id": "reddit-FPGA-1y9fwh5",
-          "title": "Beginner interested in FPGA roles at trading firms. Where should I start?",
-          "url": "https://www.reddit.com/r/FPGA/comments/1y9fwh5/beginner_interested_in_fpga_roles_at_trading/",
-          "discussion_url": "",
-          "discussion_label": "Thread",
-          "source_kind": "reddit",
-          "source_label": "r/FPGA",
-          "category_id": "embedded-control",
-          "summary": "I'm an undergrad student, early in my degree, and I recently got interested in how trading firms use FPGAs for low-latency work. I'm very new to this, so please correct me if my understanding is off. Where I am right now: •Nothing hand on yet...",
-          "rank_score": 120.37
+          "rank_score": 142.29
         }
       ]
     },
@@ -660,24 +660,24 @@
           "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
           "url": "https://cirg.org/statements/1/?dedupe",
           "discussion_url": "https://news.ycombinator.com/item?id=50707834",
-          "discussion_label": "HN (211)",
+          "discussion_label": "HN (213)",
           "source_kind": "hn",
           "source_label": "cirg.org",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 499.0
+          "rank_score": 498.85
         },
         {
           "id": "hn-50707866",
           "title": "Best Buy will officially sell physical media in stores again",
           "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
           "discussion_url": "https://news.ycombinator.com/item?id=50707866",
-          "discussion_label": "HN (107)",
+          "discussion_label": "HN (110)",
           "source_kind": "hn",
           "source_label": "media4k.pages.dev",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 449.63
+          "rank_score": 450.36
         },
         {
           "id": "hn-50701252",
@@ -689,19 +689,19 @@
           "source_label": "twitter.com",
           "category_id": "systems-pulse",
           "summary": "See also theguardian.com scottaaronson.blog",
-          "rank_score": 448.3
+          "rank_score": 448.06
         },
         {
           "id": "hn-50707904",
           "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
           "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
           "discussion_url": "https://news.ycombinator.com/item?id=50707904",
-          "discussion_label": "HN (71)",
+          "discussion_label": "HN (70)",
           "source_kind": "hn",
           "source_label": "github.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 436.17
+          "rank_score": 435.16
         },
         {
           "id": "hn-50704546",
@@ -713,19 +713,19 @@
           "source_label": "reddit.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 430.34
+          "rank_score": 430.08
         },
         {
           "id": "hn-50699609",
           "title": "We Must Pace the Frontier, Part 2",
           "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
           "discussion_url": "https://news.ycombinator.com/item?id=50699609",
-          "discussion_label": "HN (770)",
+          "discussion_label": "HN (771)",
           "source_kind": "hn",
           "source_label": "darioamodei.com",
           "category_id": "systems-pulse",
           "summary": "cnn.com",
-          "rank_score": 426.77
+          "rank_score": 426.61
         },
         {
           "id": "hn-50705876",
@@ -737,19 +737,19 @@
           "source_label": "synthanatomy.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 423.95
+          "rank_score": 423.55
         },
         {
           "id": "hn-50704063",
           "title": "People must remain in control of the future",
           "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
           "discussion_url": "https://news.ycombinator.com/item?id=50704063",
-          "discussion_label": "HN (239)",
+          "discussion_label": "HN (240)",
           "source_kind": "hn",
           "source_label": "openai.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 413.23
+          "rank_score": 413.11
         },
         {
           "id": "hn-50703799",
@@ -761,7 +761,7 @@
           "source_label": "piyh.github.io",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 410.83
+          "rank_score": 410.52
         },
         {
           "id": "hn-50698903",
@@ -773,37 +773,35 @@
           "source_label": "github.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 410.45
-        },
-        {
-          "id": "hn-50707829",
-          "title": "Opus 5.5 is the most condescending model",
-          "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50707829",
-          "discussion_label": "HN (69)",
-          "source_kind": "hn",
-          "source_label": "micjm.com",
-          "category_id": "systems-pulse",
-          "summary": "",
-          "rank_score": 397.19
+          "rank_score": 410.25
         },
         {
           "id": "hn-50706614",
           "title": "Usb2shell: Root on Linux from a USB Plug-In",
           "url": "https://usb2shell.com/",
           "discussion_url": "https://news.ycombinator.com/item?id=50706614",
-          "discussion_label": "HN (51)",
+          "discussion_label": "HN (52)",
           "source_kind": "hn",
           "source_label": "usb2shell.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 386.98
+          "rank_score": 387.12
+        },
+        {
+          "id": "hn-50698834",
+          "title": "Roc version 0.1.0, eight years in the making",
+          "url": "https://rtfeldman.com/roc-0.1.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=50698834",
+          "discussion_label": "HN (115)",
+          "source_kind": "hn",
+          "source_label": "rtfeldman.com",
+          "category_id": "systems-pulse",
+          "summary": "",
+          "rank_score": 361.31
         }
       ]
     }
   ],
-  "errors": [
-    "r/ControlTheory (blocked=True): HTTP Error 422: Unprocessable Entity"
-  ],
+  "errors": [],
   "cache_hit": false
 }
