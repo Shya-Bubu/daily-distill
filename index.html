@@ -40,6 +40,14 @@
       --btn-bg-hover: rgba(0, 66, 118, 0.09);
       --btn-border: rgba(0, 0, 0, 0.14);
       --overlay-bg: rgba(15, 23, 32, 0.45);
+
+      --section-bg: #eef4fa;
+      --section-border: rgba(0, 66, 118, 0.18);
+      --section-accent: #004276;
+      --section-kicker: #004276;
+      --saved-accent: #b45309;
+      --saved-bg: rgba(180, 83, 9, 0.10);
+      --saved-border: rgba(180, 83, 9, 0.34);
     }
 
     html[data-theme="dark"] {
@@ -64,6 +72,14 @@
       --btn-bg-hover: #1c2635;
       --btn-border: #283344;
       --overlay-bg: rgba(0, 0, 0, 0.68);
+
+      --section-bg: #141e2b;
+      --section-border: #25364a;
+      --section-accent: #6cb6ff;
+      --section-kicker: #6cb6ff;
+      --saved-accent: #f5b942;
+      --saved-bg: rgba(245, 185, 66, 0.12);
+      --saved-border: rgba(245, 185, 66, 0.40);
     }
 
     * {
@@ -228,12 +244,37 @@
     .d-category-aside {
       position: sticky;
       top: 62px;
+      background: var(--section-bg);
+      border: 1px solid var(--section-border);
+      border-left: 3px solid var(--section-accent);
+      border-radius: 0 6px 6px 0;
+      padding: 14px 16px;
+    }
+
+    .d-category-aside.is-saved-section {
+      background: var(--saved-bg);
+      border-color: var(--saved-border);
+      border-left-color: var(--saved-accent);
+    }
+
+    .d-category-aside.is-saved-section .d-category-kicker {
+      color: var(--saved-accent);
+    }
+
+    .d-category-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--section-kicker);
+      margin-bottom: 5px;
     }
 
     .d-category-title {
-      font-size: 18px;
-      font-weight: 600;
-      line-height: 1.32;
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.28;
       letter-spacing: -0.01em;
       color: var(--ink-title);
       margin-bottom: 8px;
@@ -313,9 +354,19 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      flex-wrap: wrap;
+      row-gap: 10px;
       gap: 12px;
       font-size: 12.5px;
       color: var(--ink-muted);
+    }
+
+    .d-article-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+      margin-left: auto;
     }
 
     .d-meta-left {
@@ -339,7 +390,8 @@
       text-decoration: underline;
     }
 
-    .d-read-btn {
+    .d-read-btn,
+    .d-save-btn {
       font-size: 12px;
       font-weight: 500;
       color: var(--ink-muted);
@@ -352,10 +404,41 @@
       transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
     }
 
-    .d-read-btn:hover {
+    .d-save-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .d-read-btn:hover,
+    .d-save-btn:hover {
       background: var(--btn-bg-hover);
       color: var(--ink-title);
       border-color: var(--link-accent);
+    }
+
+    .d-save-btn.is-saved {
+      color: var(--saved-accent);
+      background: var(--saved-bg);
+      border-color: var(--saved-border);
+      font-weight: 600;
+    }
+
+    .d-save-btn.is-saved:hover {
+      color: var(--saved-accent);
+      background: var(--saved-bg);
+      border-color: var(--saved-accent);
+    }
+
+    .d-saved-badge {
+      font-size: 11.5px;
+      color: var(--saved-accent);
+      font-weight: 500;
+    }
+
+    .d-tab-count.has-saved {
+      color: var(--saved-accent);
+      font-weight: 600;
     }
 
     .d-empty-cat {
@@ -574,8 +657,11 @@
 
       .d-category-aside {
         position: static;
-        padding-bottom: 10px;
-        border-bottom: 1px solid var(--rule-hairline);
+        background: var(--section-bg);
+        border: 1px solid var(--section-border);
+        border-left: 4px solid var(--section-accent);
+        border-radius: 6px;
+        padding: 14px 16px;
         display: flex;
         flex-direction: column;
         align-items: flex-start;
@@ -588,8 +674,14 @@
         align-items: center;
       }
 
+      .d-category-kicker {
+        font-size: 11px;
+        margin-bottom: 0;
+      }
+
       .d-category-title {
-        font-size: 17px;
+        font-size: 20px;
+        line-height: 1.26;
         margin-bottom: 2px;
       }
 
@@ -612,9 +704,10 @@
         line-height: 1.58;
       }
 
-      .d-read-btn {
-        min-height: 40px;
-        padding: 8px 15px;
+      .d-read-btn,
+      .d-save-btn {
+        min-height: 38px;
+        padding: 7px 12px;
         font-size: 13px;
       }
     }
@@ -691,6 +784,7 @@
   <script>
     (function () {
       var READ_KEY = 'shya_distill_read_v1';
+      var SAVED_KEY = 'shya_distill_saved_v1';
       var CUSTOM_CATS_KEY = 'shya_distill_custom_cats_v1';
       var HIDDEN_CATS_KEY = 'shya_distill_hidden_cats_v1';
       var THEME_KEY = 'shya_distill_theme';
@@ -698,6 +792,7 @@
       var state = {
         feed: window.__DISTILL_FEED__ || { categories: [] },
         readMap: loadJson(READ_KEY, {}),
+        savedMap: loadJson(SAVED_KEY, {}),
         customCats: loadJson(CUSTOM_CATS_KEY, []),
         hiddenCats: loadJson(HIDDEN_CATS_KEY, {}),
         activeTab: 'all',
@@ -787,6 +882,70 @@
         renderAll();
       }
 
+      function getSavedEntries() {
+        return Object.keys(state.savedMap)
+          .map(function (k) { return state.savedMap[k]; })
+          .filter(function (x) { return x && x.title && x.url; })
+          .sort(function (a, b) { return (b.savedAt || 0) - (a.savedAt || 0); });
+      }
+
+      function formatSavedDateSlst(ts) {
+        if (!ts) return '';
+        try {
+          return new Date(ts).toLocaleDateString('en-GB', {
+            timeZone: 'Asia/Colombo',
+            day: '2-digit',
+            month: 'short'
+          });
+        } catch (e) {
+          return '';
+        }
+      }
+
+      function bookmarkSvg(filled) {
+        return filled
+          ? '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>'
+          : '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>';
+      }
+
+      function toggleSave(item, catId, catTitle) {
+        if (!item || !item.id) return;
+        if (state.savedMap[item.id]) {
+          delete state.savedMap[item.id];
+        } else {
+          state.savedMap[item.id] = {
+            id: item.id,
+            title: item.title,
+            url: item.url,
+            summary: item.summary || '',
+            source_label: item.source_label || '',
+            discussion_url: item.discussion_url || '',
+            discussion_label: item.discussion_label || '',
+            catId: catId || '',
+            catTitle: catTitle || '',
+            savedAt: Date.now()
+          };
+        }
+        saveJson(SAVED_KEY, state.savedMap);
+        renderAll();
+      }
+
+      function removeSaved(id, articleEl) {
+        if (!id) return;
+        if (articleEl) {
+          articleEl.classList.add('sinking');
+          setTimeout(function () {
+            delete state.savedMap[id];
+            saveJson(SAVED_KEY, state.savedMap);
+            renderAll();
+          }, 150);
+        } else {
+          delete state.savedMap[id];
+          saveJson(SAVED_KEY, state.savedMap);
+          renderAll();
+        }
+      }
+
       function renderTabs(cats) {
         var tabsEl = document.getElementById('category-tabs');
         var totalUnread = 0;
@@ -797,8 +956,13 @@
         });
         document.getElementById('unread-summary').textContent = totalUnread + ' unread';
 
+        var savedCount = getSavedEntries().length;
         var html = '<button type="button" role="tab" class="d-tab" data-tab="all" aria-selected="' +
           (state.activeTab === 'all') + '">All<span class="d-tab-count">' + totalUnread + '</span></button>';
+
+        html += '<button type="button" role="tab" class="d-tab" data-tab="saved" aria-selected="' +
+          (state.activeTab === 'saved') + '">Saved<span class="d-tab-count' +
+          (savedCount > 0 ? ' has-saved' : '') + '">' + savedCount + '</span></button>';
 
         cats.forEach(function (c) {
           var unreadCount = (c.items || []).filter(function (it) { return !state.readMap[it.id]; }).length;
@@ -819,6 +983,74 @@
 
       function renderMain(cats) {
         var root = document.getElementById('articles-root');
+        if (state.activeTab === 'saved') {
+          var savedItems = getSavedEntries();
+          var savedHtml = '<section class="d-category-section" data-cat-sec="saved">';
+          savedHtml += '<aside class="d-category-aside is-saved-section">';
+          savedHtml += '<div class="d-category-kicker">BOOKMARKS &middot; ' + savedItems.length + ' SAVED</div>';
+          savedHtml += '<h2 class="d-category-title">Read Later</h2>';
+          savedHtml += '<p class="d-category-desc">Saved stories stay stored on this device even after the daily feed refreshes at 05:45 SLST.</p>';
+          if (savedItems.length > 0) {
+            savedHtml += '<button type="button" class="d-mark-cat-btn" id="btn-clear-saved">Clear all saved (' + savedItems.length + ')</button>';
+          }
+          savedHtml += '</aside>';
+          savedHtml += '<div class="d-article-list">';
+          if (savedItems.length === 0) {
+            savedHtml += '<p class="d-empty-cat">No saved stories yet. Tap "Save" on any article to keep it here even when tomorrow\'s feed updates.</p>';
+          } else {
+            savedItems.forEach(function (it) {
+              var savedDate = formatSavedDateSlst(it.savedAt);
+              savedHtml += '<article class="d-article" data-saved-item-id="' + esc(it.id) + '">';
+              savedHtml += '<h3><a class="d-article-title" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.title) + '</a></h3>';
+              if (it.summary) {
+                savedHtml += '<p class="d-article-summary">' + esc(it.summary) + '</p>';
+              }
+              savedHtml += '<div class="d-article-meta">';
+              savedHtml += '<div class="d-meta-left">';
+              if (it.source_label) {
+                savedHtml += '<span class="d-source">' + esc(it.source_label) + '</span>';
+              }
+              if (it.discussion_url) {
+                savedHtml += '<a class="d-discuss-link" href="' + esc(it.discussion_url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.discussion_label || 'Discussion') + '</a>';
+              }
+              if (it.catTitle || savedDate) {
+                var metaParts = [];
+                if (it.catTitle) metaParts.push(it.catTitle);
+                if (savedDate) metaParts.push('Saved ' + savedDate);
+                savedHtml += '<span class="d-saved-badge">' + esc(metaParts.join(' · ')) + '</span>';
+              }
+              savedHtml += '</div>';
+              savedHtml += '<div class="d-article-actions">';
+              savedHtml += '<button type="button" class="d-read-btn" data-remove-saved-id="' + esc(it.id) + '">Remove</button>';
+              savedHtml += '</div>';
+              savedHtml += '</div>';
+              savedHtml += '</article>';
+            });
+          }
+          savedHtml += '</div></section>';
+          root.innerHTML = savedHtml;
+
+          var clearSavedBtn = document.getElementById('btn-clear-saved');
+          if (clearSavedBtn) {
+            clearSavedBtn.addEventListener('click', function () {
+              if (window.confirm('Clear all saved Read Later stories?')) {
+                state.savedMap = {};
+                saveJson(SAVED_KEY, state.savedMap);
+                renderAll();
+              }
+            });
+          }
+
+          Array.prototype.forEach.call(root.querySelectorAll('[data-remove-saved-id]'), function (btn) {
+            btn.addEventListener('click', function () {
+              var id = btn.getAttribute('data-remove-saved-id');
+              var artEl = btn.closest('.d-article');
+              removeSaved(id, artEl);
+            });
+          });
+          return;
+        }
+
         var visibleCats = state.activeTab === 'all'
           ? cats
           : cats.filter(function (c) { return c.id === state.activeTab; });
@@ -833,6 +1065,7 @@
           var unreadItems = (cat.items || []).filter(function (it) { return !state.readMap[it.id]; });
           out += '<section class="d-category-section" data-cat-sec="' + esc(cat.id) + '">';
           out += '<aside class="d-category-aside">';
+          out += '<div class="d-category-kicker">Section &middot; ' + unreadItems.length + ' unread</div>';
           out += '<h2 class="d-category-title">' + esc(cat.title) + '</h2>';
           if (cat.description) {
             out += '<p class="d-category-desc">' + esc(cat.description) + '</p>';
@@ -847,6 +1080,7 @@
             out += '<p class="d-empty-cat">All caught up in this category.</p>';
           } else {
             unreadItems.forEach(function (it) {
+              var isSaved = !!state.savedMap[it.id];
               out += '<article class="d-article" data-item-id="' + esc(it.id) + '">';
               out += '<h3><a class="d-article-title" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.title) + '</a></h3>';
               if (it.summary) {
@@ -859,7 +1093,10 @@
                 out += '<a class="d-discuss-link" href="' + esc(it.discussion_url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.discussion_label || 'Discussion') + '</a>';
               }
               out += '</div>';
+              out += '<div class="d-article-actions">';
+              out += '<button type="button" class="d-save-btn' + (isSaved ? ' is-saved' : '') + '" data-save-id="' + esc(it.id) + '" data-cat-id="' + esc(cat.id) + '" aria-pressed="' + isSaved + '">' + bookmarkSvg(isSaved) + '<span>' + (isSaved ? 'Saved' : 'Save') + '</span></button>';
               out += '<button type="button" class="d-read-btn" data-mark-id="' + esc(it.id) + '" data-cat-id="' + esc(cat.id) + '">Mark read</button>';
+              out += '</div>';
               out += '</div>';
               out += '</article>';
             });
@@ -869,12 +1106,20 @@
 
         root.innerHTML = out;
 
-        // Bind Mark Read buttons
+        // Bind Mark Read and Save buttons
         var itemLookup = {};
         var catTitleLookup = {};
         cats.forEach(function (c) {
           catTitleLookup[c.id] = c.title;
           (c.items || []).forEach(function (it) { itemLookup[it.id] = it; });
+        });
+
+        Array.prototype.forEach.call(root.querySelectorAll('[data-save-id]'), function (btn) {
+          btn.addEventListener('click', function () {
+            var id = btn.getAttribute('data-save-id');
+            var cid = btn.getAttribute('data-cat-id');
+            if (itemLookup[id]) toggleSave(itemLookup[id], cid, catTitleLookup[cid] || '');
+          });
         });
 
         Array.prototype.forEach.call(root.querySelectorAll('[data-mark-id]'), function (btn) {
@@ -996,7 +1241,7 @@
       function renderAll() {
         applyThemeUI();
         var cats = allMergedCategories();
-        if (state.activeTab !== 'all' && !cats.some(function (c) { return c.id === state.activeTab; })) {
+        if (state.activeTab !== 'all' && state.activeTab !== 'saved' && !cats.some(function (c) { return c.id === state.activeTab; })) {
           state.activeTab = 'all';
         }
         renderTabs(cats);
