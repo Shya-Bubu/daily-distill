@@ -2,18 +2,173 @@
 window.__DISTILL_FEED__ = {
   "site_title": "Distill",
   "site_subtitle": "Personal technical, research, and Sri Lanka ecosystem reader",
-  "fetched_at_iso": "2026-12-01T22:01:55.601451+05:30",
-  "fetched_at_slst": "2026-12-01 22:01:55 SLST",
-  "fetch_duration_seconds": 8.76,
-  "wire_kb": 286.3,
-  "total_items": 50,
+  "fetched_at_iso": "2026-12-02T07:42:43.768747+05:30",
+  "fetched_at_slst": "2026-12-02 07:42:43 SLST",
+  "fetch_duration_seconds": 10.18,
+  "wire_kb": 225.6,
+  "total_items": 64,
   "categories": [
     {
       "id": "sri-lanka",
       "title": "Sri Lanka: Tech, Industry & Policy",
       "short_title": "Sri Lanka",
       "description": "Local engineering companies (WSO2, Sysco LABS, LSEG, Zone24x7, Vega, CodeGen), digital economy policy, TRCSL, PUCSL/CEB energy grid, and R&D.",
-      "items": []
+      "items": [
+        {
+          "id": "sri-lanka-044da9420db9",
+          "title": "Parents sue Google to bar Gemini AI tools from classrooms",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41MExwTjVUNDgwamh2UE1XeC1NbXVyM1JDX0I3RzBUa2hCUXpfT3R5blJhSVBkdHNwT2h4dDFwcHZqR1doWDZj?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Ada Derana",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 169.51
+        },
+        {
+          "id": "sri-lanka-4bea58743ac0",
+          "title": "Sri Lanka’s HUTCH expands into B2B IoT and hardware distribution",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXN1UDBIempBMGhvNG1iWU0wcFRWTS1td2dUQ1NaZ3pGQTZOVkE1TjN3UEY0MnN6bmdJMWlpTTV6UVgwYi1JR3FmZE94UHEyTDRfTlJlUmtmYTNwdWpSWGpteXNkY2g2dlZBUm5ZblJoM0QtdUpnZXRXZVpXbjhmM196by1NUkdOdFUtSEV2LXE4RmI2dmp3c3NPVQ?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "EconomyNext",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 134.28
+        },
+        {
+          "id": "sri-lanka-c832a2c3685e",
+          "title": "EDOTCO Sri Lanka signs USD 10 Mn BOI investment agreement",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEN3OXlQNEh3Y1RFR3YzTGxXdFFSdm1HdDZFN0VZYW5tVTIyTTFlMEdTRWpYeFFIY1kyOHgxUm5TbzdsWm5uX1RZbWRYOTlMR0ltUm1XSXhVdXB1cG4zTVJ4WlkycjFsWlM0cGxEVU1Qb2NueDI5TjFHMjhqc2pWVlh3TnNzWXhnbDQzeDRsU3QzUzIwenVtM3I3SWN5YUFLcGVBQjdTOXFjTlU?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Ceylon Daily News",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 134.0
+        },
+        {
+          "id": "sri-lanka-778fee833448",
+          "title": "‘HNB Accept’ wins Financial Inclusion Award at Sri Lanka FinTech Festival Awards",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRXpoY3BRbXFjaHc1bll0RF9OcHBqVEpUMERvRGdCNnhiODhmVFNpTDlJNFhRRmhxeWx0ZW1tb3E4UU0zUXVTVlhJS19nV0dqcnBxeVNjSFRUY0lYRzBVX1k0Q3pkWHdET09LRzB3VUlhYnR4bkhCR0tmSHZucXpVWUNYbDBhVFlrT0lEOHJ3MXZOaDl0eE92eUp3WjhRcnlCeTRIZ1FCbVdLZUR6UVRDNG1uaGd6NVB6UXBYakR6SG9oeWt6bFhB?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Ceylon Daily News",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 131.59
+        },
+        {
+          "id": "sri-lanka-cb167b418988",
+          "title": "Building trust in Sri Lanka’s digital economy",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBVEtraUhMTEhfc25ISldkZElHUUlwZDJtSlZWa2I3Z3EzZGRNVXpjWV9MNk9GbnJzN0ZTRUpxSXg0VDhiLTlLMTc1WnNJZkRnWjRMWVJtV3FhYkFtNTM3dy1IT0txcEk3SC00NjAyQTJfV3ZaOHBqc1B3?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "sigma.world",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 127.58
+        },
+        {
+          "id": "sri-lanka-da835ce59046",
+          "title": "Sri Lanka validates $33mn roadmap to boost food safety, agri-exports",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaEtRc20zSFJSejJHYjhraVBTcklsclFDRDVJblBvUkNwZGM1dEpsUjc3NFFsMW52QkdlYXVPNklaS043TGRmS0kxYlZ2VUpEZ1RTSkYyQmVqWGFWc3BWRDlweEhHTmd2R1ZCTmNMRWNOV21zcG1oSTRkREdzNDA4eGp4a1NEV2VnOUtfdUhEYkE1RXpCdVh5SkZLZUEwN2s?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "EconomyNext",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 126.6
+        },
+        {
+          "id": "sri-lanka-78fcc734cc50",
+          "title": "EDOTCO Sri Lanka signs $10mn BOI deal to expand digital infrastructure",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnk5OVVGSnlUV2FOajhxenNZQ284UmlTS3ZlTUE5MW5zMFliLVA5RUtPaTN4emloeXV3WldmUE15azRGQm9tbVNGdWFtT2R3bW5jN3V4TW53MnUxMy1DT19BbUs0bVRzZU84RlRNY01jM1ViZDZPNEJPUzh2dTFTdDM1ZVlDdFExcHpfX0M3ZHVPd3ZnN0VUbnZrcmhxclE5Vm9F?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "EconomyNext",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 126.34
+        },
+        {
+          "id": "sri-lanka-9fed3a7dbda4",
+          "title": "Sri Lanka cabinet approves Rs650mn Digital Economy Sandbox at Lotus Tower",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWTlPMnkyMDlseEdJb2JrcW8xb05YQVBtQnVpMVRmUmlKX0loa09EWGswRHJpbmFLTDFITnlyZURMb2xtU1dEeWNIUmJwY0NRR09kNnNCbmdOMHVpajNNYjBTcklDWEFVY3JlOFozY2ZQU2dJd1ZMWTQwU1VUUldlS1EzbXFlQ09MVzFYbEhoMDdjQW1KTXRuc24zUjdQSnpLeEtNTmFad0Y?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "EconomyNext",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 126.15
+        },
+        {
+          "id": "sri-lanka-e67d88b6f887",
+          "title": "Sri Lanka cabinet approves $100mn ADB loan, $2.5mn grant for agriculture",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYm5GN1lJNk5MQmM4TEE3Zm5wMTUtOW9VNU9fVk9iT3VpZTJJMXJ3XzFWc0tPT1ZGU2hhWjhHd3pUSWozQl9XaXg0anA5akNZYUNMbFNjMXJ1WndLUGI1QVpaOWl4ZVVhQXBQTGdCVWMyTmlPa3V0MlZPOTMwZ1ZWT0d2QXQ0Wm42OXVKSEZvX0ZFc2Y3aTZNYjZsbl9xV2hDSFFF?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "EconomyNext",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 121.78
+        },
+        {
+          "id": "sri-lanka-335d0d686ad4",
+          "title": "Rs. 650 million project to showcase Sri Lanka’s digital services",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWW53d3JGRFFWRlRiWjROUm5rdFAtM0hPUW5fdGo3cERuV3dOMmN2SGE5SGtEVkVlUzVsV3d2d2xDbHlXc19PS3p6eW1DMC1VZTNpZE5ETGlsVl9QdEVTVWp0QzMza2NZUGs0WW0zelFRTXVNNnVHNXByUWhHUlR1bDRQcVhDX0FNdXhNdTVfTEZnNnZkMmkxUlZ4R2V4eXZqRGc?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Hiru News",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 121.27
+        },
+        {
+          "id": "sri-lanka-a90f8e20310e",
+          "title": "Electrocution claims 63 lives in Sri Lanka in 10 months",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FeWRhbkNxMmFpd1AtSTZnZ2dBSTVQcXR5OGNTUXZlN2RyQnYxVVpyVVpCOG9HOVZwQ0VDN0JpM1hIdUtSVjB5YU1ocEZRc0hjd1JyV29ZNllwUktUV1NhYmUyREwtQQ?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "The Morning",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 121.03
+        },
+        {
+          "id": "sri-lanka-898b6b986308",
+          "title": "Sysco LABS, Backed by Its Ministry of Fun, Wins Mercantile, National and International Honors in Sports and on Stage",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMXphVW5OM1ZBY3VhSnk4d0VaVW15TVZxWTF2TDJJcFkyaTlyVWlkUl9VLUNqRUY1T0kwZDNxSmJkYVlpalZ6cEtsX2t1U1BKbzhPZ3JnS3RhWEF6ejVuNWhrakt0TFE1Y0I1UnpqbEVodE5pSmV3NTBEbjA4YTdDNS1oaU1GU1h3QUVFZ29vTFdWdVFNYlpwa3VIZGR3RE9KYmxtZUtCWHNBdUNZQ0lBSnFTblJxWWJVRk1zaHo0VVN1T09LUXpObmFsZWJNNHpGMWIxMWo1YjNsWmgzVHJsNEpPaFJEdw?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Colombo Gazette",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 120.01
+        },
+        {
+          "id": "sri-lanka-febe04619dde",
+          "title": "Over 60 killed by electrocution in Sri Lanka in first 10 months of 2026 - Daily Mirror",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbzUtdklYeU8yTXZjWENCaVZIelpWTGlqTEpNWmp5XzN0ekpScE54Q1NNbzdyb2dnYVprX2ZpWEpJYTMzb0FJVElIdnhjWVdxeTQ2LVR6TlFNZzJTalJIbTZFNDhmM0kySnFWMDhTN0E5UzVHNER2ZUlQaHpySjMxbEhkR3hmZV9nYTFhSFFiX0lERWJtMkpjd29fX18weXRlWWlUc1NvUXdrZTF0WHNzcXJPbUxZRjVGMXcwQXJDb3Y?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Sri Lanka",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 119.79
+        },
+        {
+          "id": "sri-lanka-4fe820d1b527",
+          "title": "EDOTCO signs US$ 10 million BOI deal to expand Sri Lanka’s digital infrastructure",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkVfS1VyNE1mTkZab1Qtd3BpRERfWk5ocTlEenducXlpMmcyUXVmbG1NWWVOZFJMRmNLTUpjVV9xVFFzZGpJLVBvU2t5YjNFUFZpOEp5c3MwaEZKV3lzb3FrZ3Q3SmQ3dDlwcGFvdDNySW1CVDhjYS1KTldHako1Ul9aUmdVeG84XzZrSFIzaDlVRGhsQXNRY3VXbmhJWmFJUnZPa2NXckNQeG1LMm15ZHJPUWZmZw?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Newswire",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 117.1
+        }
+      ]
     },
     {
       "id": "ai-agents",
@@ -22,112 +177,136 @@ window.__DISTILL_FEED__ = {
       "description": "Frontier and local LLMs, quantization, inference compilers, multimodal architectures, and machine learning research.",
       "items": [
         {
-          "id": "hn-50712416",
-          "title": "Hetzner Inference API",
-          "url": "https://www.hetzner.com/ai/inference-api/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50712416",
-          "discussion_label": "HN (142)",
-          "source_kind": "hn",
-          "source_label": "hetzner.com",
-          "category_id": "ai-agents",
-          "summary": "",
-          "rank_score": 423.52
-        },
-        {
-          "id": "hn-50713581",
-          "title": "Show HN: A GUI for polishing the text your coding agent writes",
-          "url": "https://draftmux.raine.dev/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50713581",
-          "discussion_label": "HN (51)",
-          "source_kind": "hn",
-          "source_label": "draftmux.raine.dev",
-          "category_id": "ai-agents",
-          "summary": "",
-          "rank_score": 385.66
-        },
-        {
-          "id": "reddit-LocalLLaMA-1ya1qrk",
-          "title": "Nemotron 4 Super coming early 2027",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya1qrk/nemotron_4_super_coming_early_2027/",
-          "discussion_label": "28 comments",
+          "id": "reddit-LocalLLaMA-1yaf5kk",
+          "title": "Amazon Ergo Uncensored",
+          "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
+          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaf5kk/amazon_ergo_uncensored/",
+          "discussion_label": "113 comments",
           "source_kind": "reddit",
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
-          "summary": "Followed by Ultra and Lightning. \"New architecture\" but the article doesn't have further details.",
-          "rank_score": 380.9
+          "summary": "",
+          "rank_score": 451.41
         },
         {
-          "id": "hn-50705136",
-          "title": "CrowdGPT - A Collaboratively Trained AI",
-          "url": "https://www.crowdgpt.net/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50705136",
-          "discussion_label": "HN (210)",
+          "id": "hn-50717029",
+          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "discussion_url": "https://news.ycombinator.com/item?id=50717029",
+          "discussion_label": "HN (147)",
           "source_kind": "hn",
-          "source_label": "crowdgpt.net",
+          "source_label": "requesty.ai",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 343.93
+          "rank_score": 392.26
         },
         {
-          "id": "reddit-LocalLLaMA-1ya26hg",
-          "title": "KLM 1.6-Chat 99M",
-          "url": "https://huggingface.co/MinimaLabs/KLM-1.6-Chat",
-          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya26hg/klm_16chat_99m/",
-          "discussion_label": "13 comments",
-          "source_kind": "reddit",
-          "source_label": "r/LocalLLaMA",
-          "category_id": "ai-agents",
-          "summary": "> We are releasing KLM 1.6-Chat, the chat model of the KLM 1.6 series, following the KLM 1.6 base. It is a 99M-parameter hybrid of Gated DeltaNet-2 and attention with tool calling and a 32K context window. > In the same league as models many...",
-          "rank_score": 315.73
-        },
-        {
-          "id": "hn-50707490",
-          "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-          "url": "https://bel.belfortlabs.com/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50707490",
-          "discussion_label": "HN (93)",
-          "source_kind": "hn",
-          "source_label": "bel.belfortlabs.com",
-          "category_id": "ai-agents",
-          "summary": "",
-          "rank_score": 314.09
-        },
-        {
-          "id": "reddit-LocalLLaMA-1ya2y7d",
-          "title": "Speed benchmark: M3 Ultra vs M5 Ultra on 6 popular models",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya2y7d/speed_benchmark_m3_ultra_vs_m5_ultra_on_6_popular/",
+          "id": "reddit-LocalLLaMA-1yaeksl",
+          "title": "Open Letter to Qwen Team: Please fix writing style",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaeksl/open_letter_to_qwen_team_please_fix_writing_style/",
           "discussion_url": "",
-          "discussion_label": "10 comments",
+          "discussion_label": "51 comments",
           "source_kind": "reddit",
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
-          "summary": "Decode speed vs context lengthFor anyone deciding if the M5 Ultra is worth the upgrade compared to the M3 Ultra, I ran a speed benchmark covering popular models on both machines to record token generation and prefill speed at various context...",
-          "rank_score": 270.1
+          "summary": "There's been quite consistent and broad feedback on this sub that the latest Qwen models' writing style (exemplified in the forward looking QFN) is utterly insufferable. Presumably its coming from Opus 5 distillation. Anthropic themselves fixed...",
+          "rank_score": 367.09
         },
         {
-          "id": "reddit-LocalLLaMA-1ya3fyw",
-          "title": "Actual (solo-ish) developer setup/project organization around an LLM?",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya3fyw/actual_soloish_developer_setupproject/",
+          "id": "reddit-LocalLLaMA-1yahaer",
+          "title": "Mallard 1.0 (9B/27B): 5.2x less KV cache than Qwen, same performance. Full context fits 12GB / 16GB cards",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yahaer/mallard_10_9b27b_52x_less_kv_cache_than_qwen_same/",
           "discussion_url": "",
-          "discussion_label": "8 comments",
+          "discussion_label": "21 comments",
           "source_kind": "reddit",
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
-          "summary": "I specifically mean a workflow of talking through, designing, implementing and reviewing (meybe pushing/merging), where the steps are not fully automatic but you do work together with the LLM together. --- If you're using an LLM as a contractor...",
-          "rank_score": 242.77
+          "summary": "Hi llamas! I'm u/JIBSIL, Obit Research, and we just released Mallard 1.0, with 27B and 9B variants. HuggingFace 9B \\-- HuggingFace 27B \\-- Inference Engine **Summary** * **Full 9B context + weights fit a 12GB card (q8); 27B fits a 16GB card (q3)...",
+          "rank_score": 360.97
         },
         {
-          "id": "reddit-MachineLearning-1y9h20n",
-          "title": "[R] PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
-          "url": "https://arxiv.org/abs/2611.37942",
-          "discussion_url": "https://www.reddit.com/r/MachineLearning/comments/1y9h20n/r_pocketrl_training_a_7b_language_model_with/",
-          "discussion_label": "6 comments",
+          "id": "reddit-LocalLLaMA-1yacudg",
+          "title": "A 268 MB looped adapter for 125B Qwen3.8-Flash-Next",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yacudg/a_268_mb_looped_adapter_for_125b_qwen38flashnext/",
+          "discussion_url": "",
+          "discussion_label": "25 comments",
+          "source_kind": "reddit",
+          "source_label": "r/LocalLLaMA",
+          "category_id": "ai-agents",
+          "summary": "Alexey Fateev on X: \"I trained a 268 MB looped adapter on top of frozen 125B Qwen3.8-Flash-Next, and it actually made the model run FASTER in wall-clock time! On Full 64k LiveCodeBench v6, pass rate went up from 77.7% to 85.7% (+8.0 pp, +18/-4),...",
+          "rank_score": 352.8
+        },
+        {
+          "id": "reddit-LocalLLaMA-1yaiswr",
+          "title": "Can we even trust AA on the mainpage?",
+          "url": "https://i.redd.it/pu5c7gbo915i1.jpeg",
+          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaiswr/can_we_even_trust_aa_on_the_mainpage/",
+          "discussion_label": "24 comments",
+          "source_kind": "reddit",
+          "source_label": "r/LocalLLaMA",
+          "category_id": "ai-agents",
+          "summary": "It Seems like the Main Page is based on vibes. Terminal bench is one of the hardest benchmarks but looking at the main page it speaks a different story??",
+          "rank_score": 308.38
+        },
+        {
+          "id": "reddit-MachineLearning-1ya8kym",
+          "title": "TMLR is changing their review process [D]",
+          "url": "https://www.reddit.com/r/MachineLearning/comments/1ya8kym/tmlr_is_changing_their_review_process_d/",
+          "discussion_url": "",
+          "discussion_label": "11 comments",
           "source_kind": "reddit",
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
-          "summary": "Abstract: It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training...",
-          "rank_score": 223.01
+          "summary": "Full post - All authors must explain how each paper fits their broader research agenda. - TMLR will expect more ambitious projects and encourage interactive public-facing research artifacts. Anonymity restrictions for those artifacts will be...",
+          "rank_score": 279.24
+        },
+        {
+          "id": "hn-50721114",
+          "title": "Jovial J73 Compiler",
+          "url": "https://github.com/Zaneham/jovial-compiler",
+          "discussion_url": "https://news.ycombinator.com/item?id=50721114",
+          "discussion_label": "HN (10)",
+          "source_kind": "hn",
+          "source_label": "github.com",
+          "category_id": "ai-agents",
+          "summary": "",
+          "rank_score": 277.13
+        },
+        {
+          "id": "reddit-MachineLearning-1yaahul",
+          "title": "CMV: Paper authors should be allowed to insert prompt injections into their papers asking for a good score [D]",
+          "url": "https://www.reddit.com/r/MachineLearning/comments/1yaahul/cmv_paper_authors_should_be_allowed_to_insert/",
+          "discussion_url": "",
+          "discussion_label": "12 comments",
+          "source_kind": "reddit",
+          "source_label": "r/MachineLearning",
+          "category_id": "ai-agents",
+          "summary": "This essentially incentivizes the system to find a way to prevent authors from offloading the reviewing and scoring decisions to LLMs. Plus, if you get lazy reviewers, you get compensated with better scores. Win win",
+          "rank_score": 230.46
+        },
+        {
+          "id": "reddit-MachineLearning-1yaf2sh",
+          "title": "EEG \"foundation models\" after two years: scaling signal, or just another benchmark zoo? [D]",
+          "url": "https://www.reddit.com/r/MachineLearning/comments/1yaf2sh/eeg_foundation_models_after_two_years_scaling/",
+          "discussion_url": "",
+          "discussion_label": "7 comments",
+          "source_kind": "reddit",
+          "source_label": "r/MachineLearning",
+          "category_id": "ai-agents",
+          "summary": "Disclosure: I am the PI of an EEG + ML research project (CURATOR, FNR-funded, run by my neurofeedback clinic, Neurofeedback Luxembourg, with the University of Luxembourg). This is a discussion post, there is nothing to sell, and I am not linking...",
+          "rank_score": 220.32
+        },
+        {
+          "id": "reddit-MachineLearning-1y9ud90",
+          "title": "Looking for project enthusiasts who are willing to work on a new project that will also be used for research. [P]",
+          "url": "https://www.reddit.com/r/MachineLearning/comments/1y9ud90/looking_for_project_enthusiasts_who_are_willing/",
+          "discussion_url": "",
+          "discussion_label": "19 comments",
+          "source_kind": "reddit",
+          "source_label": "r/MachineLearning",
+          "category_id": "ai-agents",
+          "summary": "Hey folks, I'm here to gather a small team (under 10 members) to work on a new ML Project. There's no existing ideas, foundation etc. Ie: we start from level-zero. This can be an opportunity for connections and learning new things along the way!...",
+          "rank_score": 183.18
         },
         {
           "id": "reddit-MachineLearning-1ya2ove",
@@ -139,55 +318,31 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "Hypothetically, suppose you have a PhD with a strong publication record, including two first-author papers at NeurIPS/ICML/ICLR and several other A-ranked publications. However, your research area is quite niche, with little industry demand, even...",
-          "rank_score": 221.66
+          "rank_score": 165.68
         },
         {
-          "id": "reddit-MachineLearning-1y9ud90",
-          "title": "Looking for project enthusiasts who are willing to work on a new project that will also be used for research. [P]",
-          "url": "https://www.reddit.com/r/MachineLearning/comments/1y9ud90/looking_for_project_enthusiasts_who_are_willing/",
+          "id": "reddit-LocalLLaMA-1yadii6",
+          "title": "Worth running additional GPUs through M.2 for sub-agents?",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yadii6/worth_running_additional_gpus_through_m2_for/",
           "discussion_url": "",
-          "discussion_label": "16 comments",
-          "source_kind": "reddit",
-          "source_label": "r/MachineLearning",
-          "category_id": "ai-agents",
-          "summary": "Hey folks, I'm here to gather a small team (under 10 members) to work on a new ML Project. There's no existing ideas, foundation etc. Ie: we start from level-zero. This can be an opportunity for connections and learning new things along the way!...",
-          "rank_score": 207.3
-        },
-        {
-          "id": "reddit-LocalLLaMA-1ya358u",
-          "title": "Packaged a standalone Apache-2.0 CLI (pip install tenet-lab) for MoE, reasoning, and VLM weight surgery",
-          "url": "https://i.redd.it/rsdqpqup7y4i1.png",
-          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya358u/packaged_a_standalone_apache20_cli_pip_install/",
-          "discussion_label": "2 comments",
+          "discussion_label": "29 comments",
           "source_kind": "reddit",
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
-          "summary": "",
-          "rank_score": 197.82
+          "summary": "Was thinking about running an Mi50 through M.2 to run 27b models for reliable implementation. Main model would be DS v4.1 flash which takes up the entirety of my current system. Is it worth the hassle? Would require an additional PSU, M.2 to...",
+          "rank_score": 281.86
         },
         {
-          "id": "reddit-MachineLearning-1y9iiq0",
-          "title": "Is Chip Huyen’s AI Engineering still worth reading in 2026?[D]",
-          "url": "https://www.reddit.com/r/MachineLearning/comments/1y9iiq0/is_chip_huyens_ai_engineering_still_worth_reading/",
+          "id": "reddit-LocalLLaMA-1yac650",
+          "title": "Ling 3.2 Air - pretty damn good",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yac650/ling_32_air_pretty_damn_good/",
           "discussion_url": "",
-          "discussion_label": "13 comments",
+          "discussion_label": "17 comments",
           "source_kind": "reddit",
-          "source_label": "r/MachineLearning",
+          "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
-          "summary": "Hey everyone, I’ve been thinking about picking up AI Engineering: Building Applications with Foundation Models by Chip Huyen, and I’d love to get some honest feedback from people who have actually read it. Since it came out at the end of 2024, my...",
-          "rank_score": 190.27
-        },
-        {
-          "id": "hn-50688056",
-          "title": "The Exponential Rise of Agent Instruction Files",
-          "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
-          "discussion_url": "https://news.ycombinator.com/item?id=50688056",
-          "discussion_label": "HN (37)",
-          "source_kind": "hn",
-          "source_label": "homes.cs.washington.edu",
-          "category_id": "ai-agents",
-          "summary": "",
-          "rank_score": 187.61
+          "summary": "I decided to check out the Ling 3.2 Air model that was released recently. I'd never tried a Ling model before but the various benchmarks I saw suggested it was quite good and at least competitive with QFN. I downloaded the NVFP4A16 version that...",
+          "rank_score": 277.72
         }
       ]
     },
@@ -207,67 +362,79 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
           "summary": "Setup: CarLinkit UHD + RTLSDR V4 + FiiO KB1 keyboard + modified SDR++. Finally, while driving, I can tune the radio to specific bands with a single click, and use the keyboard to fine-tune the frequency without having to tap on the screen. My...",
-          "rank_score": 239.7
-        },
-        {
-          "id": "reddit-RTLSDR-1y9ys44",
-          "title": "Akashlipi: Flight Tracking With Local Logging",
-          "url": "https://www.reddit.com/gallery/1y9ys44",
-          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1y9ys44/akashlipi_flight_tracking_with_local_logging/",
-          "discussion_label": "9 comments",
-          "source_kind": "reddit",
-          "source_label": "r/RTLSDR",
-          "category_id": "dsp-comms",
-          "summary": "Greetings, everyone. I recently got the RTL-SDR V4 dongle to diagnose connectivity issues at home. It turns out I was misinformed of its usefulness for that purpose, but was pleased to discover that this dongle is able to receive aircraft-related...",
-          "rank_score": 203.05
-        },
-        {
-          "id": "reddit-RTLSDR-1y9se37",
-          "title": "Built a personal SDR dashboard with HF/MW propagation overlays and local AI transcription",
-          "url": "https://www.reddit.com/gallery/1y9se37",
-          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1y9se37/built_a_personal_sdr_dashboard_with_hfmw/",
-          "discussion_label": "1 comments",
-          "source_kind": "reddit",
-          "source_label": "r/RTLSDR",
-          "category_id": "dsp-comms",
-          "summary": "Put together a web UI for my shortwave and medium wave listening using public WebSDR/KiwiSDR nodes. First pic is 5.935 MHz (WWCR in Nashville jumping over to Flores Island in the Azores) with ITU-R P.533 skywave hop markers on the night map....",
-          "rank_score": 176.39
+          "rank_score": 218.32
         },
         {
           "id": "reddit-DSP-1ya4s6s",
           "title": "Interpretation of Signals in Time and Geometry",
           "url": "https://www.reddit.com/r/DSP/comments/1ya4s6s/interpretation_of_signals_in_time_and_geometry/",
           "discussion_url": "",
-          "discussion_label": "Thread",
+          "discussion_label": "13 comments",
           "source_kind": "reddit",
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "Today, I’ve just realized that one of the fundamentals sometimes causes confusion while interpreting signals. I wanted to discuss, because this is quite important if you are a newbie. We keep saying that sin(x) and cos(x) correspond to x and y in...",
-          "rank_score": 154.0
+          "rank_score": 197.01
         },
         {
-          "id": "reddit-RTLSDR-1y9jxwv",
-          "title": "What antenna should I get to start?",
-          "url": "https://www.reddit.com/r/RTLSDR/comments/1y9jxwv/what_antenna_should_i_get_to_start/",
-          "discussion_url": "",
-          "discussion_label": "6 comments",
+          "id": "reddit-RTLSDR-1yad5cz",
+          "title": "T-Deck SondeTracker - An open source radiosonde hunting firmware for the LilyGO T-Deck Plus (433Mhz)",
+          "url": "https://www.reddit.com/gallery/1yad4kd",
+          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1yad5cz/tdeck_sondetracker_an_open_source_radiosonde/",
+          "discussion_label": "Thread",
           "source_kind": "reddit",
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
-          "summary": "Hello everyone, I found the rtl-sdr V4 dongle being sold on a local shop so I wanted to get it but unfortunately the kit with dipole antennas is sold out so idk what antenna to get. Here are the antennas the shop has: pajenicko.cz Should I get...",
-          "rank_score": 150.22
+          "summary": "",
+          "rank_score": 176.05
         },
         {
-          "id": "reddit-RTLSDR-1y8flpz",
-          "title": "I made a free site for listening to public KiwiSDRs from a 3D globe, with a 3D waterfall and a \"Find a voice\" button",
-          "url": "https://www.reddit.com/r/RTLSDR/comments/1y8flpz/i_made_a_free_site_for_listening_to_public/",
+          "id": "reddit-RTLSDR-1ya9neu",
+          "title": "Cable for rtl-str v3 to android recommendations?",
+          "url": "https://www.reddit.com/r/RTLSDR/comments/1ya9neu/cable_for_rtlstr_v3_to_android_recommendations/",
           "discussion_url": "",
-          "discussion_label": "12 comments",
+          "discussion_label": "5 comments",
           "source_kind": "reddit",
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
-          "summary": "I've been building Skydial, a web app for listening to the public KiwiSDR receivers around the world: lmnop.games Pick a dot on the globe (800+ receivers) and you get a live 3D waterfall. Tap a ridge and it tunes to that station in the right...",
-          "rank_score": 139.3
+          "summary": "Can someone please give me the name model for the the proper cable to plug my dongle into my android?",
+          "rank_score": 175.59
+        },
+        {
+          "id": "reddit-RTLSDR-1yam70g",
+          "title": "Built RF-C2 from the ground up - a receive-only SDR monitoring and command-and-control console for RF/spectrum awareness",
+          "url": "https://www.reddit.com/gallery/1yam70g",
+          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1yam70g/built_rfc2_from_the_ground_up_a_receiveonly_sdr/",
+          "discussion_label": "Thread",
+          "source_kind": "reddit",
+          "source_label": "r/RTLSDR",
+          "category_id": "dsp-comms",
+          "summary": "→ Multi-SDR support via SoapySDR (RTL-SDR, HackRF, LimeSDR, USRP, Airspy, PlutoSDR) → Real-time spectrum + waterfall display with contact detection and tactical radar plot → TAK (Cursor-on-Target) integration - binds directly into ATAK/WinTAK as...",
+          "rank_score": 172.77
+        },
+        {
+          "id": "reddit-RTLSDR-1y9se37",
+          "title": "Built a personal SDR dashboard with HF/MW propagation overlays and local AI transcription",
+          "url": "https://www.reddit.com/gallery/1y9se37",
+          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1y9se37/built_a_personal_sdr_dashboard_with_hfmw/",
+          "discussion_label": "4 comments",
+          "source_kind": "reddit",
+          "source_label": "r/RTLSDR",
+          "category_id": "dsp-comms",
+          "summary": "Put together a web UI for my shortwave and medium wave listening using public WebSDR/KiwiSDR nodes. First pic is 5.935 MHz (WWCR in Nashville jumping over to Flores Island in the Azores) with ITU-R P.533 skywave hop markers on the night map....",
+          "rank_score": 170.32
+        },
+        {
+          "id": "hn-50690211",
+          "title": "The cost of misdiagnosing a performance problem",
+          "url": "https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
+          "discussion_url": "https://news.ycombinator.com/item?id=50690211",
+          "discussion_label": "HN (2)",
+          "source_kind": "hn",
+          "source_label": "modernleader.is",
+          "category_id": "dsp-comms",
+          "summary": "",
+          "rank_score": 120.1
         },
         {
           "id": "reddit-DSP-1y5k4or",
@@ -279,7 +446,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "Hi community, I might have to move soon, so I'm trying to downsize on my textbook collections. Which of these would be best to keep as good reference for years to come? Should I just keep all of them, or one or two? I would appreciate your...",
-          "rank_score": 120.76
+          "rank_score": 118.23
         },
         {
           "id": "reddit-DSP-1y7y61k",
@@ -291,7 +458,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "I have seen some video of a very interesting explanation of how Ukraine attacked the Crimea bridge. And it was talking to some very advanced DSP stuff. Is that Ukraine tech or they’re getting help from somewhere?",
-          "rank_score": 119.97
+          "rank_score": 115.05
         },
         {
           "id": "reddit-DSP-1y3pqor",
@@ -303,43 +470,31 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "Hello all, I was recently hired as a Radar Signal Processing Engineer. During onboarding, I was working on MIMO, linear algebra, field issues, light data science. Our team just got reorganized, and the roles were split up. Each person is now...",
-          "rank_score": 112.31
+          "rank_score": 110.57
         },
         {
-          "id": "reddit-DSP-1y5rdvn",
-          "title": "How to approach Digital Signal Processing?",
-          "url": "https://www.reddit.com/r/DSP/comments/1y5rdvn/how_to_approach_digital_signal_processing/",
+          "id": "reddit-DSP-1y4nt1e",
+          "title": "Hiring: Audio DSP Engineer - Palo Alto, CA (Onsite)",
+          "url": "https://www.reddit.com/r/DSP/comments/1y4nt1e/hiring_audio_dsp_engineer_palo_alto_ca_onsite/",
           "discussion_url": "",
-          "discussion_label": "10 comments",
+          "discussion_label": "20 comments",
           "source_kind": "reddit",
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
-          "summary": "Hello everyone, I recently finished my semester with Signals and Systems, and looking at my end semester exam it doesn't seem likely I'll be getting good marks in that. Next semester we have DSP which according to our professors is amongst the...",
-          "rank_score": 106.12
+          "summary": "​ Hey Everyone, We're looking for an Audio DSP Engineer to join us in Palo Alto, CA. Quick details: • Location: Palo Alto, CA • Rate: Flexible and open to discussion • Accommodation: We can help provide it • Visa: Unfortunately, we can't sponsor...",
+          "rank_score": 110.09
         },
         {
-          "id": "reddit-RTLSDR-1y8qwlp",
-          "title": "bored over Thanksgiving.. so I built this.",
-          "url": "https://www.youtube.com/watch?v=jsTkkFJOP70",
-          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1y8qwlp/bored_over_thanksgiving_so_i_built_this/",
-          "discussion_label": "13 comments",
-          "source_kind": "reddit",
-          "source_label": "r/RTLSDR",
-          "category_id": "dsp-comms",
-          "summary": "github.com",
-          "rank_score": 138.71
-        },
-        {
-          "id": "reddit-RTLSDR-1y7hc7b",
-          "title": "Repurpose a ~$10 LTE modem as an SDR receiver (OpenStick)",
-          "url": "https://i.redd.it/4t2bvi4jfb4i1.jpeg",
-          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1y7hc7b/repurpose_a_10_lte_modem_as_an_sdr_receiver/",
+          "id": "reddit-RTLSDR-1y9ys44",
+          "title": "Akashlipi: Flight Tracking With Local Logging",
+          "url": "https://www.reddit.com/gallery/1y9ys44",
+          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1y9ys44/akashlipi_flight_tracking_with_local_logging/",
           "discussion_label": "9 comments",
           "source_kind": "reddit",
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
-          "summary": "kucu.io",
-          "rank_score": 129.96
+          "summary": "Greetings, everyone. I recently got the RTL-SDR V4 dongle to diagnose connectivity issues at home. It turns out I was misinformed of its usefulness for that purpose, but was pleased to discover that this dongle is able to receive aircraft-related...",
+          "rank_score": 164.14
         }
       ]
     },
@@ -350,40 +505,64 @@ window.__DISTILL_FEED__ = {
       "description": "FPGA/RTL, RISC-V, Edge-AI silicon, microcontrollers, PCB hardware, robotics, control systems, and electrical machines.",
       "items": [
         {
+          "id": "reddit-ControlTheory-1yaazkp",
+          "title": "What Are the Most Common Unsolved Problems in the GNC Industry?",
+          "url": "https://www.reddit.com/r/ControlTheory/comments/1yaazkp/what_are_the_most_common_unsolved_problems_in_the/",
+          "discussion_url": "",
+          "discussion_label": "28 comments",
+          "source_kind": "reddit",
+          "source_label": "r/ControlTheory",
+          "category_id": "embedded-control",
+          "summary": "I'm interested in hearing from engineers currently working in Guidance, Navigation, and Control (GNC), particularly in the aerospace industry. What are some of the specific technical challenges or recurring problems you encounter in your...",
+          "rank_score": 259.23
+        },
+        {
           "id": "reddit-FPGA-1y9tpsa",
           "title": "Icey, a highschooler's FPGA board",
           "url": "https://www.reddit.com/gallery/1y9tpsa",
           "discussion_url": "https://www.reddit.com/r/FPGA/comments/1y9tpsa/icey_a_highschoolers_fpga_board/",
-          "discussion_label": "3 comments",
+          "discussion_label": "6 comments",
           "source_kind": "reddit",
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "trying to learn Verilog, I realized there was a lack of accessible resources compiled together, and a lack of something practical to learn on. that's why I created Icey (GitHub), an Uno-sized iCE40-UP5K board with display! you can see a demo of...",
-          "rank_score": 244.56
+          "rank_score": 243.83
         },
         {
           "id": "reddit-FPGA-1ya37d5",
           "title": "Video Experimenter Card",
           "url": "https://i.redd.it/war1n1ge7y4i1.jpeg",
           "discussion_url": "https://www.reddit.com/r/FPGA/comments/1ya37d5/video_experimenter_card/",
-          "discussion_label": "Thread",
+          "discussion_label": "10 comments",
           "source_kind": "reddit",
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "Just wanted to share this eurorack card I created for the Tang Nano 9k. I am trying to learn about FPGAs and video processing (work in broadcast, so interesting and potentially useful). The card started off using an ADV7182a video ADC and an...",
-          "rank_score": 241.81
+          "rank_score": 230.61
         },
         {
           "id": "reddit-electronics-1y9z8wj",
           "title": "John Blankenbaker, maker of the Kenbak-1 computer passes away",
           "url": "https://www.kenbak.com/johnblankenbaker",
           "discussion_url": "https://www.reddit.com/r/electronics/comments/1y9z8wj/john_blankenbaker_maker_of_the_kenbak1_computer/",
-          "discussion_label": "1 comments",
+          "discussion_label": "2 comments",
           "source_kind": "reddit",
           "source_label": "r/electronics",
           "category_id": "embedded-control",
           "summary": "",
-          "rank_score": 190.26
+          "rank_score": 185.99
+        },
+        {
+          "id": "reddit-FPGA-1yalk88",
+          "title": "Optiver interview",
+          "url": "https://www.reddit.com/r/FPGA/comments/1yalk88/optiver_interview/",
+          "discussion_url": "",
+          "discussion_label": "Thread",
+          "source_kind": "reddit",
+          "source_label": "r/FPGA",
+          "category_id": "embedded-control",
+          "summary": "# I am interviewing at Optiver for an FPGA Engineering Internship have the phone screening next week, what should I expect?. I know that after the recruiter call if I was selected I have a 45-minute technical interview with a FPGA engineer. What...",
+          "rank_score": 171.41
         },
         {
           "id": "reddit-FPGA-1y9y9t7",
@@ -395,31 +574,19 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "Over the next 24 days we will be releasing one of the FPGA Horizons talks every day on our YouTube Channel youtube.com",
-          "rank_score": 185.36
+          "rank_score": 171.05
         },
         {
-          "id": "reddit-FPGA-1y8hwzx",
-          "title": "It's just a warning, right?",
-          "url": "https://i.redd.it/iy5q0yn0qk4i1.png",
-          "discussion_url": "https://www.reddit.com/r/FPGA/comments/1y8hwzx/its_just_a_warning_right/",
-          "discussion_label": "8 comments",
-          "source_kind": "reddit",
-          "source_label": "r/FPGA",
-          "category_id": "embedded-control",
-          "summary": "",
-          "rank_score": 183.84
-        },
-        {
-          "id": "reddit-FPGA-1y9zgxu",
-          "title": "A 4K SuperStation One FPGA Console Is In The Works",
-          "url": "https://retrododo.com/a-4k-superstation-one-fpga-console-is-in-the-works/",
-          "discussion_url": "https://www.reddit.com/r/FPGA/comments/1y9zgxu/a_4k_superstation_one_fpga_console_is_in_the_works/",
+          "id": "reddit-FPGA-1yal8x1",
+          "title": "HW accelerator vs Ai for HW offer (intern)",
+          "url": "https://www.reddit.com/r/FPGA/comments/1yal8x1/hw_accelerator_vs_ai_for_hw_offer_intern/",
+          "discussion_url": "",
           "discussion_label": "Thread",
           "source_kind": "reddit",
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
-          "summary": "",
-          "rank_score": 164.36
+          "summary": "EE student deciding between two year long internships at major semiconductor companies. • ⁠Hardware Accelerator RTL Design: 37/hr • ⁠Applied AI for HW: 49hr Previously interned in verification and built automation/AI tooling. Long term interests...",
+          "rank_score": 167.78
         },
         {
           "id": "reddit-ControlTheory-1y5c95e",
@@ -431,7 +598,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "I've been studying Lyapunov stability and PID control through the animated videos of **Prof. Giordano Scarciotti** (Imperial College London, YouTube channel *Prof Gio*), and put together two slide decks for my own study: * **Lyapunov stability...",
-          "rank_score": 161.76
+          "rank_score": 158.49
         },
         {
           "id": "reddit-ControlTheory-1y79g6t",
@@ -443,7 +610,19 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "I’m looking for a source of motivation myself. What do you plan to do with this skill? Why control theory? Why not machine learning or robotics or something?",
-          "rank_score": 149.06
+          "rank_score": 144.28
+        },
+        {
+          "id": "reddit-electronics-1yaap8t",
+          "title": "GitHub - bve/OpenOSC: Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
+          "url": "https://github.com/bve/OpenOSC",
+          "discussion_url": "https://www.reddit.com/r/electronics/comments/1yaap8t/github_bveopenosc_opensource_oscilloscope/",
+          "discussion_label": "Thread",
+          "source_kind": "reddit",
+          "source_label": "r/electronics",
+          "category_id": "embedded-control",
+          "summary": "",
+          "rank_score": 120.01
         },
         {
           "id": "reddit-ControlTheory-1y7wjc9",
@@ -455,7 +634,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "# Overview I have been coding a PID control system for a 2D birotor drone in python, using pygame to display the simulated drone graphically. The controller achieves its goal of moving the drone towards the mouse position, but causes it to...",
-          "rank_score": 121.71
+          "rank_score": 116.8
         },
         {
           "id": "reddit-ControlTheory-1y85k9b",
@@ -467,31 +646,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "If Claude can solve the Riemann hypothesis, this shit can stabilize and estimate a system using solid engineering judgment. Are we cooked? I just signed an offer for GNC Engi and I’m not trynna go unemployed in 3 years haha",
-          "rank_score": 121.33
-        },
-        {
-          "id": "reddit-ControlTheory-1y8i10d",
-          "title": "Testing long-run consistency of an EKF on a hybrid production-line model",
-          "url": "https://www.reddit.com/r/ControlTheory/comments/1y8i10d/testing_longrun_consistency_of_an_ekf_on_a_hybrid/",
-          "discussion_url": "",
-          "discussion_label": "7 comments",
-          "source_kind": "reddit",
-          "source_label": "r/ControlTheory",
-          "category_id": "embedded-control",
-          "summary": "We run an extended Kalman filter on a production-line model: six physical states (oil temperature, pressure, seal wear, bearing damage, welder temperature, electrode tip wear) augmented with two model-error states for the energy balances....",
-          "rank_score": 120.39
-        },
-        {
-          "id": "reddit-FPGA-1y94t92",
-          "title": "ITCH Orderbook on FPGA, would like feedback before i run it on the board.",
-          "url": "https://i.redd.it/jmmop3288q4i1.png",
-          "discussion_url": "https://www.reddit.com/r/FPGA/comments/1y94t92/itch_orderbook_on_fpga_would_like_feedback_before/",
-          "discussion_label": "4 comments",
-          "source_kind": "reddit",
-          "source_label": "r/FPGA",
-          "category_id": "embedded-control",
-          "summary": "I built an FPGA that reads NASDAQ ITCH data off 1G Ethernet, rebuilds the order book for one stock, and sends the best bid and offer back as a UDP packet after every update. It runs on an old XUPV5 board I borrowed from my college lab. That means...",
-          "rank_score": 154.55
+          "rank_score": 115.91
         }
       ]
     },
@@ -502,156 +657,157 @@ window.__DISTILL_FEED__ = {
       "description": "High-signal Hacker News engineering deep-dives, C++/Rust/Python performance, operating systems, and architecture.",
       "items": [
         {
-          "id": "hn-50714945",
-          "title": "Advent of Code 2026",
-          "url": "https://adventofcode.com/2026",
-          "discussion_url": "https://news.ycombinator.com/item?id=50714945",
-          "discussion_label": "HN (196)",
+          "id": "hn-50722317",
+          "title": "Warren Buffett has died",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "discussion_url": "https://news.ycombinator.com/item?id=50722317",
+          "discussion_label": "HN (420)",
           "source_kind": "hn",
-          "source_label": "adventofcode.com",
+          "source_label": "cnbc.com",
           "category_id": "systems-pulse",
-          "summary": "",
-          "rank_score": 528.68
+          "summary": "berkshirehathaway.com nbcnews.com",
+          "rank_score": 582.65
         },
         {
-          "id": "hn-50714812",
-          "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-          "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50714812",
-          "discussion_label": "HN (95)",
+          "id": "hn-50718402",
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "discussion_url": "https://news.ycombinator.com/item?id=50718402",
+          "discussion_label": "HN (419)",
           "source_kind": "hn",
-          "source_label": "husseinsaleh.com",
+          "source_label": "aboutamazon.com",
           "category_id": "systems-pulse",
-          "summary": "",
-          "rank_score": 466.37
+          "summary": "techcrunch.com huggingface.co , huggingface.co",
+          "rank_score": 475.65
         },
         {
-          "id": "hn-50713966",
-          "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-          "discussion_url": "https://news.ycombinator.com/item?id=50713966",
-          "discussion_label": "HN (143)",
+          "id": "hn-50720975",
+          "title": "GTA 6 and the weaponization of copyright",
+          "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50720975",
+          "discussion_label": "HN (172)",
           "source_kind": "hn",
-          "source_label": "lkml.iu.edu",
+          "source_label": "blog.dera.page",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 446.48
+          "rank_score": 441.41
         },
         {
-          "id": "hn-50712373",
-          "title": "Bob's Company",
-          "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50712373",
-          "discussion_label": "HN (213)",
+          "id": "hn-50717648",
+          "title": "Michael Caine has died",
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50717648",
+          "discussion_label": "HN (161)",
           "source_kind": "hn",
-          "source_label": "lucumr.pocoo.org",
+          "source_label": "deadline.com",
+          "category_id": "systems-pulse",
+          "summary": "bbc.com theguardian.com nytimes.com , archive.is",
+          "rank_score": 421.82
+        },
+        {
+          "id": "hn-50716305",
+          "title": "Cryptopocalypse",
+          "url": "https://www.argmin.net/p/cryptopocalypse",
+          "discussion_url": "https://news.ycombinator.com/item?id=50716305",
+          "discussion_label": "HN (276)",
+          "source_kind": "hn",
+          "source_label": "argmin.net",
+          "category_id": "systems-pulse",
+          "summary": "fastcompany.com",
+          "rank_score": 413.71
+        },
+        {
+          "id": "hn-50717444",
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=50717444",
+          "discussion_label": "HN (114)",
+          "source_kind": "hn",
+          "source_label": "astral.sh",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 430.03
+          "rank_score": 402.53
+        },
+        {
+          "id": "hn-50719485",
+          "title": "ATProto's private data protocol is now in beta",
+          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+          "discussion_url": "https://news.ycombinator.com/item?id=50719485",
+          "discussion_label": "HN (101)",
+          "source_kind": "hn",
+          "source_label": "atproto.com",
+          "category_id": "systems-pulse",
+          "summary": "",
+          "rank_score": 398.88
         },
         {
           "id": "hn-50715275",
           "title": "Micromorts - visualizing your chances of dying doing everyday activities",
           "url": "https://hugo0.com/micromorts",
           "discussion_url": "https://news.ycombinator.com/item?id=50715275",
-          "discussion_label": "HN (49)",
+          "discussion_label": "HN (167)",
           "source_kind": "hn",
           "source_label": "hugo0.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 429.49
+          "rank_score": 372.7
+        },
+        {
+          "id": "hn-50720734",
+          "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+          "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+          "discussion_url": "https://news.ycombinator.com/item?id=50720734",
+          "discussion_label": "HN (38)",
+          "source_kind": "hn",
+          "source_label": "today.ucsd.edu",
+          "category_id": "systems-pulse",
+          "summary": "2k.com",
+          "rank_score": 372.48
         },
         {
           "id": "hn-50713342",
           "title": "Goals don't work. Rely on your values",
           "url": "https://adam.ci/train/goals-do-not-work/",
           "discussion_url": "https://news.ycombinator.com/item?id=50713342",
-          "discussion_label": "HN (82)",
+          "discussion_label": "HN (167)",
           "source_kind": "hn",
           "source_label": "adam.ci",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 411.07
+          "rank_score": 360.09
         },
         {
-          "id": "hn-50707834",
-          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-          "url": "https://cirg.org/statements/1/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50707834",
-          "discussion_label": "HN (401)",
+          "id": "hn-50712143",
+          "title": "C++ needs to catch up",
+          "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+          "discussion_url": "https://news.ycombinator.com/item?id=50712143",
+          "discussion_label": "HN (328)",
           "source_kind": "hn",
-          "source_label": "cirg.org",
+          "source_label": "vinniefalco.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 383.77
+          "rank_score": 355.95
         },
         {
-          "id": "hn-50707866",
-          "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-          "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50707866",
-          "discussion_label": "HN (453)",
+          "id": "hn-50717614",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50717614",
+          "discussion_label": "HN (47)",
           "source_kind": "hn",
-          "source_label": "mediaplaynews.com",
+          "source_label": "blog.google",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 381.6
-        },
-        {
-          "id": "hn-50706635",
-          "title": "Writing a paper is no longer a signal",
-          "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50706635",
-          "discussion_label": "HN (273)",
-          "source_kind": "hn",
-          "source_label": "lemire.me",
-          "category_id": "systems-pulse",
-          "summary": "",
-          "rank_score": 346.12
-        },
-        {
-          "id": "hn-50709211",
-          "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-          "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-          "discussion_url": "https://news.ycombinator.com/item?id=50709211",
-          "discussion_label": "HN (159)",
-          "source_kind": "hn",
-          "source_label": "health.clevelandclinic.org",
-          "category_id": "systems-pulse",
-          "summary": "",
-          "rank_score": 342.35
-        },
-        {
-          "id": "hn-50707904",
-          "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-          "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-          "discussion_url": "https://news.ycombinator.com/item?id=50707904",
-          "discussion_label": "HN (155)",
-          "source_kind": "hn",
-          "source_label": "github.com",
-          "category_id": "systems-pulse",
-          "summary": "",
-          "rank_score": 334.75
-        },
-        {
-          "id": "hn-50710269",
-          "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-          "url": "https://blog.cloudflare.com/open-clairic/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50710269",
-          "discussion_label": "HN (49)",
-          "source_kind": "hn",
-          "source_label": "blog.cloudflare.com",
-          "category_id": "systems-pulse",
-          "summary": "",
-          "rank_score": 330.28
+          "rank_score": 350.75
         }
       ]
     }
   ],
   "errors": [
-    "LK Policy & Grid: HTTP Error 429: Too Many Requests",
-    "EconomyNext / Daily FT: HTTP Error 429: Too Many Requests",
-    "LK Engineering Cos: HTTP Error 429: Too Many Requests"
+    "arXiv:cs.AI: HTTP Error 403: Forbidden",
+    "arXiv:cs.LG: HTTP Error 403: Forbidden",
+    "arXiv:eess.SP: HTTP Error 403: Forbidden",
+    "arXiv:eess.SY: HTTP Error 403: Forbidden"
   ],
   "cache_hit": false
 };
