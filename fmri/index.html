@@ -1,0 +1,1850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1018" />
+  <title>fMRI PINN 1-Hour Visual Course | Shya Sem 5</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+  <style>
+    :root {
+      --bg: #0b1018;
+      --surface: #111824;
+      --surface-2: #162030;
+      --border: rgba(148, 163, 184, 0.18);
+      --border-strong: rgba(56, 189, 248, 0.36);
+      --fg: #e6edf6;
+      --muted: #9fb0c7;
+      --cyan: #38bdf8;
+      --emerald: #34d399;
+      --coral: #fb7185;
+      --amber: #fbbf24;
+      --purple: #c084fc;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--fg); }
+    body {
+      margin: 0;
+      padding: 0 0 72px 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      font-size: 16.5px;
+      line-height: 1.72;
+      background: var(--bg);
+      color: var(--fg);
+      overflow-x: hidden;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 16, 24, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .progress-track {
+      height: 3px;
+      width: 100%;
+      background: rgba(255,255,255,0.05);
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--cyan), var(--emerald));
+      transition: width 0.12s linear;
+    }
+    .nav-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav-inner::-webkit-scrollbar { display: none; }
+    .nav-pill {
+      flex: 0 0 auto;
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      transition: all 0.15s ease;
+    }
+    .nav-pill.active, .nav-pill:hover {
+      color: #06121d;
+      background: var(--cyan);
+      border-color: var(--cyan);
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 20px 16px;
+    }
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 20px 18px;
+      margin-bottom: 26px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 25px;
+      line-height: 1.28;
+      margin: 0 0 10px 0;
+      color: #f8fafc;
+    }
+    h2 {
+      font-size: 21.5px;
+      line-height: 1.32;
+      margin: 0 0 12px 0;
+      color: #f8fafc;
+    }
+    h3 {
+      font-size: 17.5px;
+      line-height: 1.38;
+      margin: 24px 0 8px 0;
+      color: var(--cyan);
+    }
+    p { margin: 0 0 15px 0; color: var(--fg); }
+    ul, ol { margin: 0 0 16px 0; padding-left: 20px; }
+    li { margin-bottom: 9px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: rgba(148, 163, 184, 0.14);
+      color: #bae6fd;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .chunk-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 16px;
+      margin-bottom: 30px;
+      scroll-margin-top: 64px;
+    }
+    @media (min-width: 680px) {
+      .chunk-section { padding: 28px 26px; }
+      h1 { font-size: 29px; }
+      h2 { font-size: 24px; }
+    }
+    .hook-box {
+      background: rgba(56, 189, 248, 0.07);
+      border-left: 3px solid var(--cyan);
+      padding: 13px 15px;
+      border-radius: 0 10px 10px 0;
+      margin: 14px 0 18px 0;
+      color: #dbeafe;
+    }
+    .rule-box {
+      background: rgba(52, 211, 153, 0.08);
+      border: 1px solid rgba(52, 211, 153, 0.32);
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin: 18px 0;
+    }
+    .warn-box {
+      background: rgba(251, 191, 36, 0.08);
+      border: 1px solid rgba(251, 191, 36, 0.32);
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin: 18px 0;
+    }
+    .math-card {
+      background: #0d131d;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 14px;
+      margin: 16px 0;
+      overflow-x: auto;
+      text-align: center;
+    }
+    .math-legend {
+      text-align: left;
+      font-size: 14.5px;
+      color: var(--muted);
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+
+    /* Interactive 3D Widget Shell */
+    .sim-card {
+      background: #090d14;
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 14px;
+      padding: 12px;
+      margin: 18px 0 22px 0;
+    }
+    .sim-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .sim-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--fg);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .sim-btn.active {
+      background: var(--cyan);
+      color: #04111d;
+      border-color: var(--cyan);
+    }
+    .speed-ctl {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--muted);
+      font-family: ui-monospace, monospace;
+    }
+    .speed-ctl input[type="range"] {
+      width: 78px;
+      accent-color: var(--cyan);
+    }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 720px) {
+      .sim-grid {
+        grid-template-columns: 7fr 5fr;
+      }
+    }
+    .gl-stage {
+      position: relative;
+      height: 255px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: radial-gradient(circle at 50% 44%, rgba(36, 28, 58, 0.52), rgba(8, 12, 19, 0.98));
+      overflow: hidden;
+      touch-action: none;
+      cursor: grab;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    @media (min-width: 720px) {
+      .gl-stage { height: 295px; }
+    }
+    .gl-stage:active { cursor: grabbing; }
+    .gl-stage canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .hud-top {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      right: 8px;
+      font-family: ui-monospace, monospace;
+      font-size: 11px;
+      line-height: 1.35;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: rgba(6, 10, 16, 0.78);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: var(--emerald);
+      pointer-events: none;
+    }
+    .hud-bottom {
+      position: absolute;
+      bottom: 7px;
+      left: 8px;
+      font-family: ui-monospace, monospace;
+      font-size: 10.5px;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: rgba(6, 10, 16, 0.68);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: #cbd5e1;
+      pointer-events: none;
+    }
+    .side-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      background: rgba(17, 24, 36, 0.75);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+    }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 10px;
+      font-family: ui-monospace, monospace;
+      font-size: 11.5px;
+    }
+    .stat-row { display: flex; justify-content: space-between; }
+    .plot-box {
+      width: 100%;
+      height: 155px;
+      background: #080c13;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: block;
+    }
+    .sim-caption {
+      font-size: 12px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+
+    /* Check Question Accordion */
+    .check-card {
+      margin-top: 22px;
+      background: #0d1522;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 12px;
+      padding: 15px;
+    }
+    .check-q {
+      font-weight: 600;
+      color: #f1f5f9;
+      margin-bottom: 10px;
+    }
+    .reveal-btn {
+      appearance: none;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--cyan);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 8px;
+      padding: 7px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .check-ans {
+      display: none;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      color: #d1fae5;
+      font-size: 15px;
+    }
+    .check-ans.open { display: block; }
+
+    .cheat-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+    .cheat-table th, .cheat-table td {
+      border-bottom: 1px solid var(--border);
+      padding: 9px 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .cheat-table th { color: var(--cyan); font-size: 12.5px; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="progress-track"><div id="prog" class="progress-bar"></div></div>
+    <nav class="nav-inner">
+      <a class="nav-pill active" href="#overview">Map</a>
+      <a class="nav-pill" href="#part1">1. BOLD &amp; 3T</a>
+      <a class="nav-pill" href="#part2">2. Balloon ODEs</a>
+      <a class="nav-pill" href="#part3">3. Paper 2</a>
+      <a class="nav-pill" href="#part4">4. Paper 1 PINN</a>
+      <a class="nav-pill" href="#meeting">Dr. Ruwan Q&amp;A</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- HELICOPTER MAP -->
+    <section id="overview" class="hero-card">
+      <span class="eyebrow">1-Hour Zero-to-Hero Pocket Course</span>
+      <h1>Your fMRI PINN Project, Explained Gently From Zero</h1>
+      <p>Morning babe! ☕ Take a breath. You do not need any background to read this on your Pixel 7. Every single part has a touch-rotatable 3D visual first, plain human words second, and the exact paper details right after.</p>
+
+      <h3>Your 2-Minute Helicopter Reminder</h3>
+      <ul>
+        <li><strong>Supervisor &amp; Team:</strong> You are in a <strong>4-person research group</strong> under <strong>Dr. Ruwan Ranaweera</strong>.</li>
+        <li><strong>Paper 2 (Dr. Ruwan's own paper, <em>The Problem</em>):</strong> When you play a quick sound inside an MRI scanner, the brain's blood wave takes <code>20</code> to <code>30 seconds</code> to settle down. When sounds play every <code>4 seconds</code>, their slow blood waves crash into each other and overlap. Dr. Ruwan separated them by subtracting earlier waves and fitting a blood-vessel physics model called the <strong>Balloon Model</strong> using MATLAB's classic curve-fitter (<code>lsqcurvefit</code>). His curve fit was great (<code>CC &gt; 0.98</code>), <strong>but</strong> the internal biology numbers were <strong>non-identifiable</strong>: many totally different biology numbers drew the exact same curve!</li>
+        <li><strong>Paper 1 (Avaria et al. 2026, <em>The New Tool</em>, "PINN-ing the Balloon"):</strong> Instead of classic curve-fitting, these authors trained a <strong>Physics-Informed Neural Network (PINN)</strong> that fits noisy MRI data while obeying the Balloon Model's differential equations inside its loss function. They also trained it <strong>100 times from random starts</strong> (an ensemble) to measure honestly which shape features stay stable and which ones drift.</li>
+        <li><strong>Your Exact Role:</strong> Apply Paper 1's PINN + 100-restart uncertainty method to Dr. Ruwan's overlapping auditory problem in Paper 2. Out of the 4 teammates, you are the <strong>Neural Network &amp; Comparison Lead</strong>: you build the PINN and run the fair head-to-head comparison against the MATLAB baseline!</li>
+      </ul>
+    </section>
+
+    <!-- PART 1 -->
+    <section id="part1" class="chunk-section">
+      <span class="eyebrow">Part 1 of 4 (~12 mins)</span>
+      <h2>How Can a Slow Magnet Camera See a Fast Sound?</h2>
+
+      <div class="hook-box">
+        Picture lying inside a giant hospital MRI tunnel wearing headphones. A short <code>750 ms</code> sound chirp plays into your ears, sweeping upward like a quick whistle from <code>450 Hz</code> to <code>950 Hz</code>. Inside your brain, hearing neurons fire electrical spikes in <strong>1 millisecond</strong>. Yet the MRI scanner only snaps one blurry 3D brain photo every <strong>1 second</strong>! <em>Wait... if the electrical spikes finish in a thousandth of a second, what on earth is that slow camera actually filming for the next 25 seconds?</em>
+      </div>
+
+      <!-- 3D SCENE 1 -->
+      <div class="sim-card">
+        <div class="sim-toolbar">
+          <div class="btn-row">
+            <button id="s1-chirp" class="sim-btn active">Play 750 ms Chirp</button>
+            <button id="s1-noise" class="sim-btn">Scanner Bang (Right PAC)</button>
+          </div>
+          <label class="speed-ctl">
+            <span>Speed</span>
+            <input id="s1-speed" type="range" min="0" max="2.5" step="0.05" value="1.0" />
+            <span id="s1-spval">1.00x</span>
+          </label>
+        </div>
+        <div class="sim-grid">
+          <div id="s1-stage" class="gl-stage">
+            <canvas id="s1-gl"></canvas>
+            <div id="s1-hud" class="hud-top">Resting Voxel: Purple deoxy magnets dephase spins</div>
+            <div class="hud-bottom">1-Finger Drag 360 deg | Gold Ring = 3T RF Coil</div>
+          </div>
+          <div class="side-panel">
+            <div class="stat-grid">
+              <div class="stat-row"><span style="color:var(--emerald)">BOLD PSC:</span><span id="s1-bold">+0.00%</span></div>
+              <div class="stat-row"><span style="color:var(--cyan)">Spin Sync:</span><span id="s1-sync">62%</span></div>
+              <div class="stat-row"><span style="color:var(--coral)">Red Oxy:</span><span id="s1-oxy">50%</span></div>
+              <div class="stat-row"><span style="color:var(--purple)">Deoxy q:</span><span id="s1-q">1.00</span></div>
+            </div>
+            <canvas id="s1-plot" class="plot-box"></canvas>
+            <div class="sim-caption">
+              Watch the green spinning water-proton needles outside the vein! When fresh <span style="color:var(--coral)">red oxygenated blood</span> flushes out <span style="color:var(--purple)">purple magnetic deoxyhemoglobin</span>, the needles stay in sync longer and <span style="color:var(--emerald)">BOLD</span> glows bright around 5s.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3>1. The scanner sees neighborhoods (<code>Voxels</code>), never single neurons</h3>
+      <p>An fMRI scanner can never see one neuron by itself. Instead, it slices your brain into tiny 3D cubes about <code>2</code> to <code>3 mm</code> wide.</p>
+      <p>Engineers call each 3D pixel cube a <strong>voxel</strong> (the glowing outer box in the 3D scene above). One single voxel holds <strong>hundreds of thousands of neurons</strong> packed tightly alongside microscopic arteries and veins.</p>
+
+      <h3>2. Where sound lands (<code>Heschl's gyrus</code>) and Dr. Ruwan's Left/Right quirk</h3>
+      <p>When that sound chirp enters your ear, your inner ear (the snail-shaped cochlea) sorts frequencies like a piano keyboard (called <strong>tonotopy</strong>) and sends electrical spikes up to the temporal lobes right above your ears.</p>
+      <p>Tucked inside a deep groove there sits a little ridge called <strong>Heschl's gyrus</strong>. That ridge holds your <strong>Primary Auditory Cortex</strong>, written as <strong>PAC</strong> or <strong>A1</strong>.</p>
+      <p>Here is a signature finding from Dr. Ruwan's earlier work that you should remember: your left and right sides do not react the same way! Left PAC leans toward speech, while <strong>Right PAC is much more sensitive to loud MRI scanner banging</strong>. An MRI scanner bangs at up to <code>130 dB</code> like a jackhammer (called <strong>Imaging Acoustic Noise</strong>, or <strong>IAN</strong>), so the scanner's own noise constantly triggers background blood waves in your hearing cortex!</p>
+
+      <h3>3. Hungry cells trigger an over-generous flood of fresh blood</h3>
+      <p>Firing electrical spikes and pumping sodium and potassium ions back across cell walls burns fuel (<code>ATP</code>) fast. Your brain keeps almost zero spare fuel in storage, so it calls for fresh blood delivery right away.</p>
+      <p>Within <code>1</code> to <code>2 seconds</code> after the sound, tiny local arteries open wide and flood that neighborhood with fresh oxygen-rich blood. Here is the wild biological twist: your arteries <strong>over-deliver</strong>! They send <strong>way more fresh oxygenated blood than the tired cells actually use</strong>.</p>
+
+      <h3>4. The tiny stray-magnet washout trick (<code>Deoxyhemoglobin</code> and \(T_2^*\))</h3>
+      <p>How does a <code>3 Tesla</code> MRI magnet (<code>60,000</code> times stronger than Earth's field) notice blood oxygen changing?</p>
+      <p>Your brain is full of water, and every hydrogen proton spins like a tiny compass needle lined up with the main magnet. The golden RF head coil zaps those protons sideways so they spin together in sync and induce a clean voltage back in the coil.</p>
+      <p>Now compare the two kinds of blood spheres flowing inside the 3D vein above:</p>
+      <ul>
+        <li><strong>Red spheres (blood WITH oxygen, <code>oxyhemoglobin</code>):</strong> Magnetically quiet and invisible (diamagnetic). Nearby water protons keep spinning smoothly together, so the MRI voxel stays <strong>bright</strong>.</li>
+        <li><strong>Purple spheres (used blood WITHOUT oxygen, <code>deoxyhemoglobin</code>):</strong> Once hemoglobin drops off oxygen, exposed iron atoms turn each cell into a <strong>tiny stray magnet</strong> (paramagnetic)! Those stray magnets warp the local magnetic field, making nearby water protons wobble at mismatched speeds, fall out of sync fast (<strong>spin dephasing</strong>), and dim the signal early.</li>
+      </ul>
+      <p>MRI engineers give a special name to that fast transverse signal decay time with magnetic messiness included:</p>
+
+      <div class="math-card">
+        $$T_2^*$$
+        <div class="math-legend">
+          Read aloud as <strong>"T-two-star"</strong>. More purple stray magnets shorten \(T_2^*\) (darker pixel). Washing those purple stray magnets out lengthens \(T_2^*\) (brighter pixel).
+        </div>
+      </div>
+
+      <p>When that giant flood of fresh red blood rushes in after a sound, it literally <strong>dilutes and flushes out</strong> the purple magnetic <code>deoxyhemoglobin</code> from the local veins! Fewer stray magnets means slower dephasing, a longer \(T_2^*\), and a <strong>brighter MRI pixel</strong> peaking around <code>5</code> to <code>6 seconds</code> after the sound.</p>
+      <p>That slow brightness wave is called <strong>BOLD</strong> (<strong>Blood Oxygenation Level Dependent</strong> signal). Its height is measured as <strong>Percent Signal Change (<code>PSC</code>)</strong> above resting baseline, usually just a tiny <code>1%</code> to <code>3%</code> brightness bump.</p>
+
+      <h3>5. Camera shutter speed (<code>TR</code>) and the #1 Golden Rule</h3>
+      <p>Using a fast scan sequence called <strong>EPI</strong> (Echo-Planar Imaging), the time between two whole-brain snapshots is called <strong>Repetition Time (<code>TR</code>)</strong>, and the readout delay after each RF pulse is <strong>Echo Time (<code>TE</code>)</strong>:</p>
+      <ul>
+        <li><strong>Dr. Ruwan's Paper 2 (<code>3 Tesla</code>):</strong> <code>TR = 1.0 s</code>, <code>TE = 35 ms</code> (one brain snapshot every second; crisp time tracking, more scanner banging per minute).</li>
+        <li><strong>Paper 1's Stroke Dataset (<code>1.5 Tesla</code>):</strong> <code>TR = 1.75 s</code>, <code>TE = 60 ms</code> (slower snapshots, lower signal-to-noise).</li>
+      </ul>
+
+      <div class="rule-box">
+        <strong>Golden Credibility Rule #1 (Memorize for Dr. Ruwan):</strong><br />
+        Never say <em>"the neurons fired more."</em> Always say <strong>"the BOLD signal increased in primary auditory cortex."</strong> Because fMRI only sees slow blood washing out <code>5 seconds</code> later, saying that accurately gives you instant credibility!
+      </div>
+
+      <div class="check-card">
+        <div class="check-q">Quick Check 1: When auditory neurons work harder, they burn MORE oxygen at first. Why does the MRI pixel still get BRIGHTER at 5 seconds instead of darker?</div>
+        <button class="reveal-btn" data-target="ans1">Tap to Reveal Answer</button>
+        <div id="ans1" class="check-ans">
+          Because local arteries <strong>over-react</strong> and send a massive wave of fresh oxygenated blood that far exceeds how much oxygen the cells burn! That fresh wave flushes the purple magnetic <code>deoxyhemoglobin</code> out of the veins, lengthening \(T_2^*\) and brightening the pixel.
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 2 -->
+    <section id="part2" class="chunk-section">
+      <span class="eyebrow">Part 2 of 4 (~12 mins)</span>
+      <h2>Inside the Balloon Model: 4 Hidden States &amp; the 15-Second Undershoot</h2>
+
+      <div class="hook-box">
+        Imagine hooking a soft rubber party balloon onto the end of a garden hose. When you crank the tap open hard, water rushes in fast and stretches the rubber balloon fat. Now turn the tap back down to normal. <em>Does a stretched, saggy rubber vein snap back instantly, or does it deflate lazily while trapping murky water inside?</em> That lazy rubber vein is the secret behind **both papers**!
+      </div>
+
+      <!-- 3D SCENE 2 -->
+      <div class="sim-card">
+        <div class="sim-toolbar">
+          <div class="btn-row">
+            <button id="s2-single" class="sim-btn active">1 Sound (15s Dip)</button>
+            <button id="s2-double" class="sim-btn">2 Sounds 4s Apart (Nonlinear!)</button>
+            <button id="s2-prev" class="sim-btn">&lt; Prev Phase</button>
+            <button id="s2-next" class="sim-btn">Next Phase &gt;</button>
+          </div>
+          <label class="speed-ctl">
+            <span>Speed</span>
+            <input id="s2-speed" type="range" min="0" max="2.5" step="0.05" value="1.0" />
+            <span id="s2-spval">1.00x</span>
+          </label>
+        </div>
+        <div class="sim-grid">
+          <div id="s2-stage" class="gl-stage">
+            <canvas id="s2-gl"></canvas>
+            <div id="s2-hud" class="hud-top">Arteriole (f) -> Capillary (m) -> Elastic Venous Balloon (v, q)</div>
+            <div class="hud-bottom">Drag 360 deg | Tap &lt; Prev / Next &gt; to freeze any stage!</div>
+          </div>
+          <div class="side-panel">
+            <div class="stat-grid">
+              <div class="stat-row"><span style="color:var(--cyan)">Inflow f:</span><span id="s2-f">1.00</span></div>
+              <div class="stat-row"><span style="color:var(--amber)">CMRO2 m:</span><span id="s2-m">1.00</span></div>
+              <div class="stat-row"><span style="color:var(--coral)">Balloon v:</span><span id="s2-v">1.00</span></div>
+              <div class="stat-row"><span style="color:var(--purple)">Deoxy q:</span><span id="s2-q">1.00</span></div>
+            </div>
+            <canvas id="s2-plot" class="plot-box"></canvas>
+            <div id="s2-cap" class="sim-caption">
+              Tap <strong>Next Phase &gt;</strong> to step through 0s Rest, 2.5s Inflow Surge, 5.2s BOLD Peak, and the <strong>15s Undershoot</strong> where flow \(f\) is already back to 1.00 while the stretched balloon \(v &gt; 1\) still holds extra purple \(q\)!
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3>1. What is an HRF, and why does normal fMRI assume a simple linear filter?</h3>
+      <p>The blood brightness wave triggered by brain activity is called the <strong>Hemodynamic Response (<code>HDR</code>)</strong>. Its clean textbook shape for one super-brief sound impulse is called the <strong>Hemodynamic Response Function (<code>HRF</code>)</strong>: it peaks around <code>5 s</code>, dips below baseline around <code>15 s</code> (the <strong>undershoot</strong>), and settles back to rest by <code>25</code> to <code>30 s</code>.</p>
+      <p>In standard hospital fMRI software (called the <strong>General Linear Model</strong>, or <code>GLM</code>), engineers pretend the blood vessels are a simple <strong>Linear Time-Invariant (<code>LTI</code>)</strong> system, just like an RC circuit from Signals &amp; Systems! Under that assumption, predicted <code>BOLD</code> is just neural activity smeared through the <code>HRF</code> using <strong>convolution</strong>:</p>
+
+      <div class="math-card">
+        $$\text{BOLD}_{\text{LTI}}(t) = u(t) * \text{HRF}(t)$$
+        <div class="math-legend">
+          Here \(u(t)\) is the stimulus/activity train and \(*\) means <strong>convolution</strong> ("flip, slide, smear, and add"). If LTI were true, two sounds <code>4 seconds</code> apart would produce the exact sum of two identical curves (<strong>superposition</strong>).
+        </div>
+      </div>
+
+      <p>Tap <strong><code>2 Sounds 4s Apart (Nonlinear!)</code></strong> in the 3D simulator above and compare the dashed grey curve (naive linear sum) against the solid green curve (real blood physics)! In real brains, the second sound hits while the venous balloon is <em>already</em> inflated and blood flow is already elevated, so the second response shrinks and changes shape. Linearity breaks!</p>
+
+      <h3>2. Buxton's 4 Hidden Balloon States (Memorize These 4 Letters!)</h3>
+      <p>To model how real blood vessels actually stretch and flush, Buxton, Wong, and Frank (1998) built the <strong>Balloon-Windkessel Model</strong>. Both Paper 1 and Paper 2 revolve around **four normalized state variables**, where <code>1.00</code> means calm resting baseline:</p>
+      <ul>
+        <li><strong>Flow \(f(t)\) (Cyan pipe on left):</strong> Normalized <strong>Cerebral Blood Flow (<code>CBF</code>)</strong>, how fast fresh arterial blood enters the voxel (<code>1.00</code> at rest, surging up to ~<code>1.50</code> after a sound).</li>
+        <li><strong>Metabolism \(m(t)\) (Amber ring in middle):</strong> Normalized oxygen consumption rate (<strong><code>CMRO2</code></strong>), how fast hungry brain tissue burns oxygen and creates new purple <code>deoxyhemoglobin</code>.</li>
+        <li><strong>Volume \(v(t)\) (Coral balloon belly):</strong> Normalized <strong>venous blood volume</strong>, how stretched and inflated the elastic venous balloon currently is.</li>
+        <li><strong>Deoxy content \(q(t)\) (Purple spheres inside):</strong> Normalized total amount of magnetic <strong><code>deoxyhemoglobin</code></strong> sitting inside the venous balloon right now.</li>
+      </ul>
+
+      <h3>3. Why the equations are nonlinear (and why the 15s Undershoot happens!)</h3>
+      <p>You do not need to memorize messy constants, just look at the three short physical balance laws that connect \(f, m, v, q\) over time:</p>
+
+      <div class="math-card">
+        $$\tau_0 \frac{dv}{dt} = f(t) - v(t)^{1/\alpha}$$
+        $$\tau_0 \frac{dq}{dt} = m(t) - v(t)^{1/\alpha} \frac{q(t)}{v(t)}$$
+        <div class="math-legend">
+          <ul>
+            <li>\(\tau_0\): mean transit time (~<code>2</code> to <code>3 s</code>) for blood to cross the venous balloon at rest.</li>
+            <li>\(v(t)^{1/\alpha}\): <strong>balloon outflow</strong> (Grubb's elastic stiffness exponent \(\alpha \approx 0.33\), so \(1/\alpha \approx 3\)). Rate of volume change is simply <em>Inflow minus Outflow</em>!</li>
+            <li>\(q(t)/v(t)\): concentration of purple deoxyhemoglobin inside the balloon. Outflow carries away concentration times outflow rate!</li>
+          </ul>
+        </div>
+      </div>
+
+      <p>And once the model knows \(v(t)\) and \(q(t)\), the scanner's measured <code>BOLD</code> brightness is a weighted mix of total deoxyhemoglobin, deoxy concentration, and blood volume:</p>
+
+      <div class="math-card">
+        $$\text{BOLD}(t) = V_0 \Big[ k_1\big(1 - q(t)\big) + k_2\Big(1 - \frac{q(t)}{v(t)}\Big) + k_3\big(1 - v(t)\big) \Big]$$
+        <div class="math-legend">
+          \(V_0\) is the resting blood volume fraction (~<code>0.04</code>), and \(k_1, k_2, k_3\) are scanner field weights. Look right at \(q(t)/v(t)\) (a ratio of two states!) and \(v(t)^{1/\alpha}\) (a power around \(v^3\)!): those two terms make the Balloon Model <strong>physically nonlinear</strong>, so recent acoustic history changes the next wave!
+        </div>
+      </div>
+
+      <p>Now click <strong><code>Next Phase &gt;</code></strong> until you hit the <strong><code>15s Undershoot</code></strong> in Scene 2 above, and look how simple the mystery becomes:</p>
+      <ol>
+        <li>Around <code>5 s</code>, fresh arterial inflow \(f\) surges high and washes \(q\) way down below <code>1.00</code>, so \(1 - q\) is positive and <code>BOLD</code> peaks bright green!</li>
+        <li>Around <code>10 s</code>, arterial inflow \(f\) finishes its job and drops back down to <code>1.00</code>.</li>
+        <li><strong>The Undershoot Secret (`12` to `20 s`):</strong> Because the venous wall is like a sluggish elastic balloon, volume \(v\) deflates <em>much more slowly</em> than inflow \(f\) shuts off! For several seconds, the balloon is still stretched bigger than normal (\(v &gt; 1\)) while flow is slow again, so extra total blood volume holding purple <code>deoxyhemoglobin</code> (\(q &gt; 1\)) lingers inside the voxel. More stray magnets than rest makes <code>BOLD</code> dip <strong>negative below baseline</strong> until the balloon finally finishes shrinking around <code>25 s</code>!</li>
+      </ol>
+
+      <div class="check-card">
+        <div class="check-q">Quick Check 2: Name two math pieces inside the Balloon equations that break LTI superposition, and say in one line why BOLD dips negative around 15 seconds!</div>
+        <button class="reveal-btn" data-target="ans2">Tap to Reveal Answer</button>
+        <div id="ans2" class="check-ans">
+          <strong>Nonlinearity:</strong> The state ratio \(q(t)/v(t)\) and the nonlinear elastic outflow power \(v(t)^{1/\alpha}\).<br />
+          <strong>15s Undershoot:</strong> Arterial inflow \(f\) returns to baseline quickly, while the stretched venous balloon \(v &gt; 1\) deflates sluggishly, temporarily holding extra total deoxyhemoglobin \(q &gt; 1\) inside the voxel!
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 3 -->
+    <section id="part3" class="chunk-section">
+      <span class="eyebrow">Part 3 of 4 (~12 mins)</span>
+      <h2>Dr. Ruwan's Paper 2: 16 Sound Histories, Residual Subtraction &amp; the Parameter Trap</h2>
+
+      <div class="hook-box">
+        Imagine tossing pebbles into a calm pond every <code>4 seconds</code>. Each pebble makes ripples that last for <code>25 seconds</code>. When the fifth pebble lands, the water height you measure is a messy pileup of the brand-new splash PLUS leftover ripples from the last four pebbles! <em>How do you peel away the old ripples to see the clean splash of the newest pebble, and what sneaky trap did Dr. Ruwan discover at the end?</em>
+      </div>
+
+      <!-- 3D SCENE 3 -->
+      <div class="sim-card">
+        <div class="sim-toolbar">
+          <div class="btn-row">
+            <button id="s3-m-sep" class="sim-btn active">3D 16-History Subtraction</button>
+            <button id="s3-m-val" class="sim-btn">3D Fig. 6 Parameter Canyon</button>
+          </div>
+          <label class="speed-ctl">
+            <span>Speed</span>
+            <input id="s3-speed" type="range" min="0" max="2.5" step="0.05" value="0.95" />
+            <span id="s3-spval">0.95x</span>
+          </label>
+        </div>
+
+        <!-- Extra Mode Controls -->
+        <div id="s3-hist-bar" class="btn-row" style="margin-bottom:10px;">
+          <span style="font-size:12px;color:var(--muted);align-self:center;">Toggle Past Chirps:</span>
+          <button class="sim-btn s3-bit" data-bit="3">-16s: OFF</button>
+          <button class="sim-btn s3-bit active" data-bit="2">-12s: ON</button>
+          <button class="sim-btn s3-bit" data-bit="1">-8s: OFF</button>
+          <button class="sim-btn s3-bit active" data-bit="0">-4s: ON</button>
+        </div>
+        <div id="s3-val-bar" class="btn-row" style="display:none;margin-bottom:10px;align-items:center;">
+          <span style="font-size:12px;color:var(--amber);">Slide Along Flat Canyon Floor:</span>
+          <input id="s3-canyon" type="range" min="-1" max="1" step="0.02" value="0.55" style="width:150px;accent-color:var(--amber);" />
+        </div>
+
+        <div class="sim-grid">
+          <div id="s3-stage" class="gl-stage">
+            <canvas id="s3-gl"></canvas>
+            <div id="s3-hud" class="hud-top">History Type 5 [0,1,0,1] -> Subtracting earlier wave tails</div>
+            <div class="hud-bottom">1-Finger Drag 360 deg | Switch tabs above!</div>
+          </div>
+          <div class="side-panel">
+            <div class="stat-grid">
+              <div class="stat-row"><span style="color:var(--cyan)" id="s3-l1">History Type:</span><span id="s3-v1">Type 5 / 15</span></div>
+              <div class="stat-row"><span style="color:var(--amber)" id="s3-l2">Subtracted:</span><span id="s3-v2">0%</span></div>
+              <div class="stat-row"><span style="color:var(--emerald)" id="s3-l3">Recon Match:</span><span id="s3-v3">CC = 0.985</span></div>
+              <div class="stat-row"><span style="color:var(--coral)" id="s3-l4">Param Unique:</span><span id="s3-v4">NO (Fig. 6)</span></div>
+            </div>
+            <canvas id="s3-plot" class="plot-box"></canvas>
+            <div id="s3-cap" class="sim-caption">
+              Toggle the 4 past sound slots (<code>-16s, -12s, -8s, -4s</code>) to build any of Dr. Ruwan's 16 acoustic histories, then switch to <strong>3D Fig. 6 Parameter Canyon</strong> to see why 50 starting guesses land in a curved flat valley!
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3>1. Dr. Ruwan's Auditory Experiment (Know These Clean Facts)</h3>
+      <p>Paper 2 is Dr. Ruwan Ranaweera's own paper (with Tamer, Olulade, and Talavage). Here is what they actually measured inside the scanner:</p>
+      <ul>
+        <li><strong>Volunteers &amp; Scanner:</strong> <code>20</code> healthy right-handed adults (<code>10</code> female, around age <code>24</code>) inside a <code>3 Tesla</code> MRI scanner with <code>TR = 1.0 s</code> and <code>TE = 35 ms</code>.</li>
+        <li><strong>The Sound:</strong> A crisp <code>750 ms</code> upward frequency sweep from <code>450 Hz</code> to <code>950 Hz</code>, spaced at least <code>4 seconds</code> apart.</li>
+        <li><strong>Cleanup &amp; Target Region:</strong> They cleaned out heartbeat and breathing noise (using <code>RETROICOR</code>) and averaged the Percent Signal Change inside Left and Right <strong>Primary Auditory Cortex (<code>PAC</code>)</strong>.</li>
+      </ul>
+
+      <h3>2. Why are there exactly 16 Stimulus Types?</h3>
+      <p>Dr. Ruwan noticed from his PhD work that your auditory cortex remembers the last <strong>16 seconds</strong> of sound history! Since sounds could happen every <code>4 seconds</code>, there are exactly <strong>4 past time slots</strong> right before the current sound at <code>0 s</code>: at <code>-4 s</code>, <code>-8 s</code>, <code>-12 s</code>, and <code>-16 s</code>.</p>
+      <p>At each of those 4 past slots, a sound was either <strong>Present (<code>1</code>)</strong> or <strong>Absent (<code>0</code>)</strong>. Just like a 4-bit binary number in digital electronics, 4 binary slots create:</p>
+
+      <div class="math-card">
+        $$2^4 = 16 \text{ Acoustic History Types}$$
+        <div class="math-legend">
+          <strong>Type 0 (<code>[0, 0, 0, 0]</code>):</strong> Complete quiet at all four past slots (clean baseline!).<br />
+          <strong>Type 15 (<code>[1, 1, 1, 1]</code>):</strong> Sounds played at all four past slots (maximum history adaptation!).
+        </div>
+      </div>
+
+      <h3>3. The 4-Step Residual Subtraction Trick (and What <code>CC &gt; 0.98</code> Means)</h3>
+      <p>When the scanner records a Type 5 or Type 15 curve, it records a <strong>Total HDR</strong>: the response to the brand-new sound at <code>0 s</code> mixed with lingering tails from earlier sounds. Here is how Paper 2 unmixes them:</p>
+      <ol>
+        <li><strong>Start with Type 0 (no history):</strong> Fit the Balloon Model to Type 0 first, since there are zero earlier sound tails polluting it!</li>
+        <li><strong>Subtract earlier tails:</strong> Move to the other history types. Subtract time-shifted copies of the earlier responses from the measured <strong>Total HDR</strong>. What remains is called the <strong>Residual HDR</strong> (the isolated response to the newest sound alone!).</li>
+        <li><strong>Fit with MATLAB <code>lsqcurvefit</code>:</strong> Fit an extended Balloon Model (parameterized by <code>14</code> physiological variables, fitted with <code>15</code> bounded parameters) to each Residual HDR using least-squares curve fitting.</li>
+        <li><strong>Validate by rebuilding the Total HDR:</strong> Add the separated individual curves back together and compare against the real scanner recording. They matched with a <strong>Correlation Coefficient <code>CC &gt; 0.98</code></strong>!</li>
+      </ol>
+
+      <p>Headline neuroscience win: the separated HRF shapes <em>do</em> change across the 16 histories (peak height, time-to-peak, width, and undershoot shift depending on recent sounds!). Your <strong><code>CC &gt; 0.98</code></strong> reproduction is Milestone 1 of your project.</p>
+
+      <h3>4. The Honest Flaw (Figure 6): Parameter Non-Identifiability!</h3>
+      <p>Switch Scene 3 above to <strong><code>3D Fig. 6 Parameter Canyon</code></strong> and drag the slider! When Dr. Ruwan fitted Type 0 from <strong>50 different random starting guesses</strong> in <code>lsqcurvefit</code>, every single run landed along a curved, flat-bottomed canyon in parameter space.</p>
+      <p>Wildly different internal biology numbers (for instance, trading off transit time \(\tau_0\), stiffness \(\alpha\), and oxygen time constant \(\tau_m\) against each other) produced <strong>nearly identical HRF curves</strong>! In engineering words, the 15 parameters are <strong>non-identifiable</strong> (redundant, not orthogonal).</p>
+
+      <div class="warn-box">
+        <strong>Why Figure 6 Is Your Golden Research Door:</strong><br />
+        <code>CC &gt; 0.98</code> proves the <em>curve shape</em> was fitted accurately, NOT that the 15 internal biology numbers were measured uniquely! Paper 2 literally ends by inviting future work to solve or quantify this ambiguity. That invitation is your exact conference paper!
+      </div>
+
+      <div class="check-card">
+        <div class="check-q">Quick Check 3: What is a Residual HDR, what does CC &gt; 0.98 prove, and what does Figure 6 prove it CANNOT guarantee?</div>
+        <button class="reveal-btn" data-target="ans3">Tap to Reveal Answer</button>
+        <div id="ans3" class="check-ans">
+          <strong>Residual HDR:</strong> The isolated response to the current sound left over after subtracting time-shifted responses of earlier sounds in the 16-second history.<br />
+          <strong>CC &gt; 0.98 vs Fig. 6:</strong> <code>CC &gt; 0.98</code> proves the separated HRF curves accurately reconstruct the measured Total HDR shapes, while Figure 6 proves the underlying 15 Balloon physiology parameters are <strong>non-identifiable</strong> (many parameter combinations draw the exact same curve).
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 4 -->
+    <section id="part4" class="chunk-section">
+      <span class="eyebrow">Part 4 of 4 (~12 mins)</span>
+      <h2>Paper 1 ("PINN-ing the Balloon"): Your Neural Network &amp; 100-Restart ROPE</h2>
+
+      <div class="hook-box">
+        Suppose you train a regular neural network on noisy MRI dots sampled every <code>1.75 seconds</code>. A plain neural network knows zero biology: it will happily wiggle through random scanner noise and invent impossible negative blood volumes! <em>What if we wire the Balloon equations right into the network's architecture AND punish any equation violation inside its training loss?</em> Welcome to your role as <strong>PINN &amp; Comparison Lead</strong>!
+      </div>
+
+      <!-- 3D SCENE 4 -->
+      <div class="sim-card">
+        <div class="sim-toolbar">
+          <div class="btn-row">
+            <button id="s4-pinn" class="sim-btn active">PINN (0.40 ODE : 0.60 Data)</button>
+            <button id="s4-naive" class="sim-btn">Data-Only NN (Cheating Trap!)</button>
+          </div>
+          <label class="speed-ctl">
+            <span>Speed</span>
+            <input id="s4-speed" type="range" min="0" max="2.5" step="0.05" value="1.0" />
+            <span id="s4-spval">1.00x</span>
+          </label>
+        </div>
+        <div class="sim-grid">
+          <div id="s4-stage" class="gl-stage">
+            <canvas id="s4-gl"></canvas>
+            <div id="s4-hud" class="hud-top">3D PINN: t -> [128-256-512] -> 2 Buds -> 4 Softplus Heads (f,m,v,q)</div>
+            <div class="hud-bottom">1-Finger Drag 360 deg | Watch Dependency Bridges!</div>
+          </div>
+          <div class="side-panel">
+            <div class="stat-grid">
+              <div class="stat-row"><span style="color:var(--cyan)">Ensemble:</span><span id="s4-ens">100 Restarts</span></div>
+              <div class="stat-row"><span style="color:var(--emerald)">ODE Loss:</span><span id="s4-ode">Low (0.004)</span></div>
+              <div class="stat-row"><span style="color:var(--amber)">ROPE Band:</span><span>+/- 0.10 s</span></div>
+              <div class="stat-row"><span style="color:var(--coral)">TTP Verdict:</span><span id="s4-verd">Equivalent!</span></div>
+            </div>
+            <canvas id="s4-plot" class="plot-box"></canvas>
+            <div id="s4-cap" class="sim-caption">
+              Left 3D view shows Paper 1's exact 2-bud multi-head wiring! Right plot shows the 100-restart HRF cloud and the green <strong>Bayesian ROPE</strong> gate testing Time-to-Peak bias. Toggle <strong>Data-Only NN</strong> to see unregularized overfitting!
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3>1. Paper 1's Clever Indirect Trick: Predict States, Not BOLD Directly!</h3>
+      <p>Paper 1 (Avaria et al., bioRxiv 2026) introduces a <strong>Physics-Informed Neural Network (<code>PINN</code>)</strong> for noisy fMRI. Their smartest design choice is that the neural network does <strong>NOT</strong> output <code>BOLD</code> directly!</p>
+      <p>Instead, you feed time \(t\) into the input (sampled every <code>0.01 s</code>, centisecond steps), and the network outputs the <strong>four hidden Balloon states</strong> \(f(t), m(t), v(t), q(t)\). From those 4 states, you compute the <code>HRF</code>, convolve it with the stimulus train to get predicted <code>BOLD</code>, and compare against the noisy MRI snapshots. Why? Because the differential equations live inside \(f, m, v, q\), so the network is forced to learn physically legal blood dynamics!</p>
+
+      <h3>2. Look at the 3D Network Wiring Above (Built to Mirror the Physics!)</h3>
+      <p>Rotate Scene 4 above with your finger and trace the glowing spheres from left to right. Paper 1 uses a custom <strong>Multi-Head MLP</strong> whose wiring copies the Balloon causal graph:</p>
+      <ul>
+        <li><strong>Input &amp; Shared Stem:</strong> Time \(t\) enters two hidden layers (`128 -> 256` units, then `256 -> 512` units, using random weight factorization to stabilize PINN gradients).</li>
+        <li><strong>Two 256-Unit "Buds":</strong> The `512`-unit layer splits into <strong>Bud 1 (`256` units)</strong> and <strong>Bud 2 (`256` units)</strong>.</li>
+        <li><strong>Four Positive <code>Softplus</code> Heads with Cross-Bridges:</strong> Because blood flow, volume, metabolism, and deoxy content can never go negative, all 4 output heads use smooth positive <strong><code>Softplus</code></strong> activations. Look at the diagonal bridges in 3D: <strong>Bud 1</strong> predicts \(f\) and \(m\); then the \(f\) head wires across into <strong>Bud 2</strong> to help predict balloon volume \(v\) (since inflow drives volume!), and the \(m\) head wires across into <strong>Bud 2</strong> to help predict deoxy \(q\) (since oxygen burn drives deoxy!).</li>
+      </ul>
+
+      <h3>3. Autograd + The 4-Part PINN Loss (`0.40 : 0.60` Ratio)</h3>
+      <p>How does PyTorch check differential equations like \(dv/dt\) without finite-difference approximations? Using <strong>Automatic Differentiation (<code>Autograd</code>)</strong>! Because the network is a smooth math function of time \(t\), PyTorch computes exact derivatives \(df/dt, dm/dt, dv/dt, dq/dt\) at thousands of dense time points (called <strong>collocation points</strong>) in one pass, and plugs them straight into the Balloon ODEs!</p>
+
+      <div class="math-card">
+        $$\mathcal{L}_{\text{total}} = w_{\text{data}}\mathcal{L}_{\text{data}} + w_{\text{ODE}}\mathcal{L}_{\text{ODE}} + w_{\text{IC}}\mathcal{L}_{\text{IC}} + w_{\text{reg}}\mathcal{L}_{\text{reg}}$$
+        <div class="math-legend">
+          <ol style="margin:0;padding-left:18px;">
+            <li><strong>\(\mathcal{L}_{\text{data}}\) (<code>0.60</code> weight share):</strong> Squared error between predicted <code>BOLD</code> and measured noisy scanner <code>BOLD</code>.</li>
+            <li><strong>\(\mathcal{L}_{\text{ODE}}\) (<code>0.40</code> weight share):</strong> How badly the predicted states violate the Balloon differential equations at collocation points.</li>
+            <li><strong>\(\mathcal{L}_{\text{IC}}\) (Initial Conditions):</strong> Pins resting baseline at \(t = 0\) so \(f(0) = m(0) = v(0) = q(0) = 1\).</li>
+            <li><strong>\(\mathcal{L}_{\text{reg}}\) (Anti-Cheating Regularizer):</strong> Added because in ~<code>10%</code> of runs, the optimizer "cheated" by pushing states into bizarre unphysical numbers that still cancelled out inside the <code>BOLD</code> formula!</li>
+          </ol>
+        </div>
+      </div>
+
+      <h3>4. Attacking Paper 2's Flaw: 100-Restart Ensembles + Bayesian <code>ROPE</code></h3>
+      <p>Here is how Paper 1 gives you the exact statistical machine needed to solve Paper 2's weakness:</p>
+      <ul>
+        <li><strong>100 Random Restarts (Ensemble):</strong> Instead of trusting one lucky curve fit, you train the PINN <strong>100 times</strong> from fresh random weights (learning rate <code>1e-3</code>). Whatever stays tight across all 100 runs is real physiological signal; whatever spreads out reveals noise and parameter ambiguity!</li>
+        <li><strong>8 Shape Descriptors (Instead of fragile raw parameters):</strong> Measure 8 intuitive HRF shape numbers: Peak Height (<code>HP</code>), Area Under Curve (<code>AUC</code>), Magnitude (<code>MU</code>), Time to Peak (<code>TTP</code>), Width (<code>FWHM</code>), Onset Time (<code>TO</code>), Time to Undershoot (<code>TTU</code>), and Return-to-Baseline time.</li>
+        <li><strong>Bayesian <code>ROPE</code> (Region of Practical Equivalence):</strong> Draw a "too small to matter" tolerance band around zero error, such as <strong><code>[-0.1 s, +0.1 s]</code></strong> for timing descriptors. If the Bayesian 95% Highest Density Interval (<code>HDI</code>) of your 100-restart error sits completely inside the green <code>ROPE</code> band, you can declare it <strong>practically equivalent to truth</strong>! (At realistic noise <code>tSNR = 64</code>, Paper 1 recovered 4 of 8 descriptors inside ROPE, while honestly reporting that undershoot timing shifted by <code>+1.72 s</code>; on a real <code>1.5 T</code> stroke patient, <code>R^2</code> was ~<code>0.4</code> to <code>0.5</code> with tiny <code>&lt; 1.5%</code> state spread across restarts.)</li>
+      </ul>
+
+      <h3>5. Your Concrete Game Plan as NN &amp; Comparison Lead</h3>
+      <ol>
+        <li><strong>Step 1 (Reproduce Baseline):</strong> Team reproduces Paper 2's subtraction + <code>lsqcurvefit</code> (`CC > 0.98`).</li>
+        <li><strong>Step 2 (Framing C, Synthetic Ground Truth First):</strong> Simulate synthetic 16-history Balloon data with realistic noise where you <em>know</em> the true states and HRFs, and benchmark your PINN vs <code>lsqcurvefit</code> using the 8 descriptors + ROPE!</li>
+        <li><strong>Step 3 (Framing A -> Framing B on Real Auditory Data):</strong> Swap your PINN into Paper 2's real residual HDRs (Framing A, safe win!), and if time permits, test one joint history-conditioned PINN across all 16 types (Framing B, stretch novelty!).</li>
+      </ol>
+
+      <div class="check-card">
+        <div class="check-q">Quick Check 4: Why does Paper 1 predict the 4 states (f, m, v, q) instead of BOLD directly, and what does the 100-restart ensemble + ROPE do for us?</div>
+        <button class="reveal-btn" data-target="ans4">Tap to Reveal Answer</button>
+        <div id="ans4" class="check-ans">
+          <strong>Indirect Prediction:</strong> Because the Balloon differential equations govern the hidden states \((f, m, v, q)\), not raw BOLD directly, so predicting states forces the network to learn physically valid dynamics via Autograd.<br />
+          <strong>100 Restarts + ROPE:</strong> Quantifies uncertainty and non-identifiability across random initializations, and tests whether HRF shape descriptors (like Time-to-Peak within <code>+/- 0.1 s</code>) are practically unbiased!
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 5: MEETING READY -->
+    <section id="meeting" class="chunk-section">
+      <span class="eyebrow">Pocket Cheat Sheet</span>
+      <h2>Walk Into Any Meeting Ready: 3 Sharp Questions &amp; Key Numbers</h2>
+
+      <p>If Dr. Ruwan or your teammates talk about the project today, you do not need to pretend you have read every equation. Ask these <strong>three focused questions</strong> and you will sound like a mature researcher right away:</p>
+
+      <ol>
+        <li><strong>Data Granularity Question:</strong> <em>"For the 20-subject auditory dataset from Paper 2, will we work with the group-averaged Total HDR curves for the 16 history types in Left and Right PAC, or subject-level ROI time courses?"</em> (Group-averaged is super clean for Framing A; subject-level lets you test cross-subject generalization!)</li>
+        <li><strong>Baseline Code &amp; Framing Question:</strong> <em>"Do we have the original MATLAB subtraction and <code>lsqcurvefit</code> scripts (or Table 1 parameter bounds) to lock down the <code>CC &gt; 0.98</code> baseline first, before swapping in the PINN on synthetic and real residual HDRs?"</em></li>
+        <li><strong>Deliverable Target Question:</strong> <em>"Would you like our primary comparison to focus on per-history HRF shape descriptors (like TTP, FWHM, and undershoot) with 100-restart ROPE uncertainty across the 16 types, and aim that toward an IEEE conference paper like MERCon or ICIIS?"</em></li>
+      </ol>
+
+      <h3>60-Second Numbers Table (Paper 2 vs Paper 1)</h3>
+      <table class="cheat-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Paper 2 (Dr. Ruwan, Problem)</th>
+            <th>Paper 1 (Avaria 2026, PINN Tool)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Data &amp; Field</strong></td>
+            <td>20 healthy adults, <code>3 T</code>, Left/Right PAC</td>
+            <td>Simulations (<code>tSNR = 64</code>) + 1 stroke patient (<code>1.5 T</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Timing</strong></td>
+            <td><code>TR = 1.0 s</code>, <code>TE = 35 ms</code>, <code>750 ms</code> sweep (<code>450-950 Hz</code>)</td>
+            <td><code>TR = 1.75 s</code>, <code>TE = 60 ms</code> (network steps at <code>0.01 s</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Core Setup</strong></td>
+            <td><code>2^4 = 16</code> histories (<code>-4, -8, -12, -16 s</code>), Residual HDR subtraction</td>
+            <td>Multi-head MLP (<code>128-256-512</code>, 2 buds, 4 Softplus state heads)</td>
+          </tr>
+          <tr>
+            <td><strong>Fitting &amp; Loss</strong></td>
+            <td>MATLAB <code>lsqcurvefit</code> on 14-15 Balloon parameters</td>
+            <td>Autograd PINN (<code>0.40</code> ODE : <code>0.60</code> Data + IC + Anti-cheat Reg)</td>
+          </tr>
+          <tr>
+            <td><strong>Headline Result</strong></td>
+            <td><code>CC &gt; 0.98</code> Total HDR match, <strong>but</strong> Fig. 6 params non-identifiable</td>
+            <td><code>100</code> restarts + <code>8</code> HRF descriptors + Bayesian <code>ROPE (+/- 0.1 s)</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+  <script>
+  (() => {
+    // 1. KaTeX Auto-Render (graceful if offline)
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.renderMathInElement) {
+        window.renderMathInElement(document.body, {
+          delimiters: [
+            { left: '$$', right: '$$', display: true },
+            { left: '\\(', right: '\\)', display: false }
+          ],
+          throwOnError: false
+        });
+      }
+    });
+
+    // 2. Top Progress Bar + Active Nav Pill + Tap-to-Reveal Checks
+    const progBar = document.getElementById('prog');
+    const pills = Array.from(document.querySelectorAll('.nav-pill'));
+    const secIds = ['overview', 'part1', 'part2', 'part3', 'part4', 'meeting'];
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+      progBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      let activeId = 'overview';
+      for (const id of secIds) {
+        const el = document.getElementById(id);
+        if (el && el.getBoundingClientRect().top <= 130) activeId = id;
+      }
+      pills.forEach(p => p.classList.toggle('active', p.getAttribute('href') === '#' + activeId));
+    }, { passive: true });
+
+    document.querySelectorAll('.reveal-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const box = document.getElementById(btn.dataset.target);
+        if (!box) return;
+        const open = box.classList.toggle('open');
+        btn.textContent = open ? 'Hide Answer' : 'Tap to Reveal Answer';
+      });
+    });
+
+    // 3. Shared Minimal WebGL2 / WebGL1 Blinn-Phong 3D Toolkit
+    const M4 = {
+      ident: () => [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1],
+      mul: (a, b) => {
+        const o = new Array(16).fill(0);
+        for (let r = 0; r < 4; r++)
+          for (let c = 0; c < 4; c++)
+            for (let k = 0; k < 4; k++) o[c*4+r] += a[k*4+r] * b[c*4+k];
+        return o;
+      },
+      persp: (fov, asp, n, f) => {
+        const t = 1 / Math.tan(fov / 2);
+        return [t/asp,0,0,0, 0,t,0,0, 0,0,(f+n)/(n-f),-1, 0,0,(2*f*n)/(n-f),0];
+      },
+      lookAt: (e, c, u) => {
+        let zx=e[0]-c[0], zy=e[1]-c[1], zz=e[2]-c[2], zl=Math.hypot(zx,zy,zz)||1;
+        zx/=zl; zy/=zl; zz/=zl;
+        let xx=u[1]*zz-u[2]*zy, xy=u[2]*zx-u[0]*zz, xz=u[0]*zy-u[1]*zx, xl=Math.hypot(xx,xy,xz)||1;
+        xx/=xl; xy/=xl; xz/=xl;
+        let yx=zy*xz-zz*xy, yy=zz*xx-zx*xz, yz=zx*xy-zy*xx;
+        return [
+          xx,yx,zx,0, xy,yy,zy,0, xz,yz,zz,0,
+          -(xx*e[0]+xy*e[1]+xz*e[2]), -(yx*e[0]+yy*e[1]+yz*e[2]), -(zx*e[0]+zy*e[1]+zz*e[2]), 1
+        ];
+      },
+      trs: (tx,ty,tz, sx,sy,sz) => [sx,0,0,0, 0,sy,0,0, 0,0,sz,0, tx,ty,tz,1],
+      rodBetween: (p0, p1, rad) => {
+        const dx=p1[0]-p0[0], dy=p1[1]-p0[1], dz=p1[2]-p0[2];
+        const len = Math.hypot(dx,dy,dz) || 0.001;
+        const mx=(p0[0]+p1[0])/2, my=(p0[1]+p1[1])/2, mz=(p0[2]+p1[2])/2;
+        let ux=dx/len, uy=dy/len, uz=dz/len;
+        let ax = Math.abs(uy) < 0.9 ? 0 : 1, ay = Math.abs(uy) < 0.9 ? 1 : 0, az = 0;
+        let vx = uy*az - uz*ay, vy = uz*ax - ux*az, vz = ux*ay - uy*ax;
+        const vl = Math.hypot(vx,vy,vz) || 1; vx/=vl; vy/=vl; vz/=vl;
+        const wx = uy*vz - uz*vy, wy = uz*vx - ux*vz, wz = ux*vy - uy*vx;
+        return [
+          vx*rad, vy*rad, vz*rad, 0,
+          ux*(len*0.5), uy*(len*0.5), uz*(len*0.5), 0,
+          wx*rad, wy*rad, wz*rad, 0,
+          mx, my, mz, 1
+        ];
+      }
+    };
+
+    function createGLStage(stageEl, canvasEl, initYaw = -0.35, initPitch = 0.28, dist = 3.7) {
+      const gl = canvasEl.getContext('webgl2', { antialias: true, alpha: true })
+              || canvasEl.getContext('webgl', { antialias: true, alpha: true });
+      if (!gl) return null;
+
+      const vs = `
+        attribute vec3 aPos;
+        attribute vec3 aNorm;
+        uniform mat4 uMVP;
+        uniform mat4 uModel;
+        varying vec3 vNorm;
+        varying vec3 vPos;
+        void main() {
+          vec4 wp = uModel * vec4(aPos, 1.0);
+          vPos = wp.xyz;
+          vNorm = mat3(uModel) * aNorm;
+          gl_Position = uMVP * vec4(aPos, 1.0);
+        }`;
+      const fs = `
+        precision mediump float;
+        varying vec3 vNorm;
+        varying vec3 vPos;
+        uniform vec4 uColor;
+        uniform vec3 uEye;
+        uniform float uGlow;
+        void main() {
+          vec3 N = normalize(vNorm);
+          vec3 V = normalize(uEye - vPos);
+          vec3 L1 = normalize(vec3(0.55, 0.85, 0.65));
+          vec3 L2 = normalize(vec3(-0.65, -0.30, -0.50));
+          float d1 = max(dot(N, L1), 0.0);
+          float d2 = max(dot(N, L2), 0.0);
+          float spec = pow(max(dot(N, normalize(L1 + V)), 0.0), 26.0);
+          float rim = pow(1.0 - max(dot(N, V), 0.0), 2.2) * 0.26;
+          vec3 col = uColor.rgb * (0.30 + 0.64*d1 + 0.22*d2 + uGlow*0.65) + vec3(spec*0.30 + rim);
+          gl_FragColor = vec4(col, uColor.a);
+        }`;
+      const comp = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); return o; };
+      const prog = gl.createProgram();
+      gl.attachShader(prog, comp(gl.VERTEX_SHADER, vs));
+      gl.attachShader(prog, comp(gl.FRAGMENT_SHADER, fs));
+      gl.linkProgram(prog);
+      gl.useProgram(prog);
+
+      const loc = {
+        aPos: gl.getAttribLocation(prog, 'aPos'),
+        aNorm: gl.getAttribLocation(prog, 'aNorm'),
+        uMVP: gl.getUniformLocation(prog, 'uMVP'),
+        uModel: gl.getUniformLocation(prog, 'uModel'),
+        uColor: gl.getUniformLocation(prog, 'uColor'),
+        uEye: gl.getUniformLocation(prog, 'uEye'),
+        uGlow: gl.getUniformLocation(prog, 'uGlow')
+      };
+
+      function uploadMesh(p, n, idx, dyn = false) {
+        const usage = dyn ? gl.DYNAMIC_DRAW : gl.STATIC_DRAW;
+        const bp = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bp); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(p), usage);
+        const bn = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bn); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(n), usage);
+        const bi = gl.createBuffer(); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, bi); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(idx), gl.STATIC_DRAW);
+        return { bp, bn, bi, count: idx.length };
+      }
+
+      function makeSphere(seg = 12) {
+        const p=[], n=[], idx=[];
+        for (let i=0; i<=seg; i++) {
+          const ph=(i/seg)*Math.PI, sp=Math.sin(ph), cp=Math.cos(ph);
+          for (let j=0; j<=seg; j++) {
+            const th=(j/seg)*Math.PI*2, x=sp*Math.cos(th), y=cp, z=sp*Math.sin(th);
+            p.push(x,y,z); n.push(x,y,z);
+          }
+        }
+        for (let i=0; i<seg; i++) for (let j=0; j<seg; j++) {
+          const a=i*(seg+1)+j, b=a+seg+1; idx.push(a,b,a+1, a+1,b,b+1);
+        }
+        return uploadMesh(p, n, idx);
+      }
+
+      function makeCyl(seg = 14) {
+        const p=[], n=[], idx=[];
+        for (let i=0; i<=1; i++) {
+          const y = i===0 ? -1 : 1;
+          for (let j=0; j<=seg; j++) {
+            const th=(j/seg)*Math.PI*2, c=Math.cos(th), s=Math.sin(th);
+            p.push(c, y, s); n.push(c, 0, s);
+          }
+        }
+        for (let j=0; j<seg; j++) {
+          const a=j, b=j+seg+1; idx.push(a,b,a+1, a+1,b,b+1);
+        }
+        return uploadMesh(p, n, idx);
+      }
+
+      function makeTorus(R = 1.0, r = 0.08, segU = 28, segV = 12) {
+        const p=[], n=[], idx=[];
+        for (let i=0; i<=segU; i++) {
+          const u=(i/segU)*Math.PI*2, cu=Math.cos(u), su=Math.sin(u);
+          for (let j=0; j<=segV; j++) {
+            const v=(j/segV)*Math.PI*2, cv=Math.cos(v), sv=Math.sin(v);
+            const x=(R + r*cv)*cu, y=(R + r*cv)*su, z=r*sv;
+            p.push(z, y, x);
+            n.push(sv, cv*su, cv*cu);
+          }
+        }
+        for (let i=0; i<segU; i++) for (let j=0; j<segV; j++) {
+          const a=i*(segV+1)+j, b=a+segV+1; idx.push(a,b,a+1, a+1,b,b+1);
+        }
+        return uploadMesh(p, n, idx);
+      }
+
+      function makeBox() {
+        const faces = [
+          { n:[0,0,1], v:[[-.5,-.5,.5],[.5,-.5,.5],[.5,.5,.5],[-.5,.5,.5]] },
+          { n:[0,0,-1], v:[[.5,-.5,-.5],[-.5,-.5,-.5],[-.5,.5,-.5],[.5,.5,-.5]] },
+          { n:[0,1,0], v:[[-.5,.5,.5],[.5,.5,.5],[.5,.5,-.5],[-.5,.5,-.5]] },
+          { n:[0,-1,0], v:[[-.5,-.5,-.5],[.5,-.5,-.5],[.5,-.5,.5],[-.5,-.5,.5]] },
+          { n:[1,0,0], v:[[.5,-.5,.5],[.5,-.5,-.5],[.5,.5,-.5],[.5,.5,.5]] },
+          { n:[-1,0,0], v:[[-.5,-.5,-.5],[-.5,-.5,.5],[-.5,.5,.5],[-.5,.5,-.5]] }
+        ];
+        const p=[], n=[], idx=[];
+        faces.forEach((f,fi) => { const b=fi*4; f.v.forEach(v=>{p.push(...v); n.push(...f.n);}); idx.push(b,b+1,b+2,b,b+2,b+3); });
+        return uploadMesh(p, n, idx);
+      }
+
+      const cam = { yaw: initYaw, pitch: initPitch, dist, visible: true };
+      let drag = false, lx = 0, ly = 0;
+      stageEl.addEventListener('pointerdown', e => {
+        drag = true; lx = e.clientX; ly = e.clientY;
+        try { stageEl.setPointerCapture(e.pointerId); } catch (_) {}
+      });
+      stageEl.addEventListener('pointermove', e => {
+        if (!drag) return;
+        cam.yaw -= (e.clientX - lx) * 0.009;
+        cam.pitch = Math.max(-1.15, Math.min(1.15, cam.pitch + (e.clientY - ly) * 0.009));
+        lx = e.clientX; ly = e.clientY;
+      });
+      const stopDrag = () => { drag = false; };
+      stageEl.addEventListener('pointerup', stopDrag);
+      stageEl.addEventListener('pointercancel', stopDrag);
+
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(en => { cam.visible = en.isIntersecting; });
+      }, { rootMargin: '220px' });
+      obs.observe(stageEl);
+
+      function beginFrame() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const w = stageEl.clientWidth || 320, h = stageEl.clientHeight || 250;
+        if (canvasEl.width !== Math.round(w*dpr) || canvasEl.height !== Math.round(h*dpr)) {
+          canvasEl.width = Math.round(w*dpr);
+          canvasEl.height = Math.round(h*dpr);
+        }
+        gl.viewport(0, 0, canvasEl.width, canvasEl.height);
+        gl.clearColor(0, 0, 0, 0);
+        gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+        gl.useProgram(prog);
+        gl.enable(gl.DEPTH_TEST);
+        gl.depthMask(true);
+        gl.disable(gl.BLEND);
+        const eye = [
+          cam.dist * Math.cos(cam.pitch) * Math.sin(cam.yaw),
+          cam.dist * Math.sin(cam.pitch),
+          cam.dist * Math.cos(cam.pitch) * Math.cos(cam.yaw)
+        ];
+        const vp = M4.mul(M4.persp(0.68, w / h, 0.1, 30), M4.lookAt(eye, [0,0,0], [0,1,0]));
+        gl.uniform3fv(loc.uEye, new Float32Array(eye));
+        return vp;
+      }
+
+      function drawMesh(mesh, model, vp, col, glow = 0) {
+        gl.uniformMatrix4fv(loc.uMVP, false, new Float32Array(M4.mul(vp, model)));
+        gl.uniformMatrix4fv(loc.uModel, false, new Float32Array(model));
+        gl.uniform4fv(loc.uColor, new Float32Array(col));
+        gl.uniform1f(loc.uGlow, glow);
+        gl.bindBuffer(gl.ARRAY_BUFFER, mesh.bp);
+        gl.enableVertexAttribArray(loc.aPos);
+        gl.vertexAttribPointer(loc.aPos, 3, gl.FLOAT, false, 0, 0);
+        gl.bindBuffer(gl.ARRAY_BUFFER, mesh.bn);
+        gl.enableVertexAttribArray(loc.aNorm);
+        gl.vertexAttribPointer(loc.aNorm, 3, gl.FLOAT, false, 0, 0);
+        gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, mesh.bi);
+        gl.drawElements(gl.TRIANGLES, mesh.count, gl.UNSIGNED_SHORT, 0);
+      }
+
+      return { gl, loc, cam, uploadMesh, makeSphere, makeCyl, makeTorus, makeBox, beginFrame, drawMesh };
+    }
+
+    function prep2D(cv) {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = cv.clientWidth || 260, h = cv.clientHeight || 155;
+      if (cv.width !== Math.round(w*dpr) || cv.height !== Math.round(h*dpr)) {
+        cv.width = Math.round(w*dpr); cv.height = Math.round(h*dpr);
+      }
+      const ctx = cv.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, w, h);
+      return { ctx, w, h };
+    }
+
+    // Helper deformable tube along X in [-xSpan, +xSpan]
+    function buildDynamicTube(eng, nx = 30, nth = 22, xSpan = 1.45) {
+      const idx = [];
+      for (let i=0; i<nx; i++) for (let j=0; j<nth; j++) {
+        const a=i*(nth+1)+j, b=a+nth+1; idx.push(a,b,a+1, a+1,b,b+1);
+      }
+      const pos = new Float32Array((nx+1)*(nth+1)*3);
+      const nrm = new Float32Array((nx+1)*(nth+1)*3);
+      const mesh = eng.uploadMesh(pos, nrm, idx, true);
+      function update(rFn) {
+        let k = 0;
+        for (let i=0; i<=nx; i++) {
+          const u = (i/nx)*2 - 1, x = u * xSpan, r = rFn(u);
+          const dr = (rFn(u+0.01) - rFn(u-0.01)) / (0.02 * xSpan);
+          for (let j=0; j<=nth; j++) {
+            const th = (j/nth)*Math.PI*2, c = Math.cos(th), s = Math.sin(th);
+            const nl = Math.hypot(dr, 1);
+            pos[k] = x; pos[k+1] = r*c; pos[k+2] = r*s;
+            nrm[k] = -dr/nl; nrm[k+1] = c/nl; nrm[k+2] = s/nl;
+            k += 3;
+          }
+        }
+        const gl = eng.gl;
+        gl.bindBuffer(gl.ARRAY_BUFFER, mesh.bp); gl.bufferData(gl.ARRAY_BUFFER, pos, gl.DYNAMIC_DRAW);
+        gl.bindBuffer(gl.ARRAY_BUFFER, mesh.bn); gl.bufferData(gl.ARRAY_BUFFER, nrm, gl.DYNAMIC_DRAW);
+      }
+      return { mesh, update };
+    }
+
+    // =========================================================================
+    // SCENE 1: Part 1 - 3T Voxel + Gold RF Coil + Proton Spins + Deoxy Washout
+    // =========================================================================
+    (() => {
+      const eng = createGLStage(document.getElementById('s1-stage'), document.getElementById('s1-gl'), -0.42, 0.26, 3.85);
+      if (!eng) return;
+      const sphere = eng.makeSphere(10), cyl = eng.makeCyl(10), box = eng.makeBox();
+      const rfCoil = eng.makeTorus(1.18, 0.045, 32, 12);
+      const vein = buildDynamicTube(eng, 28, 20, 1.38);
+
+      let s=0, f=1, v=1, q=1, m=1, simT=0, speed=1.0, stims=[0.2];
+      const trace = Array.from({length: 180}, () => ({ bold: 0, q: 1 }));
+      const rbcs = Array.from({length: 26}, (_, i) => ({ u: (i/26)*2-1, ang: i*2.4, rad: 0.35+(i%4)*0.14 }));
+      const spins = Array.from({length: 14}, (_, i) => {
+        const th = (i / 14) * Math.PI * 2;
+        const r = 0.72 + (i % 2) * 0.16;
+        return { x: (i/13 - 0.5)*1.9, y: r*Math.sin(th), z: r*Math.cos(th), jitter: (i%5 - 2)*0.55 };
+      });
+
+      const reset = (arr, isNoise) => {
+        s=0; f=1; v=1; q=1; m=1; simT=0; stims=arr;
+        document.getElementById('s1-chirp').classList.toggle('active', !isNoise);
+        document.getElementById('s1-noise').classList.toggle('active', isNoise);
+        trace.fill({ bold: 0, q: 1 });
+      };
+      document.getElementById('s1-chirp').onclick = () => reset([0.15], false);
+      document.getElementById('s1-noise').onclick = () => reset([0.15, 1.8, 3.5], true);
+      const spIn = document.getElementById('s1-speed'), spVal = document.getElementById('s1-spval');
+      spIn.oninput = () => { speed = parseFloat(spIn.value); spVal.textContent = speed===0 ? 'PAUSE' : speed.toFixed(2)+'x'; };
+
+      let last = performance.now(), acc = 0, spinPh = 0;
+      function loop(now) {
+        const dt = Math.min(0.05, (now - last)/1000); last = now;
+        if (eng.cam.visible) {
+          const hs = dt * speed * 2.6;
+          spinPh += dt * speed * 5.2;
+          if (hs > 0) {
+            const ds = hs / 6;
+            for (let k=0; k<6; k++) {
+              simT += ds;
+              if (simT > 27) { simT = 0; s=0; f=1; v=1; q=1; m=1; }
+              let u = 0;
+              for (const t0 of stims) if (simT >= t0 && simT <= t0 + 0.75) u = 1.0;
+              const dsdt = 0.68*u - s/1.54 - (f-1)/2.46;
+              const fOut = Math.pow(Math.max(0.2, v), 3.0);
+              s += dsdt*ds;
+              f = Math.max(0.5, f + s*ds);
+              m = Math.max(0.7, m + ((1 + 0.2*(f-1) + 0.1*u) - m)*ds/1.1);
+              v = Math.max(0.6, v + ((f - fOut)/2.6)*ds);
+              q = Math.max(0.4, q + ((m - fOut*(q/v))/2.6)*ds);
+            }
+            rbcs.forEach(p => { p.u += f * hs * 0.24; if (p.u > 1) p.u -= 2; });
+            acc += hs;
+            if (acc >= 0.15) {
+              acc = 0;
+              const b = 4.0 * (2.8*(1-q) + 2.0*(1-q/v) + 0.48*(1-v));
+              trace.push({ bold: b, q }); trace.shift();
+            }
+          }
+
+          const bold = 4.0 * (2.8*(1-q) + 2.0*(1-q/v) + 0.48*(1-v));
+          const oxyRatio = Math.max(0.15, Math.min(0.95, 1.32 - q/v));
+          const syncPct = Math.round(Math.max(35, Math.min(98, 64 + (1 - q)*75)));
+          document.getElementById('s1-bold').textContent = (bold>=0?'+':'') + bold.toFixed(2) + '%';
+          document.getElementById('s1-sync').textContent = syncPct + '%';
+          document.getElementById('s1-oxy').textContent = Math.round(oxyRatio*100) + '%';
+          document.getElementById('s1-q').textContent = q.toFixed(2);
+          document.getElementById('s1-hud').textContent = bold > 0.35
+            ? `t=${simT.toFixed(1)}s | Fresh blood flushed purple q -> Spins in sync -> BRIGHT BOLD!`
+            : (bold < -0.1 ? `t=${simT.toFixed(1)}s | Undershoot: Extra purple q dephases water spins` : `t=${simT.toFixed(1)}s | Watching 3T Voxel Spin Coherence & Deoxy Washout`);
+
+          const vp = eng.beginFrame();
+          const gl = eng.gl;
+          // Gold 3T RF Coil Ring
+          eng.drawMesh(rfCoil, M4.trs(0,0,0, 1,1,1), vp, [0.95, 0.75, 0.22, 1.0], 0.18);
+
+          // RBC Spheres inside vein
+          const swell = Math.max(-0.1, (v-1)*2.4);
+          rbcs.forEach((p, i) => {
+            const rLoc = (0.23 + swell*0.38*Math.exp(-p.u*p.u*2.2)) * 0.62 * p.rad;
+            const isOxy = (i / rbcs.length) < oxyRatio;
+            const col = isOxy ? [0.98, 0.26, 0.34, 1] : [0.58, 0.24, 0.92, 1];
+            eng.drawMesh(sphere, M4.trs(p.u*1.32, rLoc*Math.cos(p.ang), rLoc*Math.sin(p.ang), 0.055,0.055,0.055), vp, col, isOxy?0.35:0.05);
+          });
+
+          // Precessing Water Proton Spins around vein!
+          const dephaseSpread = Math.max(0.08, (q - 0.55) * 1.65);
+          spins.forEach(sp => {
+            const ang = spinPh + sp.jitter * dephaseSpread;
+            const tip = [sp.x + 0.16*Math.cos(ang), sp.y + 0.17, sp.z + 0.16*Math.sin(ang)];
+            const base = [sp.x - 0.06*Math.cos(ang), sp.y - 0.10, sp.z - 0.06*Math.sin(ang)];
+            const sCol = syncPct > 72 ? [0.22, 0.92, 0.66, 1] : [0.38, 0.72, 0.95, 1];
+            eng.drawMesh(cyl, M4.rodBetween(base, tip, 0.022), vp, sCol, syncPct > 72 ? 0.35 : 0.1);
+            eng.drawMesh(sphere, M4.trs(tip[0],tip[1],tip[2], 0.042,0.042,0.042), vp, sCol, 0.4);
+          });
+
+          // Translucent Vein + Outer Voxel Cube
+          vein.update(u => 0.23 + swell*0.38*Math.exp(-u*u*2.2));
+          gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false);
+          eng.drawMesh(vein.mesh, M4.ident(), vp, [0.44+0.5*oxyRatio, 0.16+0.12*oxyRatio, 0.66-0.32*oxyRatio, 0.58], Math.max(0, bold*0.14));
+          const voxAlpha = Math.max(0.06, Math.min(0.24, 0.10 + bold*0.045));
+          eng.drawMesh(box, M4.trs(0,0,0, 2.55,1.65,1.65), vp, bold>=-0.05 ? [0.2,0.88,0.68,voxAlpha] : [0.78,0.25,0.45,0.14], Math.max(0, bold*0.2));
+          gl.depthMask(true); gl.disable(gl.BLEND);
+
+          // 2D Synced Plot
+          const { ctx, w, h } = prep2D(document.getElementById('s1-plot'));
+          const mid = h * 0.62;
+          ctx.strokeStyle = 'rgba(148,163,184,0.25)'; ctx.setLineDash([3,3]);
+          ctx.beginPath(); ctx.moveTo(6, mid); ctx.lineTo(w-6, mid); ctx.stroke(); ctx.setLineDash([]);
+          const drawLine = (fn, col, lw) => {
+            ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.beginPath();
+            trace.forEach((pt, idx) => {
+              const x = 6 + (idx/(trace.length-1))*(w-12);
+              const y = Math.max(6, Math.min(h-6, mid - fn(pt)*(h*0.34)));
+              if (idx===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+            });
+            ctx.stroke();
+          };
+          drawLine(p => (p.q - 1)*2.2, '#c084fc', 1.5);
+          drawLine(p => p.bold*0.52, '#34d399', 2.4);
+          ctx.font = '10.5px ui-monospace, monospace';
+          ctx.fillStyle = '#34d399'; ctx.fillText('BOLD (% PSC)', 8, 14);
+          ctx.fillStyle = '#c084fc'; ctx.fillText('Deoxy q', 102, 14);
+        }
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    })();
+
+    // =========================================================================
+    // SCENE 2: Part 2 - 4-State Balloon Pipeline + Phase Stepper + Nonlinearity
+    // =========================================================================
+    (() => {
+      const eng = createGLStage(document.getElementById('s2-stage'), document.getElementById('s2-gl'), -0.28, 0.24, 3.9);
+      if (!eng) return;
+      const sphere = eng.makeSphere(10), capRing = eng.makeTorus(0.52, 0.065, 28, 12);
+      const vessel = buildDynamicTube(eng, 34, 22, 1.52);
+
+      let mode = 'single', speed = 1.0, simT = 0;
+      let s=0, f=1, m=1, v=1, q=1;
+      const trace = [];
+      const rbcs = Array.from({length: 24}, (_, i) => ({ u: (i/24)*2-1, ang: i*2.2, rad: 0.38+(i%4)*0.12 }));
+
+      function precomputeCurve(stims) {
+        let ss=0, ff=1, mm=1, vv=1, qq=1;
+        const pts = [];
+        const dt = 0.05;
+        for (let t=0; t<=28; t+=dt) {
+          let u = 0;
+          for (const t0 of stims) if (t >= t0 && t <= t0 + 0.75) u = 1.0;
+          const dsdt = 0.70*u - ss/1.54 - (ff-1)/2.46;
+          const fOut = Math.pow(Math.max(0.2, vv), 3.0);
+          ss += dsdt*dt;
+          ff = Math.max(0.5, ff + ss*dt);
+          mm = Math.max(0.7, mm + ((1 + 0.22*(ff-1) + 0.10*u) - mm)*dt/1.1);
+          vv = Math.max(0.6, vv + ((ff - fOut)/2.8)*dt);
+          qq = Math.max(0.4, qq + ((mm - fOut*(qq/vv))/2.8)*dt);
+          const bold = 4.0 * (2.8*(1-qq) + 2.0*(1-qq/vv) + 0.48*(1-vv));
+          pts.push({ t, f: ff, m: mm, v: vv, q: qq, bold });
+        }
+        return pts;
+      }
+      const singlePts = precomputeCurve([0.4]);
+      const doublePts = precomputeCurve([0.4, 4.4]);
+
+      const phases = [
+        { t: 0.2, msg: 'Phase 1/4 (0s Rest): f = m = v = q = 1.00, calm baseline' },
+        { t: 2.6, msg: 'Phase 2/4 (2.6s Surge): Cyan Arteriole opens wide (f > 1.4), flushing starts!' },
+        { t: 5.4, msg: 'Phase 3/4 (5.4s Peak): Fresh blood washes q low -> BOLD peaks bright green!' },
+        { t: 15.2, msg: 'Phase 4/4 (15s Undershoot!): Flow f is back to 1.00, stretched Balloon v > 1 traps purple q!' }
+      ];
+      let phaseIdx = -1;
+
+      const spIn = document.getElementById('s2-speed'), spVal = document.getElementById('s2-spval');
+      const setSp = val => { speed = val; spIn.value = val; spVal.textContent = val===0 ? 'PAUSE' : val.toFixed(2)+'x'; };
+      spIn.oninput = () => setSp(parseFloat(spIn.value));
+
+      document.getElementById('s2-single').onclick = () => {
+        mode = 'single'; simT = 0; phaseIdx = -1; setSp(1.0);
+        document.getElementById('s2-single').classList.add('active');
+        document.getElementById('s2-double').classList.remove('active');
+      };
+      document.getElementById('s2-double').onclick = () => {
+        mode = 'double'; simT = 0; phaseIdx = -1; setSp(1.0);
+        document.getElementById('s2-double').classList.add('active');
+        document.getElementById('s2-single').classList.remove('active');
+      };
+      const jumpPhase = dir => {
+        mode = 'single';
+        document.getElementById('s2-single').classList.add('active');
+        document.getElementById('s2-double').classList.remove('active');
+        phaseIdx = (phaseIdx + dir + phases.length) % phases.length;
+        simT = phases[phaseIdx].t;
+        setSp(0);
+        document.getElementById('s2-hud').textContent = phases[phaseIdx].msg;
+      };
+      document.getElementById('s2-prev').onclick = () => jumpPhase(-1);
+      document.getElementById('s2-next').onclick = () => jumpPhase(1);
+
+      let last = performance.now();
+      function loop(now) {
+        const dt = Math.min(0.05, (now - last)/1000); last = now;
+        if (eng.cam.visible) {
+          if (speed > 0) {
+            simT += dt * speed * 2.5;
+            if (simT > 27.5) simT = 0;
+          }
+          const arr = mode === 'single' ? singlePts : doublePts;
+          const idx = Math.min(arr.length - 1, Math.max(0, Math.floor(simT / 0.05)));
+          const st = arr[idx];
+          f = st.f; m = st.m; v = st.v; q = st.q;
+
+          if (speed > 0) {
+            rbcs.forEach(p => { p.u += f * dt * speed * 0.55; if (p.u > 1) p.u -= 2; });
+            if (mode === 'double') {
+              document.getElementById('s2-hud').textContent = `t=${simT.toFixed(1)}s | Compare Solid Nonlinear BOLD vs Dashed LTI Sum!`;
+            } else if (st.bold > 0.35) {
+              document.getElementById('s2-hud').textContent = `t=${simT.toFixed(1)}s | BOLD Peak (+${st.bold.toFixed(2)}%): High Flow f flushes purple q!`;
+            } else if (st.bold < -0.10) {
+              document.getElementById('s2-hud').textContent = `t=${simT.toFixed(1)}s | 15s Undershoot (${st.bold.toFixed(2)}%): Stretched Balloon v=${v.toFixed(2)} > 1!`;
+            } else {
+              document.getElementById('s2-hud').textContent = `t=${simT.toFixed(1)}s | Arteriole (f) -> Capillary (m) -> Venous Balloon (v, q)`;
+            }
+          }
+
+          document.getElementById('s2-f').textContent = f.toFixed(2);
+          document.getElementById('s2-m').textContent = m.toFixed(2);
+          document.getElementById('s2-v').textContent = v.toFixed(2);
+          document.getElementById('s2-q').textContent = q.toFixed(2);
+
+          const vp = eng.beginFrame();
+          const gl = eng.gl;
+          const artRad = 0.17 + Math.max(-0.04, (f - 1) * 0.22);
+          const balSwell = Math.max(-0.06, (v - 1) * 1.65);
+          const oxyRatio = Math.max(0.15, Math.min(0.95, 1.32 - q/v));
+
+          const rProfile = u => {
+            if (u < -0.25) return artRad; // Left Arteriole
+            const bell = Math.exp(-Math.pow((u - 0.32)/0.48, 2)); // Right Venous Balloon Belly
+            return 0.20 + balSwell * 0.52 * bell;
+          };
+
+          // Amber Metabolic Capillary Ring at u = -0.22
+          eng.drawMesh(capRing, M4.trs(-0.34, 0, 0, 1, 1, 1), vp, [0.98, 0.74, 0.18, 1], Math.max(0.1, (m-1)*2.4));
+
+          rbcs.forEach((p, i) => {
+            const rl = rProfile(p.u) * 0.62 * p.rad;
+            const isOxy = p.u < -0.25 ? true : ((i / rbcs.length) < oxyRatio);
+            const col = isOxy ? [0.22, 0.78, 0.98, 1] : [0.64, 0.25, 0.94, 1];
+            eng.drawMesh(sphere, M4.trs(p.u*1.45, rl*Math.cos(p.ang), rl*Math.sin(p.ang), 0.055,0.055,0.055), vp, col, isOxy?0.3:0.05);
+          });
+
+          vessel.update(rProfile);
+          gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false);
+          eng.drawMesh(vessel.mesh, M4.ident(), vp, [0.85, 0.30, 0.48, 0.56], Math.max(0, (v-1)*0.8));
+          gl.depthMask(true); gl.disable(gl.BLEND);
+
+          // Plot full 28s curve + live playhead dot
+          const { ctx, w, h } = prep2D(document.getElementById('s2-plot'));
+          const mid = h * 0.64;
+          ctx.strokeStyle = 'rgba(148,163,184,0.24)'; ctx.setLineDash([3,3]);
+          ctx.beginPath(); ctx.moveTo(8, mid); ctx.lineTo(w-8, mid); ctx.stroke(); ctx.setLineDash([]);
+
+          if (mode === 'double') {
+            // Dashed LTI Superposition Ghost Curve!
+            ctx.strokeStyle = 'rgba(148,163,184,0.65)'; ctx.lineWidth = 1.6; ctx.setLineDash([4,3]);
+            ctx.beginPath();
+            singlePts.forEach((pt, i) => {
+              const iShift = i - Math.round(4.0 / 0.05);
+              const lti = pt.bold + (iShift >= 0 ? singlePts[iShift].bold : 0);
+              const x = 8 + (i/(singlePts.length-1))*(w-16);
+              const y = mid - lti * (h*0.18);
+              if (i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+            });
+            ctx.stroke(); ctx.setLineDash([]);
+          } else {
+            // Flow f & Volume v curves
+            const subPlot = (fn, col) => {
+              ctx.strokeStyle = col; ctx.lineWidth = 1.3; ctx.beginPath();
+              arr.forEach((pt, i) => {
+                const x = 8 + (i/(arr.length-1))*(w-16);
+                const y = mid - fn(pt)*(h*0.26);
+                if (i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+              });
+              ctx.stroke();
+            };
+            subPlot(p => (p.f - 1)*1.5, '#38bdf8');
+            subPlot(p => (p.v - 1)*3.2, '#fb7185');
+          }
+
+          const sc = mode === 'double' ? 0.18 : 0.26;
+          ctx.strokeStyle = '#34d399'; ctx.lineWidth = 2.4; ctx.beginPath();
+          arr.forEach((pt, i) => {
+            const x = 8 + (i/(arr.length-1))*(w-16);
+            const y = mid - pt.bold * (h*sc);
+            if (i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+          });
+          ctx.stroke();
+
+          // Live Playhead Dot
+          const px = 8 + (idx/(arr.length-1))*(w-16);
+          const py = mid - st.bold * (h*sc);
+          ctx.fillStyle = '#fbbf24';
+          ctx.beginPath(); ctx.arc(px, py, 4.5, 0, Math.PI*2); ctx.fill();
+
+          ctx.font = '10px ui-monospace, monospace';
+          ctx.fillStyle = '#34d399'; ctx.fillText(mode==='double' ? 'Nonlinear BOLD' : 'BOLD', 8, 13);
+          if (mode === 'double') {
+            ctx.fillStyle = '#cbd5e1'; ctx.fillText('Dashed = LTI Sum', 105, 13);
+          } else {
+            ctx.fillStyle = '#38bdf8'; ctx.fillText('Flow f', 48, 13);
+            ctx.fillStyle = '#fb7185'; ctx.fillText('Balloon v', 96, 13);
+          }
+        }
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    })();
+
+    // =========================================================================
+    // SCENE 3: Part 3 - 3D 16-History Ribbon Cascade + 3D Fig. 6 Canyon Surface
+    // =========================================================================
+    (() => {
+      const eng = createGLStage(document.getElementById('s3-stage'), document.getElementById('s3-gl'), -0.52, 0.48, 4.1);
+      if (!eng) return;
+      const sphere = eng.makeSphere(10), cyl = eng.makeCyl(10);
+
+      function hrfShape(t, peakT = 5.2, under = 0.24) {
+        if (t <= 0) return 0;
+        return Math.pow(t/peakT, 5.0)*Math.exp(-(t-peakT)*1.05) - under*Math.pow(t/14.2, 10.0)*Math.exp(-(t-14.2)*0.85);
+      }
+
+      // Build 3D Loss Canyon Surface Mesh (28 x 28 grid) for Figure 6 Non-Identifiability!
+      const GN = 26;
+      const cPos=[], cNrm=[], cIdx=[];
+      const lossH = (u, v) => {
+        // Curved banana canyon: v ~ 0.45*u*u - 0.15 has near-zero flat loss!
+        const d = v - (0.42*u*u - 0.18);
+        return -0.55 + Math.min(1.25, 2.35 * d * d + 0.03 * u * u);
+      };
+      for (let i=0; i<=GN; i++) {
+        const u = (i/GN)*2 - 1;
+        for (let j=0; j<=GN; j++) {
+          const v = (j/GN)*2 - 1;
+          const y = lossH(u, v);
+          const dudx = (lossH(u+0.02,v)-lossH(u-0.02))/0.04;
+          const dvdz = (lossH(u,v+0.02)-lossH(u,v-0.02))/0.04;
+          const nl = Math.hypot(dudx, 1, dvdz);
+          cPos.push(u*1.35, y, v*1.35);
+          cNrm.push(-dudx/nl, 1/nl, -dvdz/nl);
+        }
+      }
+      for (let i=0; i<GN; i++) for (let j=0; j<GN; j++) {
+        const a=i*(GN+1)+j, b=a+GN+1; cIdx.push(a,b,a+1, a+1,b,b+1);
+      }
+      const canyonMesh = eng.uploadMesh(cPos, cNrm, cIdx);
+
+      // 3D Wave Ribbon Strip along X
+      function makeWaveStrip(shiftSec, zPos, scaleAmp = 1.0) {
+        const NX = 42, p=[], n=[], idx=[];
+        for (let i=0; i<=NX; i++) {
+          const u = i/NX, x = (u*2 - 1)*1.45;
+          const tSec = u * 28 - 16; // spans [-16s, +12s]
+          const val = hrfShape(tSec - shiftSec) * 0.62 * scaleAmp;
+          p.push(x, val, zPos - 0.08,  x, val, zPos + 0.08);
+          n.push(0, 1, 0,  0, 1, 0);
+        }
+        for (let i=0; i<NX; i++) {
+          const a=i*2; idx.push(a,a+1,a+2, a+1,a+3,a+2);
+        }
+        return eng.uploadMesh(p, n, idx);
+      }
+      const slotShifts = [-16, -12, -8, -4];
+      const slotStrips = slotShifts.map((sh, i) => makeWaveStrip(sh, -0.85 + i*0.42, 0.92));
+      const currStrip = makeWaveStrip(0, 0.85, 1.0);
+
+      let mode = 'sep', bits = [1, 0, 1, 0], canyonU = 0.55, speed = 0.95, ph = 0;
+      const histBar = document.getElementById('s3-hist-bar'), valBar = document.getElementById('s3-val-bar');
+
+      document.getElementById('s3-m-sep').onclick = () => {
+        mode = 'sep';
+        document.getElementById('s3-m-sep').classList.add('active');
+        document.getElementById('s3-m-val').classList.remove('active');
+        histBar.style.display = 'flex'; valBar.style.display = 'none';
+      };
+      document.getElementById('s3-m-val').onclick = () => {
+        mode = 'val';
+        document.getElementById('s3-m-val').classList.add('active');
+        document.getElementById('s3-m-sep').classList.remove('active');
+        histBar.style.display = 'none'; valBar.style.display = 'flex';
+      };
+
+      document.querySelectorAll('.s3-bit').forEach(btn => {
+        btn.onclick = () => {
+          const b = parseInt(btn.dataset.bit, 10);
+          bits[b] = bits[b] ? 0 : 1;
+          const labels = ['-4s', '-8s', '-12s', '-16s'];
+          btn.classList.toggle('active', !!bits[b]);
+          btn.textContent = `${labels[b]}: ${bits[b] ? 'ON' : 'OFF'}`;
+        };
+      });
+      document.getElementById('s3-canyon').oninput = e => { canyonU = parseFloat(e.target.value); };
+      const spIn = document.getElementById('s3-speed'), spVal = document.getElementById('s3-spval');
+      spIn.oninput = () => { speed = parseFloat(spIn.value); spVal.textContent = speed===0 ? 'PAUSE' : speed.toFixed(2)+'x'; };
+
+      let last = performance.now();
+      function loop(now) {
+        const dt = Math.min(0.05, (now - last)/1000); last = now;
+        if (eng.cam.visible) {
+          ph += dt * speed * 1.6;
+          const vp = eng.beginFrame();
+          const gl = eng.gl;
+          const { ctx, w, h } = prep2D(document.getElementById('s3-plot'));
+          const mid = h * 0.68;
+          ctx.strokeStyle = 'rgba(148,163,184,0.24)'; ctx.beginPath(); ctx.moveTo(8, mid); ctx.lineTo(w-8, mid); ctx.stroke();
+
+          if (mode === 'sep') {
+            const typeNum = bits[3]*8 + bits[2]*4 + bits[1]*2 + bits[0]*1;
+            const subAmt = 0.5 + 0.5 * Math.sin(ph);
+            document.getElementById('s3-l1').textContent = 'History Type:';
+            document.getElementById('s3-v1').textContent = `Type ${typeNum} [${bits[3]},${bits[2]},${bits[1]},${bits[0]}]`;
+            document.getElementById('s3-l2').textContent = 'Subtracted:';
+            document.getElementById('s3-v2').textContent = Math.round(subAmt*100) + '%';
+            document.getElementById('s3-l3').textContent = 'Total Recon:';
+            document.getElementById('s3-v3').textContent = 'CC > 0.98';
+            document.getElementById('s3-hud').textContent = `Type ${typeNum}: Peeling away earlier sound waves (${Math.round(subAmt*100)}%) -> Green Residual HDR!`;
+
+            // Draw 4 past history lanes in 3D (lifting up as subtracted!)
+            const bitMap = [bits[3], bits[2], bits[1], bits[0]];
+            slotStrips.forEach((mesh, i) => {
+              if (!bitMap[i]) {
+                eng.drawMesh(cyl, M4.rodBetween([-1.45,-0.2,-0.85+i*0.42], [1.45,-0.2,-0.85+i*0.42], 0.015), vp, [0.3,0.38,0.48,1], 0);
+              } else {
+                const liftY = -0.15 + subAmt * 0.52;
+                eng.drawMesh(mesh, M4.trs(0, liftY, 0, 1, 1 - subAmt*0.45, 1), vp, [0.98, 0.72, 0.20, 1], 0.22);
+              }
+            });
+            // Foreground Clean Current Residual HDR at z = +0.85
+            eng.drawMesh(currStrip, M4.trs(0, -0.15, 0, 1, 1.08, 1), vp, [0.20, 0.90, 0.62, 1], 0.35);
+
+            // 2D Plot: Total HDR (Amber) vs Subtracted Residual HDR (Green)
+            const pastSum = t => (bits[3]?hrfShape(t+16):0) + (bits[2]?hrfShape(t+12):0) + (bits[1]?hrfShape(t+8):0) + (bits[0]?hrfShape(t+4):0);
+            const plotFn = (fn, col, lw) => {
+              ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.beginPath();
+              for (let x=8; x<=w-8; x+=3) {
+                const t = ((x-8)/(w-16)) * 24;
+                const y = mid - fn(t) * (h*0.36);
+                if (x===8) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+              }
+              ctx.stroke();
+            };
+            plotFn(t => pastSum(t)*0.75 + hrfShape(t, 5.3, 0.26), '#fbbf24', 1.8);
+            plotFn(t => (1 - subAmt)*pastSum(t)*0.75 + hrfShape(t, 5.3, 0.26), '#34d399', 2.5);
+            ctx.font = '10px ui-monospace, monospace';
+            ctx.fillStyle = '#fbbf24'; ctx.fillText('Total HDR (Mixed)', 8, 13);
+            ctx.fillStyle = '#34d399'; ctx.fillText('Residual HDR', 122, 13);
+          } else {
+            // Mode 2: 3D Figure 6 Non-Identifiability Banana Canyon!
+            const tauB = 2.6 + canyonU * 1.05;
+            const alpB = 0.33 - canyonU * 0.12;
+            document.getElementById('s3-l1').textContent = 'Fit B tau0:';
+            document.getElementById('s3-v1').textContent = tauB.toFixed(2) + ' s';
+            document.getElementById('s3-l2').textContent = 'Fit B alpha:';
+            document.getElementById('s3-v2').textContent = alpB.toFixed(2);
+            document.getElementById('s3-l3').textContent = 'Curve Match:';
+            document.getElementById('s3-v3').textContent = 'CC = 0.998!';
+            document.getElementById('s3-hud').textContent = `Fig. 6 Canyon: 50 lsqcurvefit runs land along flat valley (different params, same HRF!)`;
+
+            gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+            eng.drawMesh(canyonMesh, M4.ident(), vp, [0.18, 0.46, 0.78, 0.86], 0.08);
+            gl.disable(gl.BLEND);
+
+            // 24 Cyan Marbles scattered along the flat canyon floor (representing Paper 2's 50 runs!)
+            for (let k=0; k<24; k++) {
+              const u = -0.92 + (k/23)*1.84;
+              const v = 0.42*u*u - 0.18 + Math.sin(k*3.7)*0.03;
+              const y = lossH(u, v) + 0.05;
+              eng.drawMesh(sphere, M4.trs(u*1.35, y, v*1.35, 0.045,0.045,0.045), vp, [0.22, 0.85, 0.98, 1], 0.35);
+            }
+            // Gold Draggable Parameter Ball!
+            const gv = 0.42*canyonU*canyonU - 0.18;
+            const gy = lossH(canyonU, gv) + 0.09;
+            eng.drawMesh(sphere, M4.trs(canyonU*1.35, gy, gv*1.35, 0.095,0.095,0.095), vp, [0.99, 0.78, 0.18, 1], 0.55);
+
+            // 2D Plot: Fit A vs Fit B identical HRF curves!
+            ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 3.0; ctx.beginPath();
+            for (let x=8; x<=w-8; x+=3) {
+              const t = ((x-8)/(w-16))*25;
+              const y = mid - hrfShape(t, 5.2, 0.24)*(h*0.44);
+              if (x===8) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+            }
+            ctx.stroke();
+            ctx.strokeStyle = '#fb7185'; ctx.lineWidth = 2.0; ctx.setLineDash([5,3]); ctx.beginPath();
+            for (let x=8; x<=w-8; x+=3) {
+              const t = ((x-8)/(w-16))*25;
+              const y = mid - (hrfShape(t, 5.2+0.03*canyonU, 0.24) + 0.012*canyonU*Math.sin(t*0.4))*(h*0.44);
+              if (x===8) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+            }
+            ctx.stroke(); ctx.setLineDash([]);
+            ctx.font = '10px ui-monospace, monospace';
+            ctx.fillStyle = '#38bdf8'; ctx.fillText('Fit A (tau0=2.60)', 8, 13);
+            ctx.fillStyle = '#fb7185'; ctx.fillText(`Fit B (tau0=${tauB.toFixed(2)})`, 118, 13);
+          }
+        }
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    })();
+
+    // =========================================================================
+    // SCENE 4: Part 4 - 3D Multi-Head 2-Bud PINN Graph + 100-Restart ROPE
+    // =========================================================================
+    (() => {
+      const eng = createGLStage(document.getElementById('s4-stage'), document.getElementById('s4-gl'), -0.25, 0.18, 3.95);
+      if (!eng) return;
+      const sphere = eng.makeSphere(10), cyl = eng.makeCyl(10), box = eng.makeBox();
+
+      let isPinn = true, speed = 1.0, ph = 0;
+      document.getElementById('s4-pinn').onclick = () => {
+        isPinn = true;
+        document.getElementById('s4-pinn').classList.add('active');
+        document.getElementById('s4-naive').classList.remove('active');
+        document.getElementById('s4-ode').textContent = 'Low (0.004)';
+        document.getElementById('s4-verd').textContent = 'Equivalent!';
+        document.getElementById('s4-hud').textContent = 'PINN Active: 2 Buds + Cross-Bridges (f->v, m->q) + 0.40 ODE Loss!';
+      };
+      document.getElementById('s4-naive').onclick = () => {
+        isPinn = false;
+        document.getElementById('s4-naive').classList.add('active');
+        document.getElementById('s4-pinn').classList.remove('active');
+        document.getElementById('s4-ode').textContent = 'HIGH (1.84!)';
+        document.getElementById('s4-verd').textContent = 'Biased / Overfit';
+        document.getElementById('s4-hud').textContent = 'Data-Only NN: Physics Judge OFF -> States cheat & overfit scanner noise!';
+      };
+      const spIn = document.getElementById('s4-speed'), spVal = document.getElementById('s4-spval');
+      spIn.oninput = () => { speed = parseFloat(spIn.value); spVal.textContent = speed===0 ? 'PAUSE' : speed.toFixed(2)+'x'; };
+
+      // Exact Paper 1 Node Coordinates in 3D:
+      // Input t -> Stem (128, 256, 512) -> Bud1 & Bud2 -> 4 Softplus Heads (f, m, v, q) -> ODE & Data Judges
+      const nInput = [-1.42, 0, 0];
+      const nStem1 = [-0.92, 0.28, 0.15], nStem2 = [-0.92, -0.28, -0.15];
+      const nBud1  = [-0.32, 0.46, 0.18], nBud2  = [-0.32, -0.46, -0.18];
+      const nHeads = [
+        { p: [0.42,  0.68,  0.22], c: [0.22, 0.78, 0.98, 1] }, // f (cyan)
+        { p: [0.42,  0.22, -0.20], c: [0.98, 0.75, 0.20, 1] }, // m (amber)
+        { p: [0.42, -0.22,  0.22], c: [0.98, 0.38, 0.48, 1] }, // v (coral)
+        { p: [0.42, -0.68, -0.20], c: [0.75, 0.42, 0.98, 1] }  // q (purple)
+      ];
+      const nODE  = [1.28,  0.42, 0];
+      const nData = [1.28, -0.42, 0];
+
+      const edges = [
+        [nInput, nStem1, false], [nInput, nStem2, false],
+        [nStem1, nBud1, false], [nStem2, nBud1, false], [nStem1, nBud2, false], [nStem2, nBud2, false],
+        [nBud1, nHeads[0].p, false], [nBud1, nHeads[1].p, false],
+        [nBud2, nHeads[2].p, false], [nBud2, nHeads[3].p, false],
+        // Special Paper 1 Physics Dependency Cross-Bridges: f -> v and m -> q!
+        [nHeads[0].p, nHeads[2].p, true],
+        [nHeads[1].p, nHeads[3].p, true]
+      ];
+
+      function hrf(t, peakT = 5.2, under = 0.24) {
+        if (t <= 0) return 0;
+        return Math.pow(t/peakT, 5.0)*Math.exp(-(t-peakT)*1.05) - under*Math.pow(t/14.2, 10.0)*Math.exp(-(t-14.2)*0.85);
+      }
+
+      let last = performance.now();
+      function loop(now) {
+        const dt = Math.min(0.05, (now - last)/1000); last = now;
+        if (eng.cam.visible) {
+          ph += dt * speed * 1.9;
+          const vp = eng.beginFrame();
+
+          // Draw network edges + travelling signal pulses
+          edges.forEach(([a, b, isBridge], idx) => {
+            const col = isBridge ? [0.22, 0.94, 0.66, 1] : [0.38, 0.52, 0.72, 1];
+            eng.drawMesh(cyl, M4.rodBetween(a, b, isBridge ? 0.026 : 0.016), vp, col, isBridge ? 0.35 : 0.05);
+            const u = (ph * 0.55 + idx * 0.17) % 1;
+            const px = a[0]+(b[0]-a[0])*u, py = a[1]+(b[1]-a[1])*u, pz = a[2]+(b[2]-a[2])*u;
+            eng.drawMesh(sphere, M4.trs(px,py,pz, 0.036,0.036,0.036), vp, [0.95,0.98,1,1], 0.6);
+          });
+
+          // Edges from 4 Heads to ODE Judge & Data Judge
+          nHeads.forEach(h => {
+            eng.drawMesh(cyl, M4.rodBetween(h.p, nData, 0.014), vp, [0.35, 0.75, 0.95, 1], 0.1);
+            eng.drawMesh(cyl, M4.rodBetween(h.p, nODE, 0.016), vp, isPinn ? [0.22, 0.92, 0.62, 1] : [0.55, 0.22, 0.28, 1], isPinn ? 0.25 : 0);
+          });
+
+          // Draw Nodes
+          eng.drawMesh(sphere, M4.trs(...nInput, 0.11,0.11,0.11), vp, [0.98, 0.82, 0.25, 1], 0.35);
+          eng.drawMesh(box, M4.trs(...nStem1, 0.18,0.28,0.18), vp, [0.32, 0.58, 0.88, 1], 0.15);
+          eng.drawMesh(box, M4.trs(...nStem2, 0.18,0.28,0.18), vp, [0.32, 0.58, 0.88, 1], 0.15);
+          eng.drawMesh(sphere, M4.trs(...nBud1, 0.13,0.13,0.13), vp, [0.28, 0.78, 0.95, 1], 0.25);
+          eng.drawMesh(sphere, M4.trs(...nBud2, 0.13,0.13,0.13), vp, [0.28, 0.78, 0.95, 1], 0.25);
+
+          nHeads.forEach((h, i) => {
+            const wob = isPinn ? 0 : Math.sin(ph*3.2 + i*1.7)*0.11;
+            eng.drawMesh(sphere, M4.trs(h.p[0], h.p[1]+wob, h.p[2], 0.115,0.115,0.115), vp, h.c, 0.35);
+          });
+
+          // ODE Loss Judge Cube (Green when active, dim red when disabled!) & Data Loss Cube
+          eng.drawMesh(box, M4.trs(...nODE, 0.22,0.22,0.22), vp, isPinn ? [0.20, 0.90, 0.62, 1] : [0.82, 0.24, 0.32, 1], isPinn ? 0.42 : 0.05);
+          eng.drawMesh(box, M4.trs(...nData, 0.22,0.22,0.22), vp, [0.24, 0.72, 0.98, 1], 0.30);
+
+          // 2D Plot: Left 62% = 100-Restart HRF Cloud, Right 34% = Bayesian ROPE [-0.1s, +0.1s]
+          const { ctx, w, h } = prep2D(document.getElementById('s4-plot'));
+          const splitX = w * 0.60, mid = h * 0.68;
+          ctx.strokeStyle = 'rgba(148,163,184,0.22)';
+          ctx.beginPath(); ctx.moveTo(6, mid); ctx.lineTo(splitX - 6, mid); ctx.stroke();
+
+          for (let r=0; r<14; r++) {
+            const jP = isPinn ? Math.sin(r*3.9 + ph*0.3)*0.08 : Math.sin(r*3.9 + ph*0.9)*0.85;
+            const wig = isPinn ? 0 : 0.14;
+            ctx.strokeStyle = isPinn ? 'rgba(56,189,248,0.22)' : 'rgba(251,113,133,0.28)';
+            ctx.lineWidth = 1.1; ctx.beginPath();
+            for (let x=6; x<=splitX-6; x+=3) {
+              const t = ((x-6)/(splitX-12))*26;
+              const val = hrf(t, 5.2+jP, 0.24) + wig*Math.sin(t*1.9 + r);
+              const y = mid - val*(h*0.42);
+              if (x===6) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+            }
+            ctx.stroke();
+          }
+          // Ensemble Mean Curve
+          ctx.strokeStyle = isPinn ? '#34d399' : '#fb7185'; ctx.lineWidth = 2.3; ctx.beginPath();
+          for (let x=6; x<=splitX-6; x+=3) {
+            const t = ((x-6)/(splitX-12))*26;
+            const val = hrf(t, isPinn ? 5.2 : 5.75, 0.24) + (isPinn ? 0 : 0.08*Math.sin(t*2.1));
+            const y = mid - val*(h*0.42);
+            if (x===6) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+          }
+          ctx.stroke();
+
+          // Right Panel: Bayesian ROPE Band [-0.1s, +0.1s]
+          const rx0 = splitX + 6, rx1 = w - 6, rMid = (rx0 + rx1)/2;
+          ctx.fillStyle = 'rgba(52,211,153,0.14)';
+          ctx.fillRect(rMid - 18, 22, 36, h - 34);
+          ctx.strokeStyle = '#34d399'; ctx.setLineDash([3,3]);
+          ctx.strokeRect(rMid - 18, 22, 36, h - 34); ctx.setLineDash([]);
+
+          // Posterior HDI Bell Curve
+          ctx.strokeStyle = isPinn ? '#38bdf8' : '#fb7185'; ctx.lineWidth = 2.1; ctx.beginPath();
+          const centerShift = isPinn ? 2 : 24;
+          const spread = isPinn ? 7.5 : 14;
+          for (let x=rx0; x<=rx1; x+=2) {
+            const z = (x - (rMid + centerShift)) / spread;
+            const y = (h - 14) - (h - 46) * Math.exp(-0.5 * z * z);
+            if (x===rx0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+          }
+          ctx.stroke();
+
+          ctx.font = '9.5px ui-monospace, monospace';
+          ctx.fillStyle = '#34d399'; ctx.fillText('100-Run Cloud', 8, 13);
+          ctx.fillText('ROPE', rMid - 13, 15);
+        }
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    })();
+  })();
+  </script>
+</body>
+</html>

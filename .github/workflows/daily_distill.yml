@@ -8,6 +8,7 @@ on:
     branches: [ main ]
     paths:
       - 'index.html'
+      - 'fmri/**'
       - 'manifest.json'
       - 'newsfeed.py'
       - 'categories.json'
@@ -58,6 +59,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html manifest.json feed_cache.json feed_cache.js _site/
+          if [ -d fmri ]; then cp -r fmri _site/; fi
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
