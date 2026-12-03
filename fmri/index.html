@@ -388,6 +388,7 @@
   <header class="topbar">
     <div class="progress-track"><div id="prog" class="progress-bar"></div></div>
     <nav class="nav-inner">
+      <a class="nav-pill" href="../">&larr; Distill</a>
       <a class="nav-pill active" href="#overview">Map</a>
       <a class="nav-pill" href="#part1">1. BOLD &amp; 3T</a>
       <a class="nav-pill" href="#part2">2. Balloon ODEs</a>
@@ -606,8 +607,15 @@
       <ol>
         <li>Around <code>5 s</code>, fresh arterial inflow \(f\) surges high and washes \(q\) way down below <code>1.00</code>, so \(1 - q\) is positive and <code>BOLD</code> peaks bright green!</li>
         <li>Around <code>10 s</code>, arterial inflow \(f\) finishes its job and drops back down to <code>1.00</code>.</li>
-        <li><strong>The Undershoot Secret (`12` to `20 s`):</strong> Because the venous wall is like a sluggish elastic balloon, volume \(v\) deflates <em>much more slowly</em> than inflow \(f\) shuts off! For several seconds, the balloon is still stretched bigger than normal (\(v &gt; 1\)) while flow is slow again, so extra total blood volume holding purple <code>deoxyhemoglobin</code> (\(q &gt; 1\)) lingers inside the voxel. More stray magnets than rest makes <code>BOLD</code> dip <strong>negative below baseline</strong> until the balloon finally finishes shrinking around <code>25 s</code>!</li>
+        <li><strong>The Undershoot Secret (<code>12</code> to <code>20 s</code>):</strong> Because the venous wall is like a sluggish elastic balloon, volume \(v\) deflates <em>much more slowly</em> than inflow \(f\) shuts off! For several seconds, the balloon is still stretched bigger than normal (\(v &gt; 1\)) while flow is slow again, so extra total blood volume holding purple <code>deoxyhemoglobin</code> (\(q &gt; 1\)) lingers inside the voxel. More stray magnets than rest makes <code>BOLD</code> dip <strong>negative below baseline</strong> until the balloon finally finishes shrinking around <code>25 s</code>!</li>
       </ol>
+
+      <figure style="margin: 18px 0; background: #0b1018; border: 1px solid var(--border-strong); border-radius: 12px; padding: 10px;">
+        <img src="./fmri_balloon_undershoot_diagram.png" alt="3-stage diagram showing Resting Baseline, BOLD Peak at ~4.2s, and Stretched Balloon Undershoot around 12-14s" style="width: 100%; height: auto; display: block; border-radius: 8px;" />
+        <figcaption style="font-size: 13px; color: var(--muted); margin-top: 8px; text-align: center;">
+          Side-by-side Balloon snapshot: at Peak (~4 to 5s), fast flow washes purple <code>q</code> out; at Undershoot (~12 to 15s), flow has stopped rushing, yet the stretched rubber balloon (<code>v &gt; 1</code>) still traps extra purple <code>q</code>!
+        </figcaption>
+      </figure>
 
       <div class="check-card">
         <div class="check-q">Quick Check 2: Name two math pieces inside the Balloon equations that break LTI superposition, and say in one line why BOLD dips negative around 15 seconds!</div>
@@ -708,12 +716,13 @@
       <p>Headline neuroscience win: the separated HRF shapes <em>do</em> change across the 16 histories (peak height, time-to-peak, width, and undershoot shift depending on recent sounds!). Your <strong><code>CC &gt; 0.98</code></strong> reproduction is Milestone 1 of your project.</p>
 
       <h3>4. The Honest Flaw (Figure 6): Parameter Non-Identifiability!</h3>
-      <p>Switch Scene 3 above to <strong><code>3D Fig. 6 Parameter Canyon</code></strong> and drag the slider! When Dr. Ruwan fitted Type 0 from <strong>50 different random starting guesses</strong> in <code>lsqcurvefit</code>, every single run landed along a curved, flat-bottomed canyon in parameter space.</p>
-      <p>Wildly different internal biology numbers (for instance, trading off transit time \(\tau_0\), stiffness \(\alpha\), and oxygen time constant \(\tau_m\) against each other) produced <strong>nearly identical HRF curves</strong>! In engineering words, the 15 parameters are <strong>non-identifiable</strong> (redundant, not orthogonal).</p>
+      <p>Switch Scene 3 above to <strong><code>3D Fig. 6 Parameter Canyon</code></strong> and drag the yellow slider. Notice something sneaky?</p>
+      <p>Even as you slide all the way from left to right, the <strong>final curve shape barely moves at all</strong> (<code>CC = 0.998</code> match!). Only the internal biology numbers printed at the top (like transit time \(\tau_0\), stiffness \(\alpha\), and oxygen time constant \(\tau_m\)) swing wildly!</p>
+      <p>That exact thing happened when Dr. Ruwan fitted Type 0 from <strong>50 different random starting guesses</strong> in <code>lsqcurvefit</code>. Every run landed along a curved, flat-bottomed canyon where wildly different internal biology numbers traded off against each other to draw the <strong>same exact curve</strong>. In math words, those 15 parameters are <strong>non-identifiable</strong> (you cannot tell from the outer curve which internal combo is actually real).</p>
 
       <div class="warn-box">
         <strong>Why Figure 6 Is Your Golden Research Door:</strong><br />
-        <code>CC &gt; 0.98</code> proves the <em>curve shape</em> was fitted accurately, NOT that the 15 internal biology numbers were measured uniquely! Paper 2 literally ends by inviting future work to solve or quantify this ambiguity. That invitation is your exact conference paper!
+        <code>CC &gt; 0.98</code> proves the <em>curve shape</em> matched nicely, NOT that the 15 internal biology numbers were uniquely measured! Paper 2 ends by inviting future work to measure or narrow down this ambiguity. That open invitation is the exact problem Part 4 solves!
       </div>
 
       <div class="check-card">
@@ -769,54 +778,65 @@
         </div>
       </div>
 
-      <h3>1. Paper 1's Clever Indirect Trick: Predict States, Not BOLD Directly!</h3>
-      <p>Paper 1 (Avaria et al., bioRxiv 2026) introduces a <strong>Physics-Informed Neural Network (<code>PINN</code>)</strong> for noisy fMRI. Their smartest design choice is that the neural network does <strong>NOT</strong> output <code>BOLD</code> directly!</p>
-      <p>Instead, you feed time \(t\) into the input (sampled every <code>0.01 s</code>, centisecond steps), and the network outputs the <strong>four hidden Balloon states</strong> \(f(t), m(t), v(t), q(t)\). From those 4 states, you compute the <code>HRF</code>, convolve it with the stimulus train to get predicted <code>BOLD</code>, and compare against the noisy MRI snapshots. Why? Because the differential equations live inside \(f, m, v, q\), so the network is forced to learn physically legal blood dynamics!</p>
+      <h3>1. Why a Plain Neural Network Fails Here</h3>
+      <p>Imagine trying to draw a smooth curve through noisy MRI dots taken every <code>1.75 seconds</code>. A regular neural network knows zero biology.</p>
+      <p>If you train it on data alone, it happily overfits random scanner noise. Even worse, it can invent physically impossible things like negative blood volume! Toggle <strong><code>Data-Only NN</code></strong> in Scene 4 above to watch those red curves wiggle wildly and drift off truth.</p>
 
-      <h3>2. Look at the 3D Network Wiring Above (Built to Mirror the Physics!)</h3>
-      <p>Rotate Scene 4 above with your finger and trace the glowing spheres from left to right. Paper 1 uses a custom <strong>Multi-Head MLP</strong> whose wiring copies the Balloon causal graph:</p>
+      <h3>2. Paper 1's Smart Trick: Predict the 4 Balloon Numbers, Not BOLD Directly!</h3>
+      <p>Paper 1 (Avaria et al., bioRxiv 2026) fixes this with a <strong>Physics-Informed Neural Network (<code>PINN</code>)</strong>. Its cleverest move is what it asks the network to output.</p>
+      <p>Instead of predicting the green <code>BOLD</code> curve directly out of a black box, you feed time \(t\) (in tiny <code>0.01 s</code> steps) into the network, and it predicts the <strong>4 hidden Balloon numbers</strong> over time: flow \(f(t)\), oxygen burn \(m(t)\), balloon volume \(v(t)\), and purple deoxy \(q(t)\).</p>
+      <p>Only <em>after</em> predicting those 4 blood states does it plug them into the Balloon <code>BOLD</code> rule and compare with your MRI scan. Why? Because the laws of physics live inside \(f, m, v, q\)! Predicting the hidden blood gears forces the network to play by real physiology rules.</p>
+
+      <h3>3. Look at the 3D Wiring Above (Copied Straight From Biology!)</h3>
+      <p>Spin Scene 4 above with your finger and trace the glowing nodes from left to right. Paper 1 builds a custom <strong>Multi-Head MLP</strong> whose branches mirror how blood actually flows:</p>
       <ul>
-        <li><strong>Input &amp; Shared Stem:</strong> Time \(t\) enters two hidden layers (`128 -> 256` units, then `256 -> 512` units, using random weight factorization to stabilize PINN gradients).</li>
-        <li><strong>Two 256-Unit "Buds":</strong> The `512`-unit layer splits into <strong>Bud 1 (`256` units)</strong> and <strong>Bud 2 (`256` units)</strong>.</li>
-        <li><strong>Four Positive <code>Softplus</code> Heads with Cross-Bridges:</strong> Because blood flow, volume, metabolism, and deoxy content can never go negative, all 4 output heads use smooth positive <strong><code>Softplus</code></strong> activations. Look at the diagonal bridges in 3D: <strong>Bud 1</strong> predicts \(f\) and \(m\); then the \(f\) head wires across into <strong>Bud 2</strong> to help predict balloon volume \(v\) (since inflow drives volume!), and the \(m\) head wires across into <strong>Bud 2</strong> to help predict deoxy \(q\) (since oxygen burn drives deoxy!).</li>
+        <li><strong>Shared Trunk (<code>128 &rarr; 256 &rarr; 512</code>):</strong> Time \(t\) walks through two hidden layers that use <em>random weight factorization</em> (a simple startup scaling trick that keeps training gradients smooth and steady).</li>
+        <li><strong>Split Into Two 256-Unit "Buds":</strong> That <code>512</code>-neuron layer splits into <strong>Bud 1</strong> (<code>256</code> units) and <strong>Bud 2</strong> (<code>256</code> units).</li>
+        <li><strong>Cross-Bridges + Positive <code>Softplus</code> Heads:</strong> Because blood flow, volume, and oxygen can never drop below zero, all 4 output heads use a smooth positive gate called <strong><code>Softplus</code></strong>. Look at the diagonal wires in 3D: <strong>Bud 1</strong> predicts inflow \(f\) and oxygen burn \(m\); then \(f\) wires down into <strong>Bud 2</strong> to help predict balloon volume \(v\) (because inflow inflates the balloon!), and \(m\) wires into <strong>Bud 2</strong> to help predict purple deoxy \(q\) (because burning oxygen creates deoxyhemoglobin!).</li>
       </ul>
 
-      <h3>3. Autograd + The 4-Part PINN Loss (`0.40 : 0.60` Ratio)</h3>
-      <p>How does PyTorch check differential equations like \(dv/dt\) without finite-difference approximations? Using <strong>Automatic Differentiation (<code>Autograd</code>)</strong>! Because the network is a smooth math function of time \(t\), PyTorch computes exact derivatives \(df/dt, dm/dt, dv/dt, dq/dt\) at thousands of dense time points (called <strong>collocation points</strong>) in one pass, and plugs them straight into the Balloon ODEs!</p>
+      <h3>4. How the PINN Grades Itself (<code>Autograd</code> + The 4-Part Report Card)</h3>
+      <p>Because the neural network is one smooth math curve of time \(t\), PyTorch can instantly compute its exact slopes (\(\frac{df}{dt}, \frac{dm}{dt}, \frac{dv}{dt}, \frac{dq}{dt}\)) using <strong>Automatic Differentiation (<code>Autograd</code>)</strong>.</p>
+      <p>It checks those slopes at thousands of dense time points (called <strong>collocation points</strong>) and tests whether the Balloon equations balance! Every training step, the PINN gets graded on a 4-part report card:</p>
 
       <div class="math-card">
         $$\mathcal{L}_{\text{total}} = w_{\text{data}}\mathcal{L}_{\text{data}} + w_{\text{ODE}}\mathcal{L}_{\text{ODE}} + w_{\text{IC}}\mathcal{L}_{\text{IC}} + w_{\text{reg}}\mathcal{L}_{\text{reg}}$$
         <div class="math-legend">
           <ol style="margin:0;padding-left:18px;">
-            <li><strong>\(\mathcal{L}_{\text{data}}\) (<code>0.60</code> weight share):</strong> Squared error between predicted <code>BOLD</code> and measured noisy scanner <code>BOLD</code>.</li>
-            <li><strong>\(\mathcal{L}_{\text{ODE}}\) (<code>0.40</code> weight share):</strong> How badly the predicted states violate the Balloon differential equations at collocation points.</li>
-            <li><strong>\(\mathcal{L}_{\text{IC}}\) (Initial Conditions):</strong> Pins resting baseline at \(t = 0\) so \(f(0) = m(0) = v(0) = q(0) = 1\).</li>
-            <li><strong>\(\mathcal{L}_{\text{reg}}\) (Anti-Cheating Regularizer):</strong> Added because in ~<code>10%</code> of runs, the optimizer "cheated" by pushing states into bizarre unphysical numbers that still cancelled out inside the <code>BOLD</code> formula!</li>
+            <li><strong>Fit the MRI Data (\(\mathcal{L}_{\text{data}}\), <code>60%</code> share):</strong> How close the predicted <code>BOLD</code> wave is to the noisy scanner curve.</li>
+            <li><strong>Obey Balloon Physics (\(\mathcal{L}_{\text{ODE}}\), <code>40%</code> share):</strong> How closely the 4 predicted curves obey the Balloon differential equations at every time step.</li>
+            <li><strong>Start Calm at Rest (\(\mathcal{L}_{\text{IC}}\)):</strong> Pins baseline at \(t = 0\) so \(f = m = v = q = 1.00\) before the sound starts.</li>
+            <li><strong>Anti-Cheating Guardrail (\(\mathcal{L}_{\text{reg}}\)):</strong> In about <code>10%</code> of early tests, the optimizer "cheated" by pushing \(v\) and \(q\) into bizarre unrealistic values that cancelled out inside the <code>BOLD</code> formula! This extra check blocks nonsense cheats.</li>
           </ol>
         </div>
       </div>
 
-      <h3>4. Attacking Paper 2's Flaw: 100-Restart Ensembles + Bayesian <code>ROPE</code></h3>
-      <p>Here is how Paper 1 gives you the exact statistical machine needed to solve Paper 2's weakness:</p>
+      <h3>5. Crushing Paper 2's Trap: 100 Restarts + 8 Shapes + Bayesian <code>ROPE</code></h3>
+      <p>Remember Paper 2's Figure 6 trap? Many different internal numbers drew the same curve, so trusting a single curve-fit is risky. Paper 1 replaces guesswork with a 3-step truth meter:</p>
       <ul>
-        <li><strong>100 Random Restarts (Ensemble):</strong> Instead of trusting one lucky curve fit, you train the PINN <strong>100 times</strong> from fresh random weights (learning rate <code>1e-3</code>). Whatever stays tight across all 100 runs is real physiological signal; whatever spreads out reveals noise and parameter ambiguity!</li>
-        <li><strong>8 Shape Descriptors (Instead of fragile raw parameters):</strong> Measure 8 intuitive HRF shape numbers: Peak Height (<code>HP</code>), Area Under Curve (<code>AUC</code>), Magnitude (<code>MU</code>), Time to Peak (<code>TTP</code>), Width (<code>FWHM</code>), Onset Time (<code>TO</code>), Time to Undershoot (<code>TTU</code>), and Return-to-Baseline time.</li>
-        <li><strong>Bayesian <code>ROPE</code> (Region of Practical Equivalence):</strong> Draw a "too small to matter" tolerance band around zero error, such as <strong><code>[-0.1 s, +0.1 s]</code></strong> for timing descriptors. If the Bayesian 95% Highest Density Interval (<code>HDI</code>) of your 100-restart error sits completely inside the green <code>ROPE</code> band, you can declare it <strong>practically equivalent to truth</strong>! (At realistic noise <code>tSNR = 64</code>, Paper 1 recovered 4 of 8 descriptors inside ROPE, while honestly reporting that undershoot timing shifted by <code>+1.72 s</code>; on a real <code>1.5 T</code> stroke patient, <code>R^2</code> was ~<code>0.4</code> to <code>0.5</code> with tiny <code>&lt; 1.5%</code> state spread across restarts.)</li>
+        <li><strong>Step A: Train 100 Times From Random Starts (Ensemble):</strong> Instead of trusting one lucky run, train the PINN <strong>100 separate times</strong> from random starting weights (learning rate <code>1e-3</code>). Look at the faint blue ribbon of curves in Scene 4 above: wherever all 100 runs hug together tightly is rock-solid signal; wherever they fan out shows honest uncertainty!</li>
+        <li><strong>Step B: Measure 8 Curve Landmarks Instead of Fragile Constants:</strong> Rather than arguing over raw internal parameters that trade off, measure <strong>8 real shape landmarks</strong> of the curve: Peak Height (<code>HP</code>), Area Under Curve (<code>AUC</code>), Magnitude (<code>MU</code>), Time to Peak (<code>TTP</code>), Width (<code>FWHM</code>), Onset Time (<code>TO</code>), Time to Undershoot (<code>TTU</code>), and Return-to-Baseline time.</li>
+        <li><strong>Step C: Check Against the Green Tolerance Box (Bayesian <code>ROPE</code>):</strong> Draw a "too small to care" tolerance window around zero error, called the <strong>Region of Practical Equivalence (<code>ROPE</code>)</strong>. For timing landmarks, that green tolerance box is <strong><code>[-0.1 s, +0.1 s]</code></strong>. Take the tight middle <code>95%</code> range of your 100-restart error (called the <code>HDI</code> bell curve on the right side of Scene 4). If that bell sits cleanly inside the green box, you can honestly declare: <strong>practically zero error!</strong></li>
       </ul>
 
-      <h3>5. Your Concrete Game Plan as NN &amp; Comparison Lead</h3>
+      <div class="rule-box">
+        <strong>What Paper 1 Actually Found (Honest Benchmarks):</strong><br />
+        At realistic MRI noise (<code>tSNR = 64</code>), <strong>4 of the 8 shape landmarks</strong> stayed cleanly inside the <code>ROPE</code> tolerance box, while undershoot timing drifted late by about <code>+1.72 s</code>. On a real <code>1.5 T</code> stroke patient scan, raw data variance explained was <code>R^2 = 0.4</code> to <code>0.5</code> (noisy real scan!), yet across all 100 restarts the hidden states disagreed by less than <code>1.5%</code>!
+      </div>
+
+      <h3>6. Your Concrete 3-Step Game Plan (NN &amp; Comparison Lead)</h3>
       <ol>
-        <li><strong>Step 1 (Reproduce Baseline):</strong> Team reproduces Paper 2's subtraction + <code>lsqcurvefit</code> (`CC > 0.98`).</li>
-        <li><strong>Step 2 (Framing C, Synthetic Ground Truth First):</strong> Simulate synthetic 16-history Balloon data with realistic noise where you <em>know</em> the true states and HRFs, and benchmark your PINN vs <code>lsqcurvefit</code> using the 8 descriptors + ROPE!</li>
-        <li><strong>Step 3 (Framing A -> Framing B on Real Auditory Data):</strong> Swap your PINN into Paper 2's real residual HDRs (Framing A, safe win!), and if time permits, test one joint history-conditioned PINN across all 16 types (Framing B, stretch novelty!).</li>
+        <li><strong>Step 1 (Reproduce Baseline):</strong> Team reproduces Paper 2's subtraction + MATLAB <code>lsqcurvefit</code> pipeline until total waves match at <code>CC &gt; 0.98</code>.</li>
+        <li><strong>Step 2 (Test on Synthetic Truth First, Framing C):</strong> Generate fake 16-history Balloon curves with realistic scanner noise where you already <em>know</em> the true hidden curves. Benchmark your PINN vs <code>lsqcurvefit</code> using the 8 shape landmarks and <code>ROPE</code>!</li>
+        <li><strong>Step 3 (Real Auditory Data, Framing A &rarr; Framing B):</strong> Swap your PINN into Paper 2's real separated curves (<strong>Framing A</strong>, rock-solid conference contribution!). If time permits, train one joint history-aware PINN across all 16 patterns at once (<strong>Framing B</strong>, high-novelty stretch goal!).</li>
       </ol>
 
       <div class="check-card">
-        <div class="check-q">Quick Check 4: Why does Paper 1 predict the 4 states (f, m, v, q) instead of BOLD directly, and what does the 100-restart ensemble + ROPE do for us?</div>
+        <div class="check-q">Quick Check 4: Why does Paper 1 predict the 4 blood states (f, m, v, q) instead of BOLD directly, and what does running 100 restarts + ROPE tell us?</div>
         <button class="reveal-btn" data-target="ans4">Tap to Reveal Answer</button>
         <div id="ans4" class="check-ans">
-          <strong>Indirect Prediction:</strong> Because the Balloon differential equations govern the hidden states \((f, m, v, q)\), not raw BOLD directly, so predicting states forces the network to learn physically valid dynamics via Autograd.<br />
-          <strong>100 Restarts + ROPE:</strong> Quantifies uncertainty and non-identifiability across random initializations, and tests whether HRF shape descriptors (like Time-to-Peak within <code>+/- 0.1 s</code>) are practically unbiased!
+          <strong>Predict States First:</strong> Because the Balloon physics equations govern \(f, m, v, q\), not raw <code>BOLD</code> directly, so predicting the 4 states lets <code>Autograd</code> keep every curve biologically legal.<br />
+          <strong>100 Restarts + ROPE:</strong> Shows where all 100 guesses agree vs where noise/ambiguity lives, and checks whether curve landmarks (like Time-to-Peak within <code>+/- 0.1 s</code>) fall inside a "too small to matter" green tolerance box!
         </div>
       </div>
     </section>
@@ -826,12 +846,12 @@
       <span class="eyebrow">Pocket Cheat Sheet</span>
       <h2>Walk Into Any Meeting Ready: 3 Sharp Questions &amp; Key Numbers</h2>
 
-      <p>If Dr. Ruwan or your teammates talk about the project today, you do not need to pretend you have read every equation. Ask these <strong>three focused questions</strong> and you will sound like a mature researcher right away:</p>
+      <p>If Dr. Ruwan or your teammates talk about the project today, you do not need to memorize every formula. Just bring these <strong>three clear questions</strong>:</p>
 
       <ol>
-        <li><strong>Data Granularity Question:</strong> <em>"For the 20-subject auditory dataset from Paper 2, will we work with the group-averaged Total HDR curves for the 16 history types in Left and Right PAC, or subject-level ROI time courses?"</em> (Group-averaged is super clean for Framing A; subject-level lets you test cross-subject generalization!)</li>
-        <li><strong>Baseline Code &amp; Framing Question:</strong> <em>"Do we have the original MATLAB subtraction and <code>lsqcurvefit</code> scripts (or Table 1 parameter bounds) to lock down the <code>CC &gt; 0.98</code> baseline first, before swapping in the PINN on synthetic and real residual HDRs?"</em></li>
-        <li><strong>Deliverable Target Question:</strong> <em>"Would you like our primary comparison to focus on per-history HRF shape descriptors (like TTP, FWHM, and undershoot) with 100-restart ROPE uncertainty across the 16 types, and aim that toward an IEEE conference paper like MERCon or ICIIS?"</em></li>
+        <li><strong>Data Format:</strong> <em>"For the 20-subject auditory dataset from Paper 2, will we work on the group-averaged Total HDR waves for the 16 history types in Left and Right PAC, or individual subject scans?"</em></li>
+        <li><strong>Baseline Code:</strong> <em>"Do we have the original MATLAB subtraction and <code>lsqcurvefit</code> scripts (or Table 1 parameter bounds) so we can lock down the <code>CC &gt; 0.98</code> baseline before comparing against our PINN?"</em></li>
+        <li><strong>Success Target:</strong> <em>"Should our main comparison focus on the 8 HRF shape landmarks with 100-restart ROPE uncertainty across the 16 histories, aimed toward an IEEE conference paper like MERCon or ICIIS?"</em></li>
       </ol>
 
       <h3>60-Second Numbers Table (Paper 2 vs Paper 1)</h3>
@@ -851,7 +871,7 @@
           </tr>
           <tr>
             <td><strong>Timing</strong></td>
-            <td><code>TR = 1.0 s</code>, <code>TE = 35 ms</code>, <code>750 ms</code> sweep (<code>450-950 Hz</code>)</td>
+            <td><code>TR = 1.0 s</code>, <code>TE = 35 ms</code>, <code>750 ms</code> sweep (<code>450 to 950 Hz</code>)</td>
             <td><code>TR = 1.75 s</code>, <code>TE = 60 ms</code> (network steps at <code>0.01 s</code>)</td>
           </tr>
           <tr>
@@ -861,13 +881,13 @@
           </tr>
           <tr>
             <td><strong>Fitting &amp; Loss</strong></td>
-            <td>MATLAB <code>lsqcurvefit</code> on 14-15 Balloon parameters</td>
+            <td>MATLAB <code>lsqcurvefit</code> on 14 to 15 Balloon parameters</td>
             <td>Autograd PINN (<code>0.40</code> ODE : <code>0.60</code> Data + IC + Anti-cheat Reg)</td>
           </tr>
           <tr>
             <td><strong>Headline Result</strong></td>
             <td><code>CC &gt; 0.98</code> Total HDR match, <strong>but</strong> Fig. 6 params non-identifiable</td>
-            <td><code>100</code> restarts + <code>8</code> HRF descriptors + Bayesian <code>ROPE (+/- 0.1 s)</code></td>
+            <td><code>100</code> restarts + <code>8</code> shape landmarks + Bayesian <code>ROPE (+/- 0.1 s)</code></td>
           </tr>
         </tbody>
       </table>

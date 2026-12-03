@@ -971,6 +971,8 @@
             (state.activeTab === c.id) + '">' + esc(shortTab) + '<span class="d-tab-count">' + unreadCount + '</span></button>';
         });
 
+        html += '<a class="d-tab" href="./fmri/" style="color: var(--link-accent); font-weight: 600;">fMRI Course<span class="d-tab-count">4</span></a>';
+
         tabsEl.innerHTML = html;
         Array.prototype.forEach.call(tabsEl.querySelectorAll('.d-tab'), function (btn) {
           btn.addEventListener('click', function () {
