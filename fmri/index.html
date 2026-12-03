@@ -518,7 +518,7 @@
       <h2>Inside the Balloon Model: 4 Hidden States &amp; the 15-Second Undershoot</h2>
 
       <div class="hook-box">
-        Imagine hooking a soft rubber party balloon onto the end of a garden hose. When you crank the tap open hard, water rushes in fast and stretches the rubber balloon fat. Now turn the tap back down to normal. <em>Does a stretched, saggy rubber vein snap back instantly, or does it deflate lazily while trapping murky water inside?</em> That lazy rubber vein is the secret behind **both papers**!
+        Imagine hooking a soft rubber party balloon onto the end of a garden hose. When you crank the tap open hard, water rushes in fast and stretches the rubber balloon fat. Now turn the tap back down to normal. <em>Does a stretched, saggy rubber vein snap back instantly, or does it deflate lazily while trapping murky water inside?</em> That lazy rubber vein is the secret behind <strong>both papers</strong>!
       </div>
 
       <!-- 3D SCENE 2 -->
@@ -568,46 +568,88 @@
         </div>
       </div>
 
-      <p>Tap <strong><code>2 Sounds 4s Apart (Nonlinear!)</code></strong> in the 3D simulator above and compare the dashed grey curve (naive linear sum) against the solid green curve (real blood physics)! In real brains, the second sound hits while the venous balloon is <em>already</em> inflated and blood flow is already elevated, so the second response shrinks and changes shape. Linearity breaks!</p>
-
-      <h3>2. Buxton's 4 Hidden Balloon States (Memorize These 4 Letters!)</h3>
-      <p>To model how real blood vessels actually stretch and flush, Buxton, Wong, and Frank (1998) built the <strong>Balloon-Windkessel Model</strong>. Both Paper 1 and Paper 2 revolve around **four normalized state variables**, where <code>1.00</code> means calm resting baseline:</p>
+      <p>Tap <strong><code>2 Sounds 4s Apart (Nonlinear!)</code></strong> in the 3D simulator above and compare the dashed grey curve (naive adding) against the solid green curve (real blood physics)! Why does simple addition break? Two easy reasons:</p>
       <ul>
-        <li><strong>Flow \(f(t)\) (Cyan pipe on left):</strong> Normalized <strong>Cerebral Blood Flow (<code>CBF</code>)</strong>, how fast fresh arterial blood enters the voxel (<code>1.00</code> at rest, surging up to ~<code>1.50</code> after a sound).</li>
-        <li><strong>Metabolism \(m(t)\) (Amber ring in middle):</strong> Normalized oxygen consumption rate (<strong><code>CMRO2</code></strong>), how fast hungry brain tissue burns oxygen and creates new purple <code>deoxyhemoglobin</code>.</li>
-        <li><strong>Volume \(v(t)\) (Coral balloon belly):</strong> Normalized <strong>venous blood volume</strong>, how stretched and inflated the elastic venous balloon currently is.</li>
-        <li><strong>Deoxy content \(q(t)\) (Purple spheres inside):</strong> Normalized total amount of magnetic <strong><code>deoxyhemoglobin</code></strong> sitting inside the venous balloon right now.</li>
+        <li><strong>The balloon is already stretched tight:</strong> Pushing a second burst of blood into an already-puffed-up rubber wall pushes back harder and drains faster, so it cannot swell the same clean way twice.</li>
+        <li><strong>You cannot wash out what is already gone:</strong> During Sound 1, most purple deoxyhemoglobin was already flushed out! When Sound 2 arrives while the blood is still bright red, extra flow has less purple stuff left to wash away.</li>
       </ul>
 
-      <h3>3. Why the equations are nonlinear (and why the 15s Undershoot happens!)</h3>
-      <p>You do not need to memorize messy constants, just look at the three short physical balance laws that connect \(f, m, v, q\) over time:</p>
+      <h3>2. Buxton's 4 Balloon Numbers (Picture a Garden Hose + Water Balloon!)</h3>
+      <p>To turn that stretchy vein into numbers, Buxton, Wong, and Frank (1998) built the <strong>Balloon-Windkessel Model</strong>. Both Paper 1 and Paper 2 track <strong>four simple numbers</strong> inside that tiny blood vessel (where <code>1.00</code> means calm resting baseline):</p>
+      <ul>
+        <li><strong>Flow \(f(t)\) (Blue inflow pipe):</strong> How fast fresh, bright-red oxygenated blood pumps <em>into</em> the balloon from the artery (<code>1.00</code> at rest, jumping up to ~<code>1.50</code> after a sound).</li>
+        <li><strong>Oxygen burn \(m(t)\) (Yellow ring):</strong> How fast the busy brain cells next door drink oxygen (<code>CMRO2</code>) and turn fresh red blood into magnetic purple blood.</li>
+        <li><strong>Balloon Volume \(v(t)\) (Pink rubber wall):</strong> How puffed up and stretched the rubber vein is right now.</li>
+        <li><strong>Purple Deoxy \(q(t)\) (Purple spheres inside):</strong> How much magnetic <code>deoxyhemoglobin</code> is sitting inside the balloon right now. Remember: <strong>less purple <code>q</code> = brighter MRI signal!</strong></li>
+      </ul>
+
+      <h3>3. Watch Each Balloon Equation Move Live (3-Step Tank Lab)</h3>
+      <p>Instead of memorizing equations cold, click through the <strong>3 steps below</strong> (<code>&lt; Prev Eq</code> / <code>Next Eq &gt;</code>) to watch the actual numbers inside each equation move alongside the stretchy water tank!</p>
+
+      <!-- INTERACTIVE BALLOON EQUATION TANK LAB -->
+      <div class="sim-card">
+        <div class="sim-toolbar">
+          <div class="btn-row">
+            <button id="s2eq-prev" class="sim-btn">&lt; Prev Eq</button>
+            <span id="s2eq-pill" class="sim-btn active" style="cursor:default;">Step 1/3: Volume Tank v</span>
+            <button id="s2eq-next" class="sim-btn">Next Eq &gt;</button>
+            <button id="s2eq-chirp" class="sim-btn">Replay Chirp</button>
+          </div>
+          <label class="speed-ctl">
+            <span>Speed</span>
+            <input id="s2eq-speed" type="range" min="0" max="2.5" step="0.05" value="1.0" />
+            <span id="s2eq-spval">1.00x</span>
+          </label>
+        </div>
+        <div class="sim-grid">
+          <div style="position:relative; height:270px; border-radius:10px; border:1px solid var(--border); background:#0b1018; overflow:hidden;">
+            <canvas id="s2eq-canvas" style="width:100%; height:100%; display:block;"></canvas>
+          </div>
+          <div class="side-panel">
+            <div>
+              <div id="s2eq-title" style="font-weight:700; font-size:13.5px; color:#f8fafc; margin-bottom:6px;">1. Balloon Volume (In minus Out)</div>
+              <div id="s2eq-box" style="font-family:ui-monospace,monospace; font-size:12px; padding:8px; border-radius:8px; background:#0b1018; border:1px solid var(--border); color:#e2e8f0; line-height:1.5;"></div>
+            </div>
+            <div id="s2eq-terms" style="font-family:ui-monospace,monospace; font-size:11.5px; padding:8px; border-radius:8px; background:rgba(11,16,24,0.75); border:1px solid var(--border); display:flex; flex-direction:column; gap:4px;"></div>
+            <div id="s2eq-ctrl" style="display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:11.5px; color:var(--muted);">
+              <span>Rubber Drag &tau;</span>
+              <div style="display:flex; align-items:center; gap:6px;">
+                <input id="s2eq-tau" type="range" min="1" max="18" step="0.5" value="12" style="width:92px; accent-color:var(--coral);" />
+                <span id="s2eq-tauval" style="font-family:ui-monospace,monospace; color:var(--coral); width:40px; text-align:right;">12.0s</span>
+              </div>
+            </div>
+            <div id="s2eq-cap" class="sim-caption"></div>
+          </div>
+        </div>
+      </div>
+
+      <p>Here is what each of those 3 simple tank rules says in plain English:</p>
 
       <div class="math-card">
-        $$\tau_0 \frac{dv}{dt} = f(t) - v(t)^{1/\alpha}$$
-        $$\tau_0 \frac{dq}{dt} = m(t) - v(t)^{1/\alpha} \frac{q(t)}{v(t)}$$
+        $$\frac{dv}{dt} = \frac{1}{\tau_{\text{MTT}}} \Big( f(t) - f_{\text{out}}(v, t) \Big), \qquad f_{\text{out}}(v, t) = v(t)^{1/\alpha} + \tau \frac{dv}{dt}$$
+        $$\frac{dq}{dt} = \frac{1}{\tau_{\text{MTT}}} \left( m(t) - \frac{q(t)}{v(t)} \cdot f_{\text{out}}(v, t) \right)$$
         <div class="math-legend">
           <ul>
-            <li>\(\tau_0\): mean transit time (~<code>2</code> to <code>3 s</code>) for blood to cross the venous balloon at rest.</li>
-            <li>\(v(t)^{1/\alpha}\): <strong>balloon outflow</strong> (Grubb's elastic stiffness exponent \(\alpha \approx 0.33\), so \(1/\alpha \approx 3\)). Rate of volume change is simply <em>Inflow minus Outflow</em>!</li>
-            <li>\(q(t)/v(t)\): concentration of purple deoxyhemoglobin inside the balloon. Outflow carries away concentration times outflow rate!</li>
+            <li><strong>Step 1 (Volume Tank):</strong> How fast balloon volume \(v\) swells or shrinks is simply <em>Blood In \(f(t)\) minus Blood Out \(f_{\text{out}}\)</em>, divided by transit time \(\tau_{\text{MTT}}\) (~<code>2 s</code>). Outflow \(f_{\text{out}}\) has two pieces: elastic rubber squeeze \(v^{1/\alpha}\) (\(\alpha \approx 0.38\)), plus sticky rubber lag \(\tau \frac{dv}{dt}\) that slows deflation down!</li>
+            <li><strong>Step 2 (Purple Deoxy Tank):</strong> How fast purple \(q\) builds up or clears out is <em>Oxygen burn in \(m(t)\) minus Purple washed out</em>. Notice \(\frac{q(t)}{v(t)}\) is simply how packed the purple dye is inside the tank!</li>
           </ul>
         </div>
       </div>
 
-      <p>And once the model knows \(v(t)\) and \(q(t)\), the scanner's measured <code>BOLD</code> brightness is a weighted mix of total deoxyhemoglobin, deoxy concentration, and blood volume:</p>
+      <p>And once we know balloon volume \(v(t)\) and purple deoxy \(q(t)\), the MRI scanner's green <code>BOLD</code> brightness wave is simply a weighted sum of those three effects:</p>
 
       <div class="math-card">
-        $$\text{BOLD}(t) = V_0 \Big[ k_1\big(1 - q(t)\big) + k_2\Big(1 - \frac{q(t)}{v(t)}\Big) + k_3\big(1 - v(t)\big) \Big]$$
+        $$h(t) = V_0 \Big[ k_1\big(1 - q(t)\big) + k_2\Big(1 - \frac{q(t)}{v(t)}\Big) + k_3\big(1 - v(t)\big) \Big]$$
         <div class="math-legend">
-          \(V_0\) is the resting blood volume fraction (~<code>0.04</code>), and \(k_1, k_2, k_3\) are scanner field weights. Look right at \(q(t)/v(t)\) (a ratio of two states!) and \(v(t)^{1/\alpha}\) (a power around \(v^3\)!): those two terms make the Balloon Model <strong>physically nonlinear</strong>, so recent acoustic history changes the next wave!
+          \(V_0\) is resting blood volume (~<code>0.04</code>), and \(k_1, k_2, k_3\) are scanner weights. Whenever purple \(q &lt; 1\), \((1 - q)\) is positive so MRI glows <strong>bright</strong>! Because \(q/v\) is a ratio and \(v^{1/\alpha}\) is a power, the Balloon Model is <strong>nonlinear</strong>!
         </div>
       </div>
 
-      <p>Now click <strong><code>Next Phase &gt;</code></strong> until you hit the <strong><code>15s Undershoot</code></strong> in Scene 2 above, and look how simple the mystery becomes:</p>
+      <p>Now walk your eyes across the three boxes below (or slide <strong>Rubber Drag</strong> up and down in the Tank Lab above) to see why the below-zero undershoot happens:</p>
       <ol>
-        <li>Around <code>5 s</code>, fresh arterial inflow \(f\) surges high and washes \(q\) way down below <code>1.00</code>, so \(1 - q\) is positive and <code>BOLD</code> peaks bright green!</li>
-        <li>Around <code>10 s</code>, arterial inflow \(f\) finishes its job and drops back down to <code>1.00</code>.</li>
-        <li><strong>The Undershoot Secret (<code>12</code> to <code>20 s</code>):</strong> Because the venous wall is like a sluggish elastic balloon, volume \(v\) deflates <em>much more slowly</em> than inflow \(f\) shuts off! For several seconds, the balloon is still stretched bigger than normal (\(v &gt; 1\)) while flow is slow again, so extra total blood volume holding purple <code>deoxyhemoglobin</code> (\(q &gt; 1\)) lingers inside the voxel. More stray magnets than rest makes <code>BOLD</code> dip <strong>negative below baseline</strong> until the balloon finally finishes shrinking around <code>25 s</code>!</li>
+        <li><strong>Box 1 (Resting Baseline):</strong> Normal thin vein (<code>v = 1.00</code>), calm flow (<code>f = 1.00</code>), balanced mix of red and purple blood.</li>
+        <li><strong>Box 2 (The BOLD Peak around <code>4 to 5 s</code>):</strong> The arterial tap blasts open (<code>f = 1.50</code>). Fast fresh blood swells the balloon and flushes purple <code>q</code> out the back exit (<code>q</code> drops below <code>1.00</code>), so the MRI voxel shines bright green!</li>
+        <li><strong>Box 3 (The Undershoot Secret around <code>12 to 15 s</code>):</strong> The arterial tap closes back down to normal (<code>f</code> is back near <code>1.00</code>). <strong>However, stretchy rubber deflates slowly</strong>, so the balloon stays puffed wide (<code>v &gt; 1.00</code>) while slow blood creeps through! Because neurons keep using oxygen inside that wide slow pool, <strong>extra purple <code>q &gt; 1.00</code> builds up inside</strong>, making the MRI voxel dimmer than baseline!</li>
       </ol>
 
       <figure style="margin: 18px 0; background: #0b1018; border: 1px solid var(--border-strong); border-radius: 12px; padding: 10px;">
@@ -1859,6 +1901,270 @@
           ctx.font = '9.5px ui-monospace, monospace';
           ctx.fillStyle = '#34d399'; ctx.fillText('100-Run Cloud', 8, 13);
           ctx.fillText('ROPE', rMid - 13, 15);
+        }
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    })();
+
+    // SCENE 2-EQ: Interactive 3-Step Balloon Equations Tank Lab
+    (() => {
+      const cv = document.getElementById('s2eq-canvas');
+      if (!cv) return;
+      const ctx = cv.getContext('2d');
+      let step = 0, speed = 1.0, tauVisc = 12.0, simT = 0;
+      let s = 0, f = 1, m = 1, v = 1, q = 1;
+      const tauS = 1.10, tauF = 2.50, tau0 = 2.1, alpha = 0.38, V0 = 0.04;
+      const k1 = 2.8, k2 = 2.0, k3 = 0.60;
+      let lastDvdt = 0, lastDqdt = 0, lastFout = 1, lastBold = 0;
+      const hist = [];
+
+      function resetSim() {
+        s = 0; f = 1; m = 1; v = 1; q = 1; simT = 0;
+        lastDvdt = 0; lastDqdt = 0; lastFout = 1; lastBold = 0;
+        hist.length = 0;
+      }
+      resetSim();
+
+      const stepNames = [
+        'Step 1/3: Volume Tank v',
+        'Step 2/3: Deoxy Tank q',
+        'Step 3/3: BOLD Brightness h'
+      ];
+
+      function updateUI() {
+        document.getElementById('s2eq-pill').textContent = stepNames[step];
+        const eqTitle = document.getElementById('s2eq-title');
+        const eqBox = document.getElementById('s2eq-box');
+        const cap = document.getElementById('s2eq-cap');
+        const ctrl = document.getElementById('s2eq-ctrl');
+
+        if (step === 0) {
+          eqTitle.textContent = '1. Balloon Volume (In minus Out)';
+          eqBox.innerHTML =
+            '<span style="color:#fb7185">dv/dt</span> = ( <span style="color:#38bdf8">f(t)</span> &minus; <span style="color:#fbbf24">f_out</span> ) / &tau;_MTT<br>' +
+            '<span style="color:#94a3b8;font-size:10.5px">f_out = v^(1/&alpha;) + &tau;&middot;dv/dt</span>';
+          ctrl.style.display = 'flex';
+          cap.innerHTML = 'Slide <span style="color:#fb7185;font-weight:600">Rubber Drag &tau;</span> high (16s) vs low (1s): sticky rubber traps volume above 1.0 longer!';
+        } else if (step === 1) {
+          eqTitle.textContent = '2. Purple Deoxy (Burn minus Washout)';
+          eqBox.innerHTML =
+            '<span style="color:#c084fc">dq/dt</span> = ( <span style="color:#fbbf24">m(t)</span> &minus; (<span style="color:#d8b4fe">q/v</span>)&middot;<span style="color:#38bdf8">f_out</span> ) / &tau;_MTT';
+          ctrl.style.display = 'flex';
+          cap.innerHTML = '<span style="color:#d8b4fe;font-weight:600">q/v</span> is how packed the purple dye is inside the tank. Fast outflow flushes it; wide slow tanks trap it!';
+        } else {
+          eqTitle.textContent = '3. Final BOLD Brightness h(t)';
+          eqBox.innerHTML =
+            '<span style="color:#34d399">h(t)</span> = V0 [ k1(1&minus;<span style="color:#c084fc">q</span>) + k2(1&minus;<span style="color:#d8b4fe">q/v</span>) + k3(1&minus;<span style="color:#fb7185">v</span>) ]';
+          ctrl.style.display = 'none';
+          cap.innerHTML = 'When <span style="color:#c084fc">q &lt; 1</span>, MRI glows bright! When <span style="color:#c084fc">q &gt; 1</span> or <span style="color:#fb7185">v &gt; 1</span> at ~12s, BOLD dips below zero!';
+        }
+      }
+      updateUI();
+
+      document.getElementById('s2eq-prev').onclick = () => { step = (step + 2) % 3; updateUI(); };
+      document.getElementById('s2eq-next').onclick = () => { step = (step + 1) % 3; updateUI(); };
+      document.getElementById('s2eq-chirp').onclick = resetSim;
+
+      const spEl = document.getElementById('s2eq-speed'), spVal = document.getElementById('s2eq-spval');
+      spEl.oninput = () => { speed = parseFloat(spEl.value); spVal.textContent = speed === 0 ? 'PAUSE' : speed.toFixed(2) + 'x'; };
+
+      const tauEl = document.getElementById('s2eq-tau'), tauVal = document.getElementById('s2eq-tauval');
+      tauEl.oninput = () => { tauVisc = parseFloat(tauEl.value); tauVal.textContent = tauVisc.toFixed(1) + 's'; };
+
+      let lastNow = performance.now(), acc = 0;
+
+      function stepPhysics(dtSim) {
+        const sub = 6, ds = dtSim / sub;
+        for (let i = 0; i < sub; i++) {
+          simT += ds;
+          if (simT > 26) resetSim();
+          const uStim = (simT >= 0.6 && simT <= 1.6) ? 1.0 : 0.0;
+          const dsdt = 0.90 * uStim - s / tauS - (f - 1.0) / tauF;
+          const dfdt = s;
+          const mTarget = 1.0 + 0.16 * Math.max(0, f - 1.0);
+          const dmdt = (mTarget - m) / 1.1;
+
+          const fElas = Math.pow(Math.max(0.2, v), 1.0 / alpha);
+          const tv = (f >= fElas) ? 1.0 : tauVisc;
+          const dvdt = (f - fElas) / (tau0 + tv);
+          const fOut = f - tau0 * dvdt;
+          const dqdt = (m - fOut * (q / Math.max(0.2, v))) / tau0;
+
+          s += dsdt * ds;
+          f = Math.max(0.95, f + dfdt * ds);
+          m = Math.max(0.95, m + dmdt * ds);
+          v = Math.max(0.90, v + dvdt * ds);
+          q = Math.max(0.4, q + dqdt * ds);
+
+          lastDvdt = dvdt; lastDqdt = dqdt; lastFout = fOut;
+          lastBold = 100 * V0 * (k1 * (1 - q) + k2 * (1 - q / v) + k3 * (1 - v));
+        }
+        acc += dtSim;
+        if (acc >= 0.1) {
+          acc = 0;
+          hist.push({ t: simT, f, v, q, bold: lastBold });
+          if (hist.length > 260) hist.shift();
+        }
+      }
+
+      function rrect(x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y);
+        ctx.quadraticCurveTo(x + w, y, x + w, y + r); ctx.lineTo(x + w, y + h - r);
+        ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h); ctx.lineTo(x + r, y + h);
+        ctx.quadraticCurveTo(x, y + h, x, y + h - r); ctx.lineTo(x, y + r);
+        ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath();
+      }
+
+      function drawArrow(x1, y1, x2, y2, w, col) {
+        ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = w;
+        ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+        const ang = Math.atan2(y2 - y1, x2 - x1), hl = 7 + w;
+        ctx.beginPath();
+        ctx.moveTo(x2, y2);
+        ctx.lineTo(x2 - hl * Math.cos(ang - 0.45), y2 - hl * Math.sin(ang - 0.45));
+        ctx.lineTo(x2 - hl * Math.cos(ang + 0.45), y2 - hl * Math.sin(ang + 0.45));
+        ctx.closePath(); ctx.fill();
+      }
+
+      function loop(now) {
+        const dtReal = Math.min(0.05, (now - lastNow) / 1000);
+        lastNow = now;
+        if (speed > 0) stepPhysics(dtReal * speed * 1.9);
+
+        const terms = document.getElementById('s2eq-terms');
+        if (step === 0) {
+          const net = f - lastFout;
+          const sign = net >= 0 ? 'SWELLING (+)' : 'DEFLATING (-)';
+          const col = net >= 0 ? '#34d399' : '#fb7185';
+          terms.innerHTML =
+            `<div style="display:flex;justify-content:space-between"><span style="color:#38bdf8">Inflow f(t):</span><span>${f.toFixed(2)}</span></div>` +
+            `<div style="display:flex;justify-content:space-between"><span style="color:#fbbf24">Outflow f_out:</span><span>${lastFout.toFixed(2)}</span></div>` +
+            `<div style="display:flex;justify-content:space-between;border-top:1px solid rgba(148,163,184,0.2);padding-top:3px"><span style="color:#fda4af">dv/dt:</span><span style="color:${col}">${lastDvdt >= 0 ? '+' : ''}${lastDvdt.toFixed(3)} ${sign}</span></div>`;
+        } else if (step === 1) {
+          const wash = (q / v) * lastFout;
+          const col = lastDqdt <= 0 ? '#34d399' : '#c084fc';
+          terms.innerHTML =
+            `<div style="display:flex;justify-content:space-between"><span style="color:#fbbf24">O2 burn m(t):</span><span>+${m.toFixed(2)}</span></div>` +
+            `<div style="display:flex;justify-content:space-between"><span style="color:#38bdf8">Washout (q/v)*f_out:</span><span>-${wash.toFixed(2)}</span></div>` +
+            `<div style="display:flex;justify-content:space-between;border-top:1px solid rgba(148,163,184,0.2);padding-top:3px"><span style="color:#c084fc">dq/dt net:</span><span style="color:${col}">${lastDqdt >= 0 ? '+' : ''}${lastDqdt.toFixed(3)}</span></div>`;
+        } else {
+          const t1 = 100 * V0 * k1 * (1 - q), t2 = 100 * V0 * k2 * (1 - q / v), t3 = 100 * V0 * k3 * (1 - v);
+          const bCol = lastBold >= 0 ? '#34d399' : '#fb7185';
+          terms.innerHTML =
+            `<div style="display:flex;justify-content:space-between"><span style="color:#c084fc">k1(1-q):</span><span>${t1 >= 0 ? '+' : ''}${t1.toFixed(2)}%</span></div>` +
+            `<div style="display:flex;justify-content:space-between"><span style="color:#38bdf8">k2(1-q/v):</span><span>${t2 >= 0 ? '+' : ''}${t2.toFixed(2)}%</span></div>` +
+            `<div style="display:flex;justify-content:space-between"><span style="color:#fb7185">k3(1-v):</span><span>${t3 >= 0 ? '+' : ''}${t3.toFixed(2)}%</span></div>` +
+            `<div style="display:flex;justify-content:space-between;border-top:1px solid rgba(148,163,184,0.2);padding-top:3px"><span style="color:#e2e8f0">BOLD h(t):</span><span style="color:${bCol};font-weight:700">${lastBold >= 0 ? '+' : ''}${lastBold.toFixed(2)}%</span></div>`;
+        }
+
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const w = cv.clientWidth, h = cv.clientHeight;
+        if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) {
+          cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+        }
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, w, h);
+
+        ctx.font = '11px ui-monospace, monospace'; ctx.textAlign = 'left'; ctx.fillStyle = '#94a3b8';
+        ctx.fillText(`t = ${simT.toFixed(1)} s (Sound chirp at 0.6s)`, 10, 18);
+
+        if (step === 0 || step === 1) {
+          const tx = w * 0.28, tw = w * 0.44, ty = 34, th = 104;
+          const swellPx = Math.max(-8, (v - 1.0) * 120);
+          const xL = tx - swellPx * 0.3, xR = tx + tw + swellPx * 0.3;
+
+          const conc = Math.min(1, Math.max(0, (q / v - 0.65) / 0.55));
+          const rCol = Math.round(230 - 110 * conc), gCol = Math.round(55 - 15 * conc), bCol = Math.round(90 + 135 * conc);
+          ctx.fillStyle = `rgba(${rCol}, ${gCol}, ${bCol}, 0.58)`;
+          rrect(xL, ty + 14, xR - xL, th - 14, 12); ctx.fill();
+          ctx.strokeStyle = '#fb7185'; ctx.lineWidth = 2.4;
+          rrect(xL, ty + 14, xR - xL, th - 14, 12); ctx.stroke();
+
+          ctx.fillStyle = '#f8fafc'; ctx.font = 'bold 11.5px sans-serif'; ctx.textAlign = 'center';
+          ctx.fillText(step === 0 ? `Volume v = ${v.toFixed(2)}` : `Deoxy q = ${q.toFixed(2)}`, (xL + xR) / 2, ty + 62);
+          ctx.fillStyle = '#cbd5e1'; ctx.font = '10.5px ui-monospace, monospace';
+          ctx.fillText(step === 0 ? `(Rest = 1.00)` : `q/v = ${(q / v).toFixed(2)}`, (xL + xR) / 2, ty + 78);
+
+          const inW = Math.max(2, Math.min(8, 3 + (f - 1) * 12));
+          drawArrow(12, ty + 64, xL - 8, ty + 64, inW, '#38bdf8');
+          ctx.fillStyle = '#7dd3fc'; ctx.font = 'bold 10.5px ui-monospace, monospace'; ctx.textAlign = 'left';
+          ctx.fillText(`f=${f.toFixed(2)}`, 10, ty + 46);
+
+          const outW = Math.max(2, Math.min(8, 3 + (lastFout - 1) * 12));
+          drawArrow(xR + 8, ty + 64, w - 12, ty + 64, outW, '#fbbf24');
+          ctx.fillStyle = '#fde68a'; ctx.textAlign = 'right';
+          ctx.fillText(`out=${lastFout.toFixed(2)}`, w - 10, ty + 46);
+
+          if (step === 1) {
+            drawArrow((xL + xR) / 2, ty - 8, (xL + xR) / 2, ty + 12, 2.5, '#f59e0b');
+            ctx.fillStyle = '#fcd34d'; ctx.textAlign = 'left';
+            ctx.fillText(`+m=${m.toFixed(2)}`, (xL + xR) / 2 + 8, ty + 6);
+          }
+
+          const py0 = 154, ph = h - py0 - 10, px0 = 10, pw = w - 20;
+          ctx.fillStyle = '#0f172a'; ctx.fillRect(px0, py0, pw, ph);
+          ctx.strokeStyle = '#334155'; ctx.lineWidth = 1; ctx.strokeRect(px0, py0, pw, ph);
+          const midY = py0 + ph * 0.62;
+          ctx.strokeStyle = 'rgba(148,163,184,0.3)'; ctx.setLineDash([3, 3]);
+          ctx.beginPath(); ctx.moveTo(px0, midY); ctx.lineTo(px0 + pw, midY); ctx.stroke(); ctx.setLineDash([]);
+
+          const plotLine = (fn, col, lw) => {
+            ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.beginPath();
+            hist.forEach((pt, idx) => {
+              const x = px0 + (pt.t / 26) * pw;
+              const y = Math.max(py0 + 4, Math.min(py0 + ph - 4, midY - fn(pt) * ph * 0.36));
+              if (idx === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+            });
+            ctx.stroke();
+          };
+          plotLine(pt => (pt.f - 1) * 2.2, '#38bdf8', 1.5);
+          plotLine(pt => (pt.v - 1) * 5.8, '#fb7185', 2.0);
+          if (step === 1) plotLine(pt => (pt.q - 1) * 4.5, '#c084fc', 2.2);
+          ctx.textAlign = 'left'; ctx.font = '10px ui-monospace, monospace';
+          ctx.fillStyle = '#38bdf8'; ctx.fillText('Flow f', px0 + 6, py0 + 13);
+          ctx.fillStyle = '#fb7185'; ctx.fillText('Vol v', px0 + 54, py0 + 13);
+          if (step === 1) { ctx.fillStyle = '#c084fc'; ctx.fillText('Deoxy q', px0 + 96, py0 + 13); }
+        } else {
+          const t1 = 100 * V0 * k1 * (1 - q), t2 = 100 * V0 * k2 * (1 - q / v), t3 = 100 * V0 * k3 * (1 - v);
+          const bars = [
+            { label: 'k1(1-q)', val: t1, col: '#c084fc' },
+            { label: 'k2(1-q/v)', val: t2, col: '#38bdf8' },
+            { label: 'k3(1-v)', val: t3, col: '#fb7185' },
+            { label: 'BOLD h(t)', val: lastBold, col: '#34d399' }
+          ];
+          const midX = w * 0.42, scale = 22;
+          ctx.strokeStyle = 'rgba(148,163,184,0.4)'; ctx.lineWidth = 1;
+          ctx.beginPath(); ctx.moveTo(midX, 30); ctx.lineTo(midX, 134); ctx.stroke();
+
+          bars.forEach((b, idx) => {
+            const by = 34 + idx * 24;
+            ctx.fillStyle = '#cbd5e1'; ctx.font = '10.5px ui-monospace, monospace'; ctx.textAlign = 'right';
+            ctx.fillText(b.label, midX - 6, by + 11);
+            const bw = Math.max(-midX + 66, Math.min(w - midX - 48, b.val * scale));
+            ctx.fillStyle = b.col;
+            ctx.fillRect(bw >= 0 ? midX : midX + bw, by + 1, Math.abs(bw), 14);
+            ctx.fillStyle = '#f8fafc'; ctx.textAlign = 'left';
+            ctx.fillText(`${b.val >= 0 ? '+' : ''}${b.val.toFixed(2)}%`, (bw >= 0 ? midX + bw : midX) + 5, by + 12);
+          });
+
+          const py0 = 148, ph = h - py0 - 10, px0 = 10, pw = w - 20;
+          ctx.fillStyle = '#0f172a'; ctx.fillRect(px0, py0, pw, ph);
+          ctx.strokeStyle = '#334155'; ctx.lineWidth = 1; ctx.strokeRect(px0, py0, pw, ph);
+          const midY = py0 + ph * 0.66;
+          ctx.strokeStyle = 'rgba(148,163,184,0.3)'; ctx.setLineDash([3, 3]);
+          ctx.beginPath(); ctx.moveTo(px0, midY); ctx.lineTo(px0 + pw, midY); ctx.stroke(); ctx.setLineDash([]);
+
+          ctx.strokeStyle = '#34d399'; ctx.lineWidth = 2.4; ctx.beginPath();
+          hist.forEach((pt, idx) => {
+            const x = px0 + (pt.t / 26) * pw;
+            const y = Math.max(py0 + 4, Math.min(py0 + ph - 4, midY - pt.bold * ph * 0.19));
+            if (idx === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+          });
+          ctx.stroke();
+          ctx.textAlign = 'left'; ctx.fillStyle = '#34d399'; ctx.font = '10px ui-monospace, monospace';
+          ctx.fillText('Live BOLD Curve h(t) %', px0 + 6, py0 + 13);
         }
         requestAnimationFrame(loop);
       }
