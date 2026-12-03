@@ -2,10 +2,10 @@
 window.__DISTILL_FEED__ = {
   "site_title": "Distill",
   "site_subtitle": "Personal technical, research, and Sri Lanka ecosystem reader",
-  "fetched_at_iso": "2026-12-03T03:07:02.921885+05:30",
-  "fetched_at_slst": "2026-12-03 03:07:02 SLST",
-  "fetch_duration_seconds": 8.9,
-  "wire_kb": 319.8,
+  "fetched_at_iso": "2026-12-03T07:32:48.815488+05:30",
+  "fetched_at_slst": "2026-12-03 07:32:48 SLST",
+  "fetch_duration_seconds": 24.66,
+  "wire_kb": 365.1,
   "total_items": 64,
   "categories": [
     {
@@ -15,26 +15,26 @@ window.__DISTILL_FEED__ = {
       "description": "Local engineering companies (WSO2, Sysco LABS, LSEG, Zone24x7, Vega, CodeGen), digital economy policy, TRCSL, PUCSL/CEB energy grid, and R&D.",
       "items": [
         {
-          "id": "sri-lanka-932cf3968811",
-          "title": "Sri Lanka's total exports rise 14.5% as October trade gap narrows",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY2RZVGQ4R1J2b193cVRwdVlrN1pBM3ZtU3VWYTlFdXBFODlXMzVCdS03YW4wSE9sNlJLdmNKV2FwdkVDT2hCMGEtN2xkZ3Z3R0o0MzgtNUlQMmZiVzZZV2xKeGFyVUMyNEhDQTdDaFJHUU5aV3otY1VRYW1GaENzQWJQdnZwRzZIaEdrWHpibGJUTWZvcnVob3dKQktOeUxmbG5jNFlvcXZJcWRrUXFHZGRGdVViMHNQZEZxWV82SWpYWjd6VjhWQ3NkZ05HMnZs?oc=5",
+          "id": "sri-lanka-091c91f19bc7",
+          "title": "SLIIT launches School of Business and AI opening pathways for Sri Lankans",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVlQdEh3ZnNGNXVhRlVEMDVzSDhxNGhGNjY3RTh0OVZHb2lZNlBmNFdGTkwzbG5IcVMzaklqbFhtZzdKWTc0cnNBRWc0Skd6RlNpUG9iZ0NPNkszWGFYTDM5a21fQUtfdTZKMm9hX1p2UXNkYUxISVZmb2UxX1ZVd1lVZzJkd0pZWjd1ZmliNkg2eXJDZGc4?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
-          "source_label": "Fibre2Fashion",
+          "source_label": "Island.lk",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 136.0
+          "rank_score": 156.0
         },
         {
-          "id": "sri-lanka-eda2105c3253",
-          "title": "Sri Lanka minister accuses state officials of sabotaging mining reforms to protect bribes",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUDlraVpyRmtpY1Izd2w1R29rM0ZIQ3ZsejZUdnQxWnNONDdPLUw4MDNlX0t1c3NIR3BWcEdEVjFvVzJtSFV3UFdwT2hPVG9oXy1PWnRqUHJHNnkyWk14X2pPQWZKbkdRZmtfY3hPeFJFTmlwWndwR1dXUUs3dnZlZmZMVk1mQzNoMEg4VElVTFZmWURES3h3aWFuTjlGdWd4cjVmNGk4WTRVYklrYU50Vm1NUjR2ZHpoRHM1c3dn?oc=5",
+          "id": "sri-lanka-22227b00b047",
+          "title": "FTSE 100 closes at record high after broad-based rally",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQnROREg2WS16UjNRZUV3bDRJNzNtQVRrZGlIZzNFaFJZbVF0Y19zaDZOa2YtQTMxOHVFTEloUE1sbUM1b3FnVlFNcm5RcFdtWFNoYjdvUlpGTFNHcm9vR3B4NnZRTmVXSXhJU1VCWTlWTjVmYmE5S3ZoTk8tRWtTVzA4eFlkMzB5S0JFcl9ON0hTUkNOVWhBbXlQWFNnUDVQQ3dfaHN5YVA?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
-          "source_label": "EconomyNext",
+          "source_label": "Reuters",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 133.37
+          "rank_score": 143.29
         },
         {
           "id": "sri-lanka-c46a9c195be5",
@@ -45,7 +45,29 @@ window.__DISTILL_FEED__ = {
           "source_label": "AFP Fact Check",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 133.25
+          "rank_score": 125.75
+        },
+        {
+          "id": "sri-lanka-932cf3968811",
+          "title": "Sri Lanka's total exports rise 14.5% as October trade gap narrows",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY2RZVGQ4R1J2b193cVRwdVlrN1pBM3ZtU3VWYTlFdXBFODlXMzVCdS03YW4wSE9sNlJLdmNKV2FwdkVDT2hCMGEtN2xkZ3Z3R0o0MzgtNUlQMmZiVzZZV2xKeGFyVUMyNEhDQTdDaFJHUU5aV3otY1VRYW1GaENzQWJQdnZwRzZIaEdrWHpibGJUTWZvcnVob3dKQktOeUxmbG5jNFlvcXZJcWRrUXFHZGRGdVViMHNQZEZxWV82SWpYWjd6VjhWQ3NkZ05HMnZs?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Fibre2Fashion",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 125.05
+        },
+        {
+          "id": "sri-lanka-eda2105c3253",
+          "title": "Sri Lanka minister accuses state officials of sabotaging mining reforms to protect bribes",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUDlraVpyRmtpY1Izd2w1R29rM0ZIQ3ZsejZUdnQxWnNONDdPLUw4MDNlX0t1c3NIR3BWcEdEVjFvVzJtSFV3UFdwT2hPVG9oXy1PWnRqUHJHNnkyWk14X2pPQWZKbkdRZmtfY3hPeFJFTmlwWndwR1dXUUs3dnZlZmZMVk1mQzNoMEg4VElVTFZmWURES3h3aWFuTjlGdWd4cjVmNGk4WTRVYklrYU50Vm1NUjR2ZHpoRHM1c3dn?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "EconomyNext",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 123.9
         },
         {
           "id": "sri-lanka-f308b41cf5b2",
@@ -56,7 +78,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "Sri Lanka",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 131.14
+          "rank_score": 123.66
         },
         {
           "id": "sri-lanka-47501dd8cf08",
@@ -67,18 +89,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 127.66
-        },
-        {
-          "id": "sri-lanka-ad968cd6e4c1",
-          "title": "Institute unsure AI-assisted mathematician can claim $1m prize - Daily Mirror",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa1NuTkxVRGZzWksyb01HemwxQ0Q3dGpaSk5TWHpvMHNfMXhaM1g2ellUX2hFRUhtcVgtZXdmUjZOZEMtQmNJWndQenhYZ3ZUVjJyWExTMzk0aHI4R2YyamFLREtXM2FJUk5ndHU3dDhDdXMyeDdZQm5vVDI5WENGVkRCbmlIRFZobElyaHZmVmlLdFRDdDJCeW9tTUJZQkxtRWVkQmhfSW4tZFhxVGFDb0RxLUE1VUM0QWw0?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Sri Lanka",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 124.73
+          "rank_score": 119.16
         },
         {
           "id": "sri-lanka-f9d6f07d8bf1",
@@ -89,18 +100,29 @@ window.__DISTILL_FEED__ = {
           "source_label": "Magzter",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 124.72
+          "rank_score": 118.71
         },
         {
-          "id": "sri-lanka-991cca9875de",
-          "title": "SLIIT launches School of Business and AI opening pathways for Sri Lankans to lead in the Age of AI",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NRGJnLTZVU0FHR2hteF8taEhVXy1nREN2V0ItTU9nVGd2OVFvbXNJcDVLUXk2OU5qcERPREd2NE94ZlQtcDNEVWFYV0trU2QyZHNhRlNn?oc=5",
+          "id": "sri-lanka-5ffeeecc97d0",
+          "title": "Sri Lanka’s Sevanagala halts ethanol output as unsold spirit piles up",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOXZ5cnl4eElTRjhsMTFWMU1BQkZ2X0k1cTR1cE9VVEpIMHBfbkVKVm8yaUJUZF9IajZpZTdPN0FQV0dBNlZpR3B2WW05T242b2IxaDlDXzNXblZLUXRJZmlpNGtJY3dQamRoYkN2cUgzZU1VY0JCb1NmRUtzaDA4Uk9EWERzZmpjbllJNEdPMHJoSzktejBqM1h6WG9NWGZvWEE?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
-          "source_label": "Ada Derana Biz English",
+          "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 123.08
+          "rank_score": 116.73
+        },
+        {
+          "id": "sri-lanka-74612b9cf848",
+          "title": "Can UAE Investments Help Sri Lanka Harness Its Solar and Wind Power Potential? | Daily FT - newspaper",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORWNZNVF4bFRHbUhaV2xnQ2w4RWZqVXd5T3ZZQ1E3NEdReEN0UjlUTHVfdjZtemV2TXp2SFFyQVdDN2RBVU16Q21mdURtdV9xLVhia041S0pPTTIyS294VlF5S3M5N2xtXzBoQl9Cbk9aNmZpaG91YlNueXpNei1JVDBuUFpZMXVxVkJyRFBySG5JWmtPUEo4NlN4enVoZ1B0QVFBc2o1QXRycmlFYXdGR01Ub29hWlJBRXk4eV9FZ3p2RzVkT2I0?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Magzter",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 116.7
         },
         {
           "id": "sri-lanka-4133060e95ec",
@@ -111,18 +133,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 122.96
-        },
-        {
-          "id": "sri-lanka-0bb41124d1e3",
-          "title": "CICT and HIPG strengthen China-Sri Lanka ties through Ambassador Cup",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzllNkNFZzBMOVlpYldDbnBhejZJUGxxbVlKNUxPWEV4clhjMV9jMlRVbUJmcUZCOHcyMmlwYjdjUWVTWUMwUW16MmlUYVliVW1pcm9palREUzh3RmMxbWJNZFU2Y080WUx0ZVZpNHhpZTA4Q2tWMTVCMjVVMnE1LVhWTmxNcHc2c1JLQlo1d0lnN2hkUFRSd0ZxSWpFb09HOUlJbVVCeVo?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Hiru News",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 117.84
+          "rank_score": 116.03
         },
         {
           "id": "sri-lanka-044da9420db9",
@@ -133,7 +144,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "Ada Derana",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 117.16
+          "rank_score": 110.04
         },
         {
           "id": "sri-lanka-cb167b418988",
@@ -144,18 +155,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "sigma.world",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 107.75
-        },
-        {
-          "id": "sri-lanka-78fcc734cc50",
-          "title": "EDOTCO Sri Lanka signs $10mn BOI deal to expand digital infrastructure",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnk5OVVGSnlUV2FOajhxenNZQ284UmlTS3ZlTUE5MW5zMFliLVA5RUtPaTN4emloeXV3WldmUE15azRGQm9tbVNGdWFtT2R3bW5jN3V4TW53MnUxMy1DT19BbUs0bVRzZU84RlRNY01jM1ViZDZPNEJPUzh2dTFTdDM1ZVlDdFExcHpfX0M3ZHVPd3ZnN0VUbnZrcmhxclE5Vm9F?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "EconomyNext",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 104.65
+          "rank_score": 104.46
         },
         {
           "id": "sri-lanka-9fed3a7dbda4",
@@ -166,7 +166,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 104.27
+          "rank_score": 103.54
         }
       ]
     },
@@ -177,88 +177,88 @@ window.__DISTILL_FEED__ = {
       "description": "Frontier and local LLMs, quantization, inference compilers, multimodal architectures, and machine learning research.",
       "items": [
         {
-          "id": "reddit-LocalLLaMA-1yb76rp",
-          "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
-          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb76rp/aws_will_let_you_run_claude_onprem_so_you_dont/",
-          "discussion_label": "78 comments",
+          "id": "reddit-LocalLLaMA-1ybd6vd",
+          "title": "Data point: Moderna says it doesn't trust cloud and is going local",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybd6vd/data_point_moderna_says_it_doesnt_trust_cloud_and/",
+          "discussion_url": "",
+          "discussion_label": "62 comments",
           "source_kind": "reddit",
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
-          "summary": "Here's hoping Claude gets leaked via an on prem deployment.",
-          "rank_score": 467.17
+          "summary": "Moderna is buying Nvidia-powered servers to post-train open-weight AI models in-house, after relying mostly on the cloud. CEO Stéphane Bancel: “If the moat is the human data… I want to make sure the human data doesn't leave the building.” x.com",
+          "rank_score": 472.17
         },
         {
-          "id": "reddit-LocalLLaMA-1yb4d32",
-          "title": "GLM 5.5 incoming?",
-          "url": "https://i.redd.it/ikhb2rwoi65i1.png",
-          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb4d32/glm_55_incoming/",
-          "discussion_label": "74 comments",
+          "id": "reddit-LocalLLaMA-1ybdty1",
+          "title": "How would you explain Local AI to your mom?",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybdty1/how_would_you_explain_local_ai_to_your_mom/",
+          "discussion_url": "",
+          "discussion_label": "69 comments",
           "source_kind": "reddit",
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
-          "summary": "x.com There have been rumors of a 3T GLM 5.5 model but it being faster than GLM 5.3 (753B) would be a massive surprise. Hoping they dont price match kimi k3.1 pro. A 150 tps sonnet 5.5 class model at decent cost would be a genuine game changer.",
-          "rank_score": 442.5
-        },
-        {
-          "id": "reddit-LocalLLaMA-1yb5jds",
-          "title": "For half the price of a DGX Spark, this is just insane (Deepseek v4.1 Flash 1017 EXL3 3.5bpw)",
-          "url": "https://i.redd.it/2zlugm6cq65i1.jpeg",
-          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb5jds/for_half_the_price_of_a_dgx_spark_this_is_just/",
-          "discussion_label": "64 comments",
-          "source_kind": "reddit",
-          "source_label": "r/LocalLLaMA",
-          "category_id": "ai-agents",
-          "summary": "I am sure I will become quickly spoiled, but this is getting ridiculous. I am experimenting with more models and engines, and never in my life I would have thought I would be able to run models of this size at home without spending tens of...",
-          "rank_score": 405.34
+          "summary": "The holidays are coming up. When my mom asks me \"what have you been up to?\" I want to be able to explain Local AI without her eyes glazing over lol help. Here's what I have so far... \\- Google, Amazon, etc. are training on your stuff \\- Cloud...",
+          "rank_score": 381.98
         },
         {
           "id": "hn-50733838",
           "title": "Truss: A programming language optimized for agent-written software",
           "url": "https://github.com/finiteloop/truss",
           "discussion_url": "https://news.ycombinator.com/item?id=50733838",
-          "discussion_label": "HN (37)",
+          "discussion_label": "HN (73)",
           "source_kind": "hn",
           "source_label": "github.com",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 387.49
+          "rank_score": 357.87
         },
         {
-          "id": "reddit-LocalLLaMA-1yb4rik",
-          "title": "RecursiveSI/flint-v1.1 (MoE 40b-a2.5b)",
-          "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
-          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb4rik/recursivesiflintv11_moe_40ba25b/",
-          "discussion_label": "18 comments",
+          "id": "reddit-LocalLLaMA-1ybc1kx",
+          "title": "Do you think Amazon releasing this major open weight model will be the first of many other currently-on-the-sidelines big tech companies starting to release strong open weight models in 2027?",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybc1kx/do_you_think_amazon_releasing_this_major_open/",
+          "discussion_url": "",
+          "discussion_label": "31 comments",
           "source_kind": "reddit",
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
-          "summary": "Gguf's - huggingface.co \"Flint 1.1 is an updated release of Recursive’s mixture-of-experts language model for coding agents, with 39.8 billion total parameters and approximately 2.5 billion active per token. It is designed to investigate...",
-          "rank_score": 352.65
+          "summary": "I was going to wait until December 31st for a predictions-for-2027 type of thread, but with Amazon releasing Ergo yesterday, I figure right now might be a more interesting time to start discussing theories and predictions for the next ~year or so...",
+          "rank_score": 342.91
         },
         {
           "id": "hn-50731215",
           "title": "Finding faster quantum algorithms with agents and formal verification",
           "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
           "discussion_url": "https://news.ycombinator.com/item?id=50731215",
-          "discussion_label": "HN (17)",
+          "discussion_label": "HN (20)",
           "source_kind": "hn",
           "source_label": "deepmind.google",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 330.8
+          "rank_score": 304.0
         },
         {
-          "id": "reddit-LocalLLaMA-1yb5iqj",
-          "title": "inclusionAI/Qwen3.8-27B-UBTree · Hugging Face",
-          "url": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree",
-          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb5iqj/inclusionaiqwen3827bubtree_hugging_face/",
-          "discussion_label": "12 comments",
+          "id": "reddit-LocalLLaMA-1ybd6vy",
+          "title": "Hot take: I like Coder-LLM speak",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybd6vy/hot_take_i_like_coderllm_speak/",
+          "discussion_url": "",
+          "discussion_label": "22 comments",
           "source_kind": "reddit",
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
-          "summary": "**Qwen3.8-27B-UBTree-B16** accelerates Qwen3.8-27B with a five-layer parallel draft network and a trainable bigram selector. The draft produces candidate tokens, the selector connects them into a tree, and Qwen3.8-27B checks the proposed...",
-          "rank_score": 311.85
+          "summary": "Maybe it is to do with being on the spectrum, but I like the information dense coding-speak that LLMs give. I just got this one: >That plan is the long-term storage answer (JSONL always-primary + bidirectional sync). This plan is deliberately...",
+          "rank_score": 291.83
+        },
+        {
+          "id": "reddit-LocalLLaMA-1yb99cu",
+          "title": "I kept optimizing Inkling-2-Mini in Loom on Strix Halo: up to 100+ tok/s with lossless spec decoding, ~8x 32k prefill vs llama.cpp, and benchmarks out to 200k",
+          "url": "https://i.redd.it/jwevcajnc75i1.png",
+          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb99cu/i_kept_optimizing_inkling2mini_in_loom_on_strix/",
+          "discussion_label": "15 comments",
+          "source_kind": "reddit",
+          "source_label": "r/LocalLLaMA",
+          "category_id": "ai-agents",
+          "summary": "Follow-up to my day-0 post (reddit.com on Inkling-2-Mini (unmodified unsloth UD-Q4\\_K\\_XL, FP16 KV, 128 GB Strix Halo)! We added lossless speculative decoding (DFlash2 + DSpark) and tested to 200k context on hrx-loom 0.3.0. \\- vs llama.cpp ROCm...",
+          "rank_score": 269.1
         },
         {
           "id": "reddit-MachineLearning-1ya8kym",
@@ -270,19 +270,19 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "Full post - All authors must explain how each paper fits their broader research agenda. - TMLR will expect more ambitious projects and encourage interactive public-facing research artifacts. Anonymity restrictions for those artifacts will be...",
-          "rank_score": 222.73
+          "rank_score": 213.58
         },
         {
           "id": "reddit-MachineLearning-1yb65sk",
           "title": "How do you all responsibly and efficiently use AI in research? Serious answers only [R]",
           "url": "https://www.reddit.com/r/MachineLearning/comments/1yb65sk/how_do_you_all_responsibly_and_efficiently_use_ai/",
           "discussion_url": "",
-          "discussion_label": "4 comments",
+          "discussion_label": "5 comments",
           "source_kind": "reddit",
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "It's that time of the curve where I find myself exploring harnesses, swarms, and local models to accelerate my learning and work. But I keep coming across the issue of privacy. No privacy with novel data I synthesize because it comes from the...",
-          "rank_score": 209.48
+          "rank_score": 197.48
         },
         {
           "id": "reddit-MachineLearning-1yaahul",
@@ -294,19 +294,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "This essentially incentivizes the system to find a way to prevent authors from offloading the reviewing and scoring decisions to LLMs. Plus, if you get lazy reviewers, you get compensated with better scores. Win win",
-          "rank_score": 199.82
-        },
-        {
-          "id": "reddit-MachineLearning-1yb24i7",
-          "title": "Optimization Methods for Large-Scale Machine Learning",
-          "url": "https://arxiv.org/pdf/1606.04838",
-          "discussion_url": "https://www.reddit.com/r/MachineLearning/comments/1yb24i7/optimization_methods_for_largescale_machine/",
-          "discussion_label": "4 comments",
-          "source_kind": "reddit",
-          "source_label": "r/MachineLearning",
-          "category_id": "ai-agents",
-          "summary": "What do you think about this paper? I have a background in numerical optimization and want to get into ML-based roles, do you think it is worth it to study it?",
-          "rank_score": 193.33
+          "rank_score": 191.32
         },
         {
           "id": "reddit-MachineLearning-1yaf2sh",
@@ -318,31 +306,43 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "Disclosure: I am the PI of an EEG + ML research project (CURATOR, FNR-funded, run by my neurofeedback clinic, Neurofeedback Luxembourg, with the University of Luxembourg). This is a discussion post, there is nothing to sell, and I am not linking...",
-          "rank_score": 186.03
+          "rank_score": 177.37
         },
         {
-          "id": "arxiv-cs-AI-arxiv.org",
-          "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-          "url": "https://arxiv.org/abs/arxiv.org",
-          "discussion_url": "https://arxiv.org/pdf/arxiv.org",
-          "discussion_label": "PDF",
-          "source_kind": "arxiv",
-          "source_label": "arXiv:cs.AI (John Lau et al.)",
+          "id": "reddit-MachineLearning-1yb24i7",
+          "title": "Optimization Methods for Large-Scale Machine Learning",
+          "url": "https://arxiv.org/pdf/1606.04838",
+          "discussion_url": "https://www.reddit.com/r/MachineLearning/comments/1yb24i7/optimization_methods_for_largescale_machine/",
+          "discussion_label": "5 comments",
+          "source_kind": "reddit",
+          "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
-          "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we...",
-          "rank_score": 113.5
+          "summary": "What do you think about this paper? I have a background in numerical optimization and want to get into ML-based roles, do you think it is worth it to study it?",
+          "rank_score": 175.66
         },
         {
-          "id": "reddit-LocalLLaMA-1yb4x2s",
-          "title": "Anyone know where to rent M5 Ultra compute from?",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb4x2s/anyone_know_where_to_rent_m5_ultra_compute_from/",
-          "discussion_url": "",
+          "id": "reddit-LocalLLaMA-1ybd0wk",
+          "title": "What's the over/under on Loom taking off?",
+          "url": "https://www.youtube.com/watch?v=TlrvGTVDZR0",
+          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybd0wk/whats_the_overunder_on_loom_taking_off/",
           "discussion_label": "11 comments",
           "source_kind": "reddit",
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
-          "summary": "See title\\^ For anyone curious as to why: I've been building out a nano chat project that relies on the new matmul cores (and int8 support specifically). It runs pretty fast on my M5, \\~10hrs for a full d10 run. Ultra should be \\~1.5hrs, which...",
-          "rank_score": 242.51
+          "summary": "Apparently, AMD is developing a new inference stack called Loom, which is currently in experimental preview, that creates a model file that contains the model weights and vector instruction level kernel that is run by the inference engine....",
+          "rank_score": 261.34
+        },
+        {
+          "id": "reddit-LocalLLaMA-1ybe0he",
+          "title": "[ccore/Inkling-2-Mini-3D-Trace-Reconstructor] Reconstruct reasoning traces from finished Three.js scenes to use them as training data",
+          "url": "https://v.redd.it/snqojqb2b85i1",
+          "discussion_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybe0he/ccoreinkling2mini3dtracereconstructor_reconstruct/",
+          "discussion_label": "Thread",
+          "source_kind": "reddit",
+          "source_label": "r/LocalLLaMA",
+          "category_id": "ai-agents",
+          "summary": "I fine-tuned Inkling 2 Mini to turn finished Three.js scenes into training data Give it a scene prompt and the finished HTML. It reconstructs a reasoning trace from the code, so you can train on scenes with missing or incomplete traces. The...",
+          "rank_score": 217.55
         }
       ]
     },
@@ -362,7 +362,31 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "I teach audio DSP and have been making short animations for my lectures. I've now put them all in one place, sorted by topic instead of by lecture: samdsmithuk.gitlab.io There are 152 animations in 22 topics, from sampling and aliasing through...",
-          "rank_score": 296.64
+          "rank_score": 265.0
+        },
+        {
+          "id": "reddit-RTLSDR-1yb06le",
+          "title": "I made a free tool that generates synthetic IQ recordings: ADS-B, AIS, LoRa/Meshtastic, DMR, GSM, GPS and more",
+          "url": "https://i.redd.it/xcz6p0ryp55i1.png",
+          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1yb06le/i_made_a_free_tool_that_generates_synthetic_iq/",
+          "discussion_label": "12 comments",
+          "source_kind": "reddit",
+          "source_label": "r/RTLSDR",
+          "category_id": "dsp-comms",
+          "summary": "I've been building **Sigtera** (sigtera.com). It's a site that generates IQ recordings of RF signals from settings you choose, with no radio needed. Every file comes with a label saying exactly what's in it. I built it for training signal...",
+          "rank_score": 194.46
+        },
+        {
+          "id": "reddit-RTLSDR-1y9a6l7",
+          "title": "Finnaly setup even more convenient to use",
+          "url": "https://i.redd.it/o1d56230lr4i1.jpeg",
+          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1y9a6l7/finnaly_setup_even_more_convenient_to_use/",
+          "discussion_label": "6 comments",
+          "source_kind": "reddit",
+          "source_label": "r/RTLSDR",
+          "category_id": "dsp-comms",
+          "summary": "Setup: CarLinkit UHD + RTLSDR V4 + FiiO KB1 keyboard + modified SDR++. Finally, while driving, I can tune the radio to specific bands with a single click, and use the keyboard to fine-tune the frequency without having to tap on the screen. My...",
+          "rank_score": 191.26
         },
         {
           "id": "reddit-DSP-1ya4s6s",
@@ -374,19 +398,67 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "Today, I’ve just realized that one of the fundamentals sometimes causes confusion while interpreting signals. I wanted to discuss, because this is quite important if you are a newbie. We keep saying that sin(x) and cos(x) correspond to x and y in...",
-          "rank_score": 186.96
+          "rank_score": 179.8
+        },
+        {
+          "id": "reddit-RTLSDR-1yb755r",
+          "title": "For anyone interested in low cost SDR HF weak signal work, this is firmware for the inexpensive Radtel RT-950 Pro, supports TX and RX.",
+          "url": "https://www.rad950.org/",
+          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1yb755r/for_anyone_interested_in_low_cost_sdr_hf_weak/",
+          "discussion_label": "3 comments",
+          "source_kind": "reddit",
+          "source_label": "r/RTLSDR",
+          "category_id": "dsp-comms",
+          "summary": "",
+          "rank_score": 161.63
+        },
+        {
+          "id": "reddit-RTLSDR-1ybebfn",
+          "title": "The Dragon Labs CR-8 Coherent SDR is now live on CrowdSupply!",
+          "url": "https://www.reddit.com/r/RTLSDR/comments/1ybebfn/the_dragon_labs_cr8_coherent_sdr_is_now_live_on/",
+          "discussion_url": "",
+          "discussion_label": "Thread",
+          "source_kind": "reddit",
+          "source_label": "r/RTLSDR",
+          "category_id": "dsp-comms",
+          "summary": "A few months ago, we introduced the Dragon Labs CR-8, an affordable 8 channel coherent SDR receiver. Today, the crowdfunding campaign goes LIVE! crowdsupply.com The basic specs of the CR-8 are as follows (check the page for details): * **Tuning...",
+          "rank_score": 149.56
+        },
+        {
+          "id": "reddit-RTLSDR-1yad5cz",
+          "title": "T-Deck SondeTracker - An open source radiosonde hunting firmware for the LilyGO T-Deck Plus (433Mhz)",
+          "url": "https://www.reddit.com/gallery/1yad4kd",
+          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1yad5cz/tdeck_sondetracker_an_open_source_radiosonde/",
+          "discussion_label": "Thread",
+          "source_kind": "reddit",
+          "source_label": "r/RTLSDR",
+          "category_id": "dsp-comms",
+          "summary": "",
+          "rank_score": 148.25
         },
         {
           "id": "reddit-DSP-1y5k4or",
           "title": "Which textbooks to keep",
           "url": "https://i.redd.it/tvh7e7570u3i1.jpeg",
           "discussion_url": "https://www.reddit.com/r/DSP/comments/1y5k4or/which_textbooks_to_keep/",
-          "discussion_label": "17 comments",
+          "discussion_label": "19 comments",
           "source_kind": "reddit",
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "Hi community, I might have to move soon, so I'm trying to downsize on my textbook collections. Which of these would be best to keep as good reference for years to come? Should I just keep all of them, or one or two? I would appreciate your...",
-          "rank_score": 113.75
+          "rank_score": 121.13
+        },
+        {
+          "id": "arxiv-eess-SP-arxiv.org",
+          "title": "Compressive Hyperspectral Imaging with Plasmonic Filters and Subspace Approximate Message Passing",
+          "url": "https://arxiv.org/abs/arxiv.org",
+          "discussion_url": "https://arxiv.org/pdf/arxiv.org",
+          "discussion_label": "PDF",
+          "source_kind": "arxiv",
+          "source_label": "arXiv:eess.SP (Kausthubh Chandramouli et al.)",
+          "category_id": "dsp-comms",
+          "summary": "Snapshot hyperspectral imaging (HSI) systems conventionally tile the focal plane array with narrow-band filters, which reject most incident photons. We present a compressive snapshot HSI sensor design that instead places a broadband plasmonic filter on...",
+          "rank_score": 117.28
         },
         {
           "id": "reddit-DSP-1y3pqor",
@@ -398,7 +470,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "Hello all, I was recently hired as a Radar Signal Processing Engineer. During onboarding, I was working on MIMO, linear algebra, field issues, light data science. Our team just got reorganized, and the roles were split up. Each person is now...",
-          "rank_score": 107.38
+          "rank_score": 106.71
         },
         {
           "id": "reddit-DSP-1y7y61k",
@@ -410,91 +482,19 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "I have seen some video of a very interesting explanation of how Ukraine attacked the Crimea bridge. And it was talking to some very advanced DSP stuff. Is that Ukraine tech or they’re getting help from somewhere?",
-          "rank_score": 107.23
+          "rank_score": 105.73
         },
         {
-          "id": "reddit-DSP-1y4nt1e",
-          "title": "Hiring: Audio DSP Engineer - Palo Alto, CA (Onsite)",
-          "url": "https://www.reddit.com/r/DSP/comments/1y4nt1e/hiring_audio_dsp_engineer_palo_alto_ca_onsite/",
-          "discussion_url": "",
-          "discussion_label": "20 comments",
+          "id": "reddit-RTLSDR-1y9se37",
+          "title": "Built a personal SDR dashboard with HF/MW propagation overlays and local AI transcription",
+          "url": "https://www.reddit.com/gallery/1y9se37",
+          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1y9se37/built_a_personal_sdr_dashboard_with_hfmw/",
+          "discussion_label": "4 comments",
           "source_kind": "reddit",
-          "source_label": "r/DSP",
+          "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
-          "summary": "​ Hey Everyone, We're looking for an Audio DSP Engineer to join us in Palo Alto, CA. Quick details: • Location: Palo Alto, CA • Rate: Flexible and open to discussion • Accommodation: We can help provide it • Visa: Unfortunately, we can't sponsor...",
-          "rank_score": 106.48
-        },
-        {
-          "id": "reddit-DSP-1y5rdvn",
-          "title": "How to approach Digital Signal Processing?",
-          "url": "https://www.reddit.com/r/DSP/comments/1y5rdvn/how_to_approach_digital_signal_processing/",
-          "discussion_url": "",
-          "discussion_label": "10 comments",
-          "source_kind": "reddit",
-          "source_label": "r/DSP",
-          "category_id": "dsp-comms",
-          "summary": "Hello everyone, I recently finished my semester with Signals and Systems, and looking at my end semester exam it doesn't seem likely I'll be getting good marks in that. Next semester we have DSP which according to our professors is amongst the...",
-          "rank_score": 99.72
-        },
-        {
-          "id": "reddit-DSP-1y33jck",
-          "title": "Field-testing 5 DSP countermeasures against aircraft Doppler audio geolocation (FFT bin scrambling, spectral gating, ML denoising, and synthetic Doppler chaff)",
-          "url": "https://www.reddit.com/r/DSP/comments/1y33jck/fieldtesting_5_dsp_countermeasures_against/",
-          "discussion_url": "",
-          "discussion_label": "13 comments",
-          "source_kind": "reddit",
-          "source_label": "r/DSP",
-          "category_id": "dsp-comms",
-          "summary": "Following up on colsto's video on geolocating unedited recordings from faint aircraft Doppler curves + ADS-B logs, my audio engineer (Brandt Hughes) and I wanted to see what practical real-time DSP mitigations actually hold up for livestreamers,...",
-          "rank_score": 97.38
-        },
-        {
-          "id": "reddit-DSP-1y4arz2",
-          "title": "Wavefolding in Mutable Instruments Plaits",
-          "url": "https://www.reddit.com/r/DSP/comments/1y4arz2/wavefolding_in_mutable_instruments_plaits/",
-          "discussion_url": "",
-          "discussion_label": "2 comments",
-          "source_kind": "reddit",
-          "source_label": "r/DSP",
-          "category_id": "dsp-comms",
-          "summary": "Hey, Let me preface this question by saying that I don't have any formal education in DSP beyond intro-level classes I took while studying audio engineering at uni more than a decade ago. So, apologies if this is a noob question! I've been...",
-          "rank_score": 72.82
-        },
-        {
-          "id": "reddit-DSP-1y6kwg9",
-          "title": "Real-time sound event detection for dashcams in 7.6 MB of plain C (no deps, streaming API)",
-          "url": "https://v.redd.it/y5snnvhc934i1",
-          "discussion_url": "https://www.reddit.com/r/DSP/comments/1y6kwg9/realtime_sound_event_detection_for_dashcams_in_76/",
-          "discussion_label": "1 comments",
-          "source_kind": "reddit",
-          "source_label": "r/DSP",
-          "category_id": "dsp-comms",
-          "summary": "I built a small ( 1.9M params ) on-device model that labels dashcam and in-cabin audio live: crashes, skids, debris, horns, sirens, shouts, and 15 more categories, each with a start and end time. It runs causally (decides every 0.1 s from past...",
-          "rank_score": 71.37
-        },
-        {
-          "id": "reddit-DSP-1y9565s",
-          "title": "Soulstir Friction Noise (FREE)",
-          "url": "https://i.redd.it/k4swzmg3cq4i1.gif",
-          "discussion_url": "https://www.reddit.com/r/DSP/comments/1y9565s/soulstir_friction_noise_free/",
-          "discussion_label": "Thread",
-          "source_kind": "reddit",
-          "source_label": "r/DSP",
-          "category_id": "dsp-comms",
-          "summary": "# Made this plugin to add some texture to any sound , Get it for free maxforlive.com",
-          "rank_score": 68.93
-        },
-        {
-          "id": "reddit-DSP-1y7ssr4",
-          "title": "Note/Chord detection with microphone guidance",
-          "url": "https://www.reddit.com/r/DSP/comments/1y7ssr4/notechord_detection_with_microphone_guidance/",
-          "discussion_url": "",
-          "discussion_label": "1 comments",
-          "source_kind": "reddit",
-          "source_label": "r/DSP",
-          "category_id": "dsp-comms",
-          "summary": "Hello everyone! I built a piano app a couple of months ago ( Pianly.org) but have been spending most of my time trying to implement one feature: accurate and fast mic detection. I’ve taken some audio signal processing courses and tried...",
-          "rank_score": 66.13
+          "summary": "Put together a web UI for my shortwave and medium wave listening using public WebSDR/KiwiSDR nodes. First pic is 5.935 MHz (WWCR in Nashville jumping over to Flores Island in the Azores) with ITU-R P.533 skywave hop markers on the night map....",
+          "rank_score": 146.06
         }
       ]
     },
@@ -505,18 +505,6 @@ window.__DISTILL_FEED__ = {
       "description": "FPGA/RTL, RISC-V, Edge-AI silicon, microcontrollers, PCB hardware, robotics, control systems, and electrical machines.",
       "items": [
         {
-          "id": "hn-50732698",
-          "title": "How I Made a RISC-V CPU in Minecraft",
-          "url": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50732698",
-          "discussion_label": "HN (2)",
-          "source_kind": "hn",
-          "source_label": "pureengineering.com",
-          "category_id": "embedded-control",
-          "summary": "",
-          "rank_score": 246.44
-        },
-        {
           "id": "reddit-FPGA-1y9tpsa",
           "title": "Icey, a highschooler's FPGA board",
           "url": "https://www.reddit.com/gallery/1y9tpsa",
@@ -526,7 +514,19 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "trying to learn Verilog, I realized there was a lack of accessible resources compiled together, and a lack of something practical to learn on. that's why I created Icey (GitHub), an Uno-sized iCE40-UP5K board with display! you can see a demo of...",
-          "rank_score": 218.05
+          "rank_score": 211.49
+        },
+        {
+          "id": "reddit-ControlTheory-1ybdojs",
+          "title": "Heads-up: Lean 4 machine-checked proofs are starting to appear in control & engineering theory papers",
+          "url": "https://www.reddit.com/r/ControlTheory/comments/1ybdojs/headsup_lean_4_machinechecked_proofs_are_starting/",
+          "discussion_url": "",
+          "discussion_label": "2 comments",
+          "source_kind": "reddit",
+          "source_label": "r/ControlTheory",
+          "category_id": "embedded-control",
+          "summary": "Noticed Lean 4 almost never comes up here, so quick heads-up: machine-checked proofs (historically mostly a pure-math thing) are quietly starting to show up alongside engineering theory preprints - control (\\`eess.SY\\`), optimization...",
+          "rank_score": 200.31
         },
         {
           "id": "reddit-FPGA-1ya37d5",
@@ -538,7 +538,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "Just wanted to share this eurorack card I created for the Tang Nano 9k. I am trying to learn about FPGAs and video processing (work in broadcast, so interesting and potentially useful). The card started off using an ADV7182a video ADC and an...",
-          "rank_score": 194.88
+          "rank_score": 191.21
         },
         {
           "id": "reddit-ControlTheory-1yaazkp",
@@ -550,7 +550,19 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "I'm interested in hearing from engineers currently working in Guidance, Navigation, and Control (GNC), particularly in the aerospace industry. What are some of the specific technical challenges or recurring problems you encounter in your...",
-          "rank_score": 193.2
+          "rank_score": 184.91
+        },
+        {
+          "id": "reddit-FPGA-1ybg72e",
+          "title": "I implemented my own PCIe GPU on an FPGA that runs Quake 1",
+          "url": "https://youtu.be/Xy0bvt7XW78?si=P5PQLfyJGBNDKufC",
+          "discussion_url": "https://www.reddit.com/r/FPGA/comments/1ybg72e/i_implemented_my_own_pcie_gpu_on_an_fpga_that/",
+          "discussion_label": "Thread",
+          "source_kind": "reddit",
+          "source_label": "r/FPGA",
+          "category_id": "embedded-control",
+          "summary": "I wrote about how it works on my website damian-tomczak.pl The entire project is open source github.com I’d love to see it grow into a community-driven project that supports a wider range of FPGA development boards. (I know it's impossible)...",
+          "rank_score": 163.41
         },
         {
           "id": "reddit-ControlTheory-1yaorjv",
@@ -562,7 +574,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "Hello, I built a self balancing robot that balances for 1 minute, and I'm just curious as to why it fails in the end. It's a tilt only PID system so the robot does drift, but theoretically it should be able to stay standing upright and drifting...",
-          "rank_score": 171.41
+          "rank_score": 160.98
         },
         {
           "id": "reddit-ControlTheory-1y5c95e",
@@ -574,19 +586,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "I've been studying Lyapunov stability and PID control through the animated videos of **Prof. Giordano Scarciotti** (Imperial College London, YouTube channel *Prof Gio*), and put together two slide decks for my own study: * **Lyapunov stability...",
-          "rank_score": 158.25
-        },
-        {
-          "id": "reddit-FPGA-1yar3y6",
-          "title": "Arm Design & Verification Intern (Toronto) HireVue: what to expect?",
-          "url": "https://www.reddit.com/r/FPGA/comments/1yar3y6/arm_design_verification_intern_toronto_hirevue/",
-          "discussion_url": "",
-          "discussion_label": "3 comments",
-          "source_kind": "reddit",
-          "source_label": "r/FPGA",
-          "category_id": "embedded-control",
-          "summary": "Hey all, I'm a Computer Engineering student at a Canadian university, and I just got a HireVue invite for Arm's Design & Verification Internship in Toronto. It's about an hour long and due in a week. It's my first one-way video interview, so I'm...",
-          "rank_score": 153.51
+          "rank_score": 157.0
         },
         {
           "id": "reddit-electronics-1y9z8wj",
@@ -598,31 +598,31 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/electronics",
           "category_id": "embedded-control",
           "summary": "",
-          "rank_score": 152.93
-        },
-        {
-          "id": "reddit-FPGA-1y9y9t7",
-          "title": "24 Days of FPGAmas",
-          "url": "https://www.reddit.com/r/FPGA/comments/1y9y9t7/24_days_of_fpgamas/",
-          "discussion_url": "",
-          "discussion_label": "Thread",
-          "source_kind": "reddit",
-          "source_label": "r/FPGA",
-          "category_id": "embedded-control",
-          "summary": "Over the next 24 days we will be releasing one of the FPGA Horizons talks every day on our YouTube Channel youtube.com",
-          "rank_score": 147.26
+          "rank_score": 150.06
         },
         {
           "id": "reddit-FPGA-1yalk88",
           "title": "Optiver interview",
           "url": "https://www.reddit.com/r/FPGA/comments/1yalk88/optiver_interview/",
           "discussion_url": "",
-          "discussion_label": "2 comments",
+          "discussion_label": "4 comments",
           "source_kind": "reddit",
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "# I am interviewing at Optiver for an FPGA Engineering Internship have the phone screening next week, what should I expect?. I know that after the recruiter call if I was selected I have a 45-minute technical interview with a FPGA engineer. What...",
-          "rank_score": 146.72
+          "rank_score": 149.32
+        },
+        {
+          "id": "reddit-FPGA-1yar3y6",
+          "title": "Arm Design & Verification Intern (Toronto) HireVue: what to expect?",
+          "url": "https://www.reddit.com/r/FPGA/comments/1yar3y6/arm_design_verification_intern_toronto_hirevue/",
+          "discussion_url": "",
+          "discussion_label": "3 comments",
+          "source_kind": "reddit",
+          "source_label": "r/FPGA",
+          "category_id": "embedded-control",
+          "summary": "Hey all, I'm a Computer Engineering student at a Canadian university, and I just got a HireVue invite for Arm's Design & Verification Internship in Toronto. It's about an hour long and due in a week. It's my first one-way video interview, so I'm...",
+          "rank_score": 143.25
         },
         {
           "id": "reddit-ControlTheory-1y79g6t",
@@ -634,19 +634,19 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "I’m looking for a source of motivation myself. What do you plan to do with this skill? Why control theory? Why not machine learning or robotics or something?",
-          "rank_score": 136.31
+          "rank_score": 134.73
         },
         {
-          "id": "reddit-ControlTheory-1y7wjc9",
-          "title": "Position PID controller causing erratic fish-like behaviour",
-          "url": "https://v.redd.it/yklveph84f4i1",
-          "discussion_url": "https://www.reddit.com/r/ControlTheory/comments/1y7wjc9/position_pid_controller_causing_erratic_fishlike/",
-          "discussion_label": "13 comments",
+          "id": "reddit-electronics-1yaap8t",
+          "title": "GitHub - bve/OpenOSC: Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
+          "url": "https://github.com/bve/OpenOSC",
+          "discussion_url": "https://www.reddit.com/r/electronics/comments/1yaap8t/github_bveopenosc_opensource_oscilloscope/",
+          "discussion_label": "Thread",
           "source_kind": "reddit",
-          "source_label": "r/ControlTheory",
+          "source_label": "r/electronics",
           "category_id": "embedded-control",
-          "summary": "# Overview I have been coding a PID control system for a 2D birotor drone in python, using pygame to display the simulated drone graphically. The controller achieves its goal of moving the drone towards the mouse position, but causes it to...",
-          "rank_score": 108.97
+          "summary": "",
+          "rank_score": 82.87
         }
       ]
     },
@@ -657,154 +657,152 @@ window.__DISTILL_FEED__ = {
       "description": "High-signal Hacker News engineering deep-dives, C++/Rust/Python performance, operating systems, and architecture.",
       "items": [
         {
+          "id": "hn-50735572",
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "discussion_url": "https://news.ycombinator.com/item?id=50735572",
+          "discussion_label": "HN (355)",
+          "source_kind": "hn",
+          "source_label": "dwarkesh.com",
+          "category_id": "systems-pulse",
+          "summary": "",
+          "rank_score": 492.26
+        },
+        {
           "id": "hn-50730738",
           "title": "NSA advises immediate transition to post-quantum cryptography",
           "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
           "discussion_url": "https://news.ycombinator.com/item?id=50730738",
-          "discussion_label": "HN (740)",
+          "discussion_label": "HN (868)",
           "source_kind": "hn",
           "source_label": "nsa.gov",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 543.73
+          "rank_score": 489.56
+        },
+        {
+          "id": "hn-50736464",
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "discussion_url": "https://news.ycombinator.com/item?id=50736464",
+          "discussion_label": "HN (105)",
+          "source_kind": "hn",
+          "source_label": "lists.zx2c4.com",
+          "category_id": "systems-pulse",
+          "summary": "",
+          "rank_score": 470.16
         },
         {
           "id": "hn-50730556",
-          "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+          "title": "Nvidia partners with SpaceX to launch datacenters into space",
           "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
           "discussion_url": "https://news.ycombinator.com/item?id=50730556",
-          "discussion_label": "HN (544)",
+          "discussion_label": "HN (938)",
           "source_kind": "hn",
           "source_label": "nextplatform.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 483.91
+          "rank_score": 458.17
         },
         {
           "id": "hn-50734452",
           "title": "What to Make of the NSA Advisory",
           "url": "https://words.filippo.io/nsa-advisory/",
           "discussion_url": "https://news.ycombinator.com/item?id=50734452",
-          "discussion_label": "HN (76)",
+          "discussion_label": "HN (168)",
           "source_kind": "hn",
           "source_label": "words.filippo.io",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 483.43
+          "rank_score": 453.93
         },
         {
           "id": "hn-50732864",
           "title": "The end of freelance web development",
           "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
           "discussion_url": "https://news.ycombinator.com/item?id=50732864",
-          "discussion_label": "HN (193)",
+          "discussion_label": "HN (309)",
           "source_kind": "hn",
           "source_label": "marcarea.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 477.74
+          "rank_score": 437.23
         },
         {
-          "id": "hn-50735572",
-          "title": "Anthropic and OpenAI should release their secret internal models",
-          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-          "discussion_url": "https://news.ycombinator.com/item?id=50735572",
-          "discussion_label": "HN (34)",
+          "id": "hn-50736864",
+          "title": "After a year of tinkering, my factory is finally running smoothly",
+          "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+          "discussion_url": "https://news.ycombinator.com/item?id=50736864",
+          "discussion_label": "HN (138)",
           "source_kind": "hn",
-          "source_label": "dwarkesh.com",
+          "source_label": "twitter.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 467.84
+          "rank_score": 425.09
         },
         {
           "id": "hn-50728302",
           "title": "Don't Trust People Who Talk Like This",
           "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
           "discussion_url": "https://news.ycombinator.com/item?id=50728302",
-          "discussion_label": "HN (381)",
+          "discussion_label": "HN (409)",
           "source_kind": "hn",
           "source_label": "honest-broker.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 457.84
-        },
-        {
-          "id": "hn-50732263",
-          "title": "Apple honors Warren Buffett on their homepage",
-          "url": "https://www.apple.com",
-          "discussion_url": "https://news.ycombinator.com/item?id=50732263",
-          "discussion_label": "HN (72)",
-          "source_kind": "hn",
-          "source_label": "apple.com",
-          "category_id": "systems-pulse",
-          "summary": "",
-          "rank_score": 430.67
+          "rank_score": 419.0
         },
         {
           "id": "hn-50733552",
           "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
           "url": "https://8e9f.github.io/amber_eye/",
           "discussion_url": "https://news.ycombinator.com/item?id=50733552",
-          "discussion_label": "HN (62)",
+          "discussion_label": "HN (87)",
           "source_kind": "hn",
           "source_label": "8e9f.github.io",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 423.56
+          "rank_score": 381.26
         },
         {
-          "id": "hn-50732593",
-          "title": "Fortnite is now available on Linux through Proton",
-          "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
-          "discussion_url": "https://news.ycombinator.com/item?id=50732593",
-          "discussion_label": "HN (72)",
+          "id": "hn-50729675",
+          "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+          "discussion_url": "https://news.ycombinator.com/item?id=50729675",
+          "discussion_label": "HN (210)",
           "source_kind": "hn",
-          "source_label": "twitter.com",
+          "source_label": "gamemaker.io",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 417.28
+          "rank_score": 376.17
         },
         {
-          "id": "hn-50733624",
-          "title": "Zig gets improved float parser/formatter",
-          "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-          "discussion_url": "https://news.ycombinator.com/item?id=50733624",
-          "discussion_label": "HN (20)",
+          "id": "hn-50731512",
+          "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+          "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+          "discussion_url": "https://news.ycombinator.com/item?id=50731512",
+          "discussion_label": "HN (153)",
           "source_kind": "hn",
-          "source_label": "codeberg.org",
+          "source_label": "cbc.ca",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 389.48
+          "rank_score": 372.57
         },
         {
-          "id": "hn-50732761",
-          "title": "Subminute CI",
-          "url": "https://engineering.moab.com/posts/subminute-ci/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50732761",
-          "discussion_label": "HN (38)",
+          "id": "hn-50733215",
+          "title": "AI adoption is an org design problem",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "discussion_url": "https://news.ycombinator.com/item?id=50733215",
+          "discussion_label": "HN (100)",
           "source_kind": "hn",
-          "source_label": "engineering.moab.com",
+          "source_label": "cottageindustry.ai",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 386.96
-        },
-        {
-          "id": "hn-50726701",
-          "title": "CellGemma - Model built to help accelerate discovery of new cancer therapies",
-          "url": "https://deepmind.google/models/gemma/cellgemma/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50726701",
-          "discussion_label": "HN (108)",
-          "source_kind": "hn",
-          "source_label": "deepmind.google",
-          "category_id": "systems-pulse",
-          "summary": "",
-          "rank_score": 378.14
+          "rank_score": 370.72
         }
       ]
     }
   ],
-  "errors": [
-    "r/RTLSDR (blocked=True): HTTP Error 422: Unprocessable Entity"
-  ],
+  "errors": [],
   "cache_hit": false
 };
