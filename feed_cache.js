@@ -2,10 +2,10 @@
 window.__DISTILL_FEED__ = {
   "site_title": "Distill",
   "site_subtitle": "Personal technical, research, and Sri Lanka ecosystem reader",
-  "fetched_at_iso": "2026-12-20T10:27:59.116547+05:30",
-  "fetched_at_slst": "2026-12-20 10:27:59 SLST",
-  "fetch_duration_seconds": 9.04,
-  "wire_kb": 353.4,
+  "fetched_at_iso": "2026-12-21T11:08:29.634290+05:30",
+  "fetched_at_slst": "2026-12-21 11:08:29 SLST",
+  "fetch_duration_seconds": 8.84,
+  "wire_kb": 347.4,
   "total_items": 62,
   "categories": [
     {
@@ -15,15 +15,59 @@ window.__DISTILL_FEED__ = {
       "description": "Local engineering companies (WSO2, Sysco LABS, LSEG, Zone24x7, Vega, CodeGen), digital economy policy, TRCSL, PUCSL/CEB energy grid, and R&D.",
       "items": [
         {
-          "id": "sri-lanka-5c17bd0a422b",
-          "title": "Legal challenges mount against Digital Economy Deputy Minister",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU05pbkNRdFEwR280d0pvOHBoU2ZnMWkyRldCeEJlZWo1anU5UnAtT1BwOHY2UDlMTjd4VDJrTGdBbmZMSi1ZWDBYc2V0ZmRpQkF0cFA1cUcybkRyc05ERHdmbjRoR0M5TXo4T1NMOFlTUF9qaFU1ZTNjTVUxVTF1ejNtMEJZbXNFZjdaV3YwdXF3RG1oLTVfLWpzYVh5QUtlTlF6V1V1M0o?oc=5",
+          "id": "sri-lanka-401063e78f07",
+          "title": "Sri Lanka stocks open slightly higher",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IMHFQa0kyZFFSRnotZ2Vtcl9TTHlycmZDM1R3c0Jwbkp3NjJEcTM5am12NzQ2dlRMTmRibWhWYWx3Q2hfS0ZzM0h1aWxzUlU3R1VFUWpGODFRRm5zM1RiV1RLd002dENvU0VCWDZRQThsSU54dEMtbA?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
-          "source_label": "Sri Lanka Mirror",
+          "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 155.57
+          "rank_score": 160.2
+        },
+        {
+          "id": "sri-lanka-8c6b65725622",
+          "title": "Advocata welcomes CESS reductions on construction materials, calls for PAL relief",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUHNuelBHblRCakZDNEt2R1Z3a24tUUlRcXJUeWoxTmtHakR1Q3R4WlhsTFpRVnozazRXVXhsYUxNekRFWlB1SVJCRHZSQUY1bm1uV01aRmIzN2dHR042UUhKWWljM3lGUnR6QW5kWE12bGt0OEZjUjhmanc0T0FRMDJWWkhoUFNhX1FvWkFON0d1ZlZnN1BWSHVJTlVwSmZuT1VDODRKVFNfOEU1c1FhbkJCUlFSV1V6Q3NV?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Daily FT",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 139.35
+        },
+        {
+          "id": "sri-lanka-9271d1851b91",
+          "title": "Do Sri Lanka’s youth stand to gain the most in the age of AI job market?",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa3luR18zZFAxQVU4eGU2cU02RTFtbDVXaEFremI1ZkxFLU8wdXNISDJNVGRfQUttUjY4aFctNXJ3UzBpb0IzaG9JOUJpZ2pWeHdaUXNHQmZPV1QyMVlqc2V5T0pHRFlfZ0xsR1NjaHRnVFlWdjZfbUwyOGVoMGNmVDBhOUdraWdQdlZMYXY1cEVVRU9XTEd4R1NfelJ6NzFPbGlVTXB3WllJbURZWkdOb0VqM0NxREdEcGs4bjJWd1dXanVnVHc?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Ceylon Daily News",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 136.16
+        },
+        {
+          "id": "sri-lanka-6ccf0672acee",
+          "title": "India defeat Sri Lanka by 65 runs to retain Women’s U19 Asia Cup title",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONFB6QkFTSVFvN3NQODJtcFZEWWQ1T09PNmpNNVZDQ2pRNDNSVXhhYnVDOEpKN0hoMmNoU0VQR3JBTjEyZTNlRDhYWEJZTEhqZVlsdnNEbVJ0WTFacHl1dk9GV2pvRXVSeHo5S0ZuZlBlUEc0WEExbHBReHZ5cXVsMUFmOHAyWk82TzYxWmxHNmZ5ekdwVzFZMjlVRTFIRnBxdkZtRUpGYVdkRHgwd0c1V3RYTVnSAbsBQVVfeXFMTVFQdlFyelhIN2tVeG55bFdsa2xTOVdoOVJLYm1raEUzcmJrYkVyWGtSU1ZWWGF6TzRlSHIyUmRMNTNkRmdScGpFdGhGTmZ6WmpDdVluMm9hdWNjY3ZOMDdqMEFMZjZQOU1RQnpVN1diYkxvOEtTdkVwRFk4VDY2ZjZrV3J6MnBwazNyZ20zTGVPWFdrR2ZfS1BubTVUSWJSRFpzWEtwLWtWM2xEbGNpSlQwVEdvby13MUJLNA?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "The Indian Express",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 119.85
+        },
+        {
+          "id": "sri-lanka-757c7701d59e",
+          "title": "Sri Lanka suffers foreign outflows from rupee bonds for ninth straight week",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHdDNWhUZHV5MDNwVmhOZmphLVZUWFZEZjl3bV9ERG5iSVhralFMZ2RrS0JsanVMZ0ZxRWJxYmtpcTAzcDlSVnlQNnhXNmx5UnpqS3FXSENMbG8yZHZ4X21rNE55bU90dXlWTXpYOTZldTBzRThJS1pxeVVwTUdBSjBCR09LRktkSl9iNHh5MFdWVWFhV0NHZTJScWhxUGJuQy1Gd2xWcVJVbnc?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "EconomyNext",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 109.8
         },
         {
           "id": "sri-lanka-c0864f49a5d8",
@@ -34,7 +78,18 @@ window.__DISTILL_FEED__ = {
           "source_label": "Britannica",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 148.27
+          "rank_score": 106.32
+        },
+        {
+          "id": "sri-lanka-5c17bd0a422b",
+          "title": "Legal challenges mount against Digital Economy Deputy Minister",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU05pbkNRdFEwR280d0pvOHBoU2ZnMWkyRldCeEJlZWo1anU5UnAtT1BwOHY2UDlMTjd4VDJrTGdBbmZMSi1ZWDBYc2V0ZmRpQkF0cFA1cUcybkRyc05ERHdmbjRoR0M5TXo4T1NMOFlTUF9qaFU1ZTNjTVUxVTF1ejNtMEJZbXNFZjdaV3YwdXF3RG1oLTVfLWpzYVh5QUtlTlF6V1V1M0o?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Sri Lanka Mirror",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 103.41
         },
         {
           "id": "sri-lanka-6b1071cb4e6b",
@@ -45,7 +100,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "The Indian Express",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 126.63
+          "rank_score": 98.35
         },
         {
           "id": "sri-lanka-d82789bcc2bb",
@@ -56,7 +111,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "The Indian Express",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 115.91
+          "rank_score": 97.49
         },
         {
           "id": "sri-lanka-bfebf33bae32",
@@ -67,29 +122,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "The Economic Times",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 114.87
-        },
-        {
-          "id": "sri-lanka-9b0fe5ddfafe",
-          "title": "Sri Lanka Customs achieves over 75-pct of December 2026 target in 16 days",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkxQWFFPS3JvQlI1c3VybnVHeGJwNnloYlF1N0VueHFzSHpzSTZ2ektmMm5pWEtXUzNPdFN6cmtkQ2R2MHdDNkM5elZtSmIzRWRpcXNSeHJUYmR1LVFFeEdyY0FPSmtnZHI0aFhtMTNHRzZ6NkJJeUVadG5PNzhrcF9sNGs0blFGejVFTjdfTklsR1h5TzgtX2NXRktxZ01MZ3RlZG5MOFo?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "EconomyNext",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 111.83
-        },
-        {
-          "id": "sri-lanka-d3e6cbbc8ff0",
-          "title": "What led to the conflict between Tamil militants and the Sri Lankan government?",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2x0TDJmZFhLQks2NVgxU25CNlN4dHpYaEtJWTg2NW9LZmVObmNLYUwwRlFjSVBVMTQtY0o5b3A5YlRNdUFjMWRWS0J3MEdEVUFGTUxRcy1HRi1NaXFIajFWbFNmckNWV2NRZ1cxa1kxclJBUlZyQzQ4aFZpc0JLLXYwYXlUNHhBdDd2b3VaS0hoU1ZzekV4YlYxcUh1VXhmQmxjeDZUQ1N4R1hBV1ZFZA?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Britannica",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 110.98
+          "rank_score": 96.31
         },
         {
           "id": "sri-lanka-c6bf7038ec4e",
@@ -100,18 +133,18 @@ window.__DISTILL_FEED__ = {
           "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 109.29
+          "rank_score": 95.06
         },
         {
-          "id": "sri-lanka-17109bd534cd",
-          "title": "Sri Lanka puts Central Bank Act changes on hold, defends independence as ‘pillar of strength’",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVdGU0Frd3kzZ2RsUTl0UXZaRE95ZjFvdWNnSUh1TjJqb2tPanFyT29DTnM4ZElpNXBQRElxOTBsaUxOLUhEOUcwc0dfMG4yOEo3b2Y3S0ppbU93ZS1CNTVMWEExQXpzdERtSHZQdms1OXUtM2JlVnljWENoV3B0X2JnYkNnalJiUW9EZDBsYWIzTVM3RHNYZUNOMnptNXRMZk1SYW5hem15OTBzX1oydW9PcHJWaEd6cC14eW1pYw?oc=5",
+          "id": "sri-lanka-9b0fe5ddfafe",
+          "title": "Sri Lanka Customs achieves over 75-pct of December 2026 target in 16 days",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkxQWFFPS3JvQlI1c3VybnVHeGJwNnloYlF1N0VueHFzSHpzSTZ2ektmMm5pWEtXUzNPdFN6cmtkQ2R2MHdDNkM5elZtSmIzRWRpcXNSeHJUYmR1LVFFeEdyY0FPSmtnZHI0aFhtMTNHRzZ6NkJJeUVadG5PNzhrcF9sNGs0blFGejVFTjdfTklsR1h5TzgtX2NXRktxZ01MZ3RlZG5MOFo?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
           "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 105.61
+          "rank_score": 94.18
         },
         {
           "id": "sri-lanka-09b7b2de8ac0",
@@ -122,51 +155,18 @@ window.__DISTILL_FEED__ = {
           "source_label": "Developing Telecoms",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 104.05
+          "rank_score": 93.76
         },
         {
-          "id": "sri-lanka-ad13145b6f9d",
-          "title": "Renewable energy road map puts billions in savings and investment opportunities in focus",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmgyR1NYRFZMNmhaWHNUWm9zWXplT0owLTkwOE5MYUNxT3hfRzRRLTdXV25wWTh1aFdoTi12TFJRY2llN1h5eGRCZFJVN2pDV2ZaNDdaMXlsOFFyaGtXd3kwYjcwWjV6NzZSWnRLMGViWnRXMlNaUVEyRy1xVVFoUUtxRjdrZ1RndVVzcHZUOGYxS01uVmlDR25NR3dxYUduSWhSc1NBa09kUzA?oc=5",
+          "id": "sri-lanka-d3e6cbbc8ff0",
+          "title": "What led to the conflict between Tamil militants and the Sri Lankan government?",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2x0TDJmZFhLQks2NVgxU25CNlN4dHpYaEtJWTg2NW9LZmVObmNLYUwwRlFjSVBVMTQtY0o5b3A5YlRNdUFjMWRWS0J3MEdEVUFGTUxRcy1HRi1NaXFIajFWbFNmckNWV2NRZ1cxa1kxclJBUlZyQzQ4aFZpc0JLLXYwYXlUNHhBdDd2b3VaS0hoU1ZzekV4YlYxcUh1VXhmQmxjeDZUQ1N4R1hBV1ZFZA?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
-          "source_label": "Island.lk",
+          "source_label": "Britannica",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 98.58
-        },
-        {
-          "id": "sri-lanka-9113ecd5c074",
-          "title": "CUBA urges Govt. to support local industry, SMEs",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3BTU1ZTN2NwMWhnWjA1MGpLS2lKbUtoOHNYVlo2SWdvazRlOUZQMzY2RTlObDJUUmRyV2lvMkd3dlVOQ3BCLVNHSVl2TE1hM3JNSjdQeWpYdVZrMnA3S3hMOFVZSDJBbU1pNFFJXzU5bDRUaXFyVGRpeUc1Y0EycDNvRVQ2c2tTM0FheVpR?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Daily FT",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 95.87
-        },
-        {
-          "id": "sri-lanka-5c6d7b478d91",
-          "title": "New digital system to vet public investment proposals",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0JvQnhra0Vvd1BuWngzcGwzNjBYR2FZT1Q0elRXSHlEUU5hclIzRzFnUXpJY3lRSFNJb3d2c1NLVWd3OFVPOUNMZ1F4WVc3UHM0VnFyR2ZfMUZtRXdwU2lWNzhoa19hNlB3NG1oa3NwU2FCVEdIeGJiYTFJMWI3bS1yZjhoZS1nLU5fakdGNWlmMkQt?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Daily FT",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 95.76
-        },
-        {
-          "id": "sri-lanka-a85da6b40f1f",
-          "title": "Solar developers warn of energy crisis by February",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZU90aldwejc4VkI2YUwxWmRRYjQxYXFrVWlBQTIxeTNCazJnemhlazFRdVhnOU9nckFpNjh3Z1FNTEdBYjlzWkYtWFp0YXBpemxMVVFndlFNQ1pZRlRYclI3YjdTUkR2VFZwNE5sTV95cXY0X3dBN2VFZW56a3BfM1lhcmJOX1BJSzJlT05PTXcwZU0?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Daily FT",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 94.67
+          "rank_score": 92.58
         }
       ]
     },
@@ -177,52 +177,64 @@ window.__DISTILL_FEED__ = {
       "description": "Frontier and local LLMs, quantization, inference compilers, multimodal architectures, and machine learning research.",
       "items": [
         {
-          "id": "hn-50971112",
-          "title": "Don't pay Claude API rates",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "discussion_url": "https://news.ycombinator.com/item?id=50971112",
-          "discussion_label": "HN (274)",
+          "id": "hn-50984048",
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "discussion_url": "https://news.ycombinator.com/item?id=50984048",
+          "discussion_label": "HN (58)",
           "source_kind": "hn",
-          "source_label": "lukasschwab.me",
+          "source_label": "cnbc.com",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 475.22
+          "rank_score": 443.52
         },
         {
-          "id": "hn-50966598",
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-          "url": "https://github.com/the-shop/mitnc",
-          "discussion_url": "https://news.ycombinator.com/item?id=50966598",
-          "discussion_label": "HN (425)",
+          "id": "hn-50984235",
+          "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "discussion_url": "https://news.ycombinator.com/item?id=50984235",
+          "discussion_label": "HN (68)",
           "source_kind": "hn",
-          "source_label": "github.com",
+          "source_label": "ey.com",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 450.23
+          "rank_score": 421.89
         },
         {
-          "id": "hn-50972876",
-          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash - 812 token/s",
-          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "discussion_url": "https://news.ycombinator.com/item?id=50972876",
-          "discussion_label": "HN (39)",
+          "id": "hn-50980867",
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "discussion_url": "https://news.ycombinator.com/item?id=50980867",
+          "discussion_label": "HN (173)",
           "source_kind": "hn",
-          "source_label": "compute.cheap",
+          "source_label": "paul.koeck.dev",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 420.58
+          "rank_score": 417.98
         },
         {
-          "id": "hn-50970919",
-          "title": "SSHush - a policy-aware SSH agent",
-          "url": "https://sshu.sh/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50970919",
-          "discussion_label": "HN (13)",
+          "id": "hn-50984133",
+          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50984133",
+          "discussion_label": "HN (73)",
           "source_kind": "hn",
-          "source_label": "sshu.sh",
+          "source_label": "reuters.com",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 285.41
+          "rank_score": 414.76
+        },
+        {
+          "id": "hn-50982646",
+          "title": "Mixture-of-Loops Transformer",
+          "url": "https://arxiv.org/abs/2611.34923",
+          "discussion_url": "https://news.ycombinator.com/item?id=50982646",
+          "discussion_label": "HN (2)",
+          "source_kind": "hn",
+          "source_label": "arxiv.org",
+          "category_id": "ai-agents",
+          "summary": "",
+          "rank_score": 289.06
         },
         {
           "id": "reddit-MachineLearning-1ymmzib",
@@ -234,7 +246,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "They should be released by AoE on 16 Dec. Time now is time.is At the time of posting, it could officially be any time in the next \\~13 hours. However, it seems common these days for the decisions to be up to 24 hours late. It's sometimes been...",
-          "rank_score": 149.45
+          "rank_score": 137.28
         },
         {
           "id": "reddit-MachineLearning-1yn4lat",
@@ -246,7 +258,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "Returned from NeurIPS and really don't like a whole wave of work rebranding human-in-the-loop as LLM-in-the-loop. When something works, you can automate a pipeline; when something doesn't work, you can benchmark on this task; then you can LoRA...",
-          "rank_score": 147.4
+          "rank_score": 132.98
         },
         {
           "id": "reddit-MachineLearning-1ymn6dc",
@@ -258,7 +270,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "Weight space programming is essentially gene editing for LLMs, but this kind of math is heavy for an LLM to get right all the time. Results have been decent but not great. So we asked what happens when you give it a toolkit with all the math...",
-          "rank_score": 116.84
+          "rank_score": 107.31
         },
         {
           "id": "reddit-MachineLearning-1ymwi7e",
@@ -270,19 +282,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "MLSys 2027 authors have started receiving rejection emails following a newly introduced “Rapid Assessment” round. According to a decision email sent to MLSys 2027 authors: * Submissions nearly tripled compared to last year. * The committee could...",
-          "rank_score": 103.55
-        },
-        {
-          "id": "arxiv-cs-AI-arxiv.org",
-          "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-          "url": "https://arxiv.org/abs/arxiv.org",
-          "discussion_url": "https://arxiv.org/pdf/arxiv.org",
-          "discussion_label": "PDF",
-          "source_kind": "arxiv",
-          "source_label": "arXiv:cs.AI (Umair Nawaz et al.)",
-          "category_id": "ai-agents",
-          "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is...",
-          "rank_score": 96.2
+          "rank_score": 94.32
         },
         {
           "id": "reddit-MachineLearning-1yn0jqw",
@@ -294,7 +294,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "​ Hi everyone! I've received an offer for an AI/ML internship at BlackRock and will be joining next summer. I'd love to hear from people who have previously interned or worked in AI/ML roles at BlackRock or similar financial institutions. I'm...",
-          "rank_score": 82.05
+          "rank_score": 74.35
         },
         {
           "id": "reddit-LocalLLaMA-1yn720p",
@@ -306,7 +306,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/LocalLLaMA",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 68.4
+          "rank_score": 61.56
         },
         {
           "id": "reddit-MachineLearning-1yn1pxj",
@@ -318,7 +318,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/MachineLearning",
           "category_id": "ai-agents",
           "summary": "I continued my experiments with Qwen4-35B-A3B, leaving the architecture untouched (I added loops in my prior research) and running 7 controlled RL arms (80 steps, LoRA r=16, identical prompts) to reproduce a few recent RL papers and see what...",
-          "rank_score": 72.33
+          "rank_score": 65.45
         }
       ]
     },
@@ -329,18 +329,6 @@ window.__DISTILL_FEED__ = {
       "description": "DSP algorithms, spectral analysis, EEG/biomedical signals, wireless communications, antennas, and electromagnetics.",
       "items": [
         {
-          "id": "hn-50968353",
-          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-          "url": "https://news.ycombinator.com/item?id=50968353",
-          "discussion_url": "",
-          "discussion_label": "HN (407)",
-          "source_kind": "hn",
-          "source_label": "news.ycombinator.com",
-          "category_id": "dsp-comms",
-          "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some...",
-          "rank_score": 457.76
-        },
-        {
           "id": "reddit-RTLSDR-1ymibut",
           "title": "SDR32 - A Modern RTL-SDR Alternative",
           "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
@@ -350,7 +338,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
           "summary": "",
-          "rank_score": 157.37
+          "rank_score": 144.98
         },
         {
           "id": "reddit-DSP-1yk205q",
@@ -362,7 +350,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "A follow-up to yesterday's chirplet post. The adaptive chirplet transform breaks a signal into Gaussian-windowed chirps, and every version since Mann and Haykin's 1995 paper has kept the symmetric Gaussian envelope. We ran an evolutionary search...",
-          "rank_score": 129.52
+          "rank_score": 123.62
         },
         {
           "id": "reddit-DSP-1ykjvd6",
@@ -374,7 +362,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "Hi ! Fosi Audio here - this is our official account. We're an audio hardware brand: desktop DACs, headphone amps, and more recently gaming audio gear. We're hosting a text AMA on Dec 16 with Eric Chen, our product manager for gaming audio...",
-          "rank_score": 116.44
+          "rank_score": 110.6
         },
         {
           "id": "reddit-RTLSDR-1ylz5ll",
@@ -386,7 +374,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
           "summary": "Here's the installer : filebin.net Please share your feedback on the beta 1.0 so my AI can learn from it! It's made mainly for my own use, but if anyone wants to try it, feel free. And if you hate AI apps, please just move on without leaving any...",
-          "rank_score": 114.67
+          "rank_score": 106.91
         },
         {
           "id": "reddit-RTLSDR-1ylwpeq",
@@ -398,7 +386,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
           "summary": "Hey all, I'm working on an aviation project that uses live ATC audio, and I'm looking for people who already run an airband receiver (RTL-SDR, RTLSDR-Airband, a scanner, etc.) near a major airport. Mainly interested in \\*\\*JFK, LAX, ATL, ORD and...",
-          "rank_score": 107.53
+          "rank_score": 100.38
         },
         {
           "id": "reddit-DSP-1yktb2z",
@@ -410,7 +398,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/DSP",
           "category_id": "dsp-comms",
           "summary": "Ive seen people say phasers are also comb filters but I was just googling around and turns out some sources says phasers are all pass filters and flangers are true comb filters. What Im confused on is, aren't both (APF and CF) delaying the...",
-          "rank_score": 104.73
+          "rank_score": 99.22
         },
         {
           "id": "reddit-RTLSDR-1ylhi17",
@@ -422,43 +410,19 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
           "summary": "gergltd.com I would love feedback on this.",
-          "rank_score": 102.4
+          "rank_score": 96.15
         },
         {
-          "id": "reddit-RTLSDR-1ymgeb2",
-          "title": "Built a 5-layer encrypted ultrasonic modem",
-          "url": "https://i.redd.it/7214lqsvpy7i1.png",
-          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1ymgeb2/built_a_5layer_encrypted_ultrasonic_modem/",
-          "discussion_label": "7 comments",
-          "source_kind": "reddit",
-          "source_label": "r/RTLSDR",
+          "id": "arxiv-eess-SP-arxiv.org",
+          "title": "MMSE-based Channel Conversion Across Zak-OTFS Configurations",
+          "url": "https://arxiv.org/abs/arxiv.org",
+          "discussion_url": "https://arxiv.org/pdf/arxiv.org",
+          "discussion_label": "PDF",
+          "source_kind": "arxiv",
+          "source_label": "arXiv:eess.SP (Faraz Barati et al.)",
           "category_id": "dsp-comms",
-          "summary": ">Built a 5-layer encrypted ultrasonic modem in the browser (17.5-19.5 kHz sound waves, no Wi-Fi or Bluetooth). > >In the waterfall, the thin orange line is a live 18 kHz jammer and the wide cyan band is my encrypted message sweeping across the...",
-          "rank_score": 97.21
-        },
-        {
-          "id": "reddit-DSP-1ym7qp7",
-          "title": "Looking for space-related project ideas",
-          "url": "https://www.reddit.com/r/DSP/comments/1ym7qp7/looking_for_spacerelated_project_ideas/",
-          "discussion_url": "",
-          "discussion_label": "2 comments",
-          "source_kind": "reddit",
-          "source_label": "r/DSP",
-          "category_id": "dsp-comms",
-          "summary": "I'm a final-year Computer Science undergrad, and after graduation I'm planning to pursue a Master's in Computer/Telecommunications Engineering focused on the space sector. I haven't been coding as heavily as I'd like lately, so I want to...",
-          "rank_score": 95.88
-        },
-        {
-          "id": "reddit-DSP-1yn1vww",
-          "title": "hase coherence is the limiting factor for multi-channel SDR beamforming",
-          "url": "https://v.redd.it/hzfml1gl548i1",
-          "discussion_url": "https://www.reddit.com/r/DSP/comments/1yn1vww/hase_coherence_is_the_limiting_factor_for/",
-          "discussion_label": "3 comments",
-          "source_kind": "reddit",
-          "source_label": "r/DSP",
-          "category_id": "dsp-comms",
-          "summary": "For digital beamforming, direction finding and phased array signal processing, raw channel count means little without consistent phase relationships across all receivers and transmitters. Clock distribution and phase repeatability after...",
-          "rank_score": 88.32
+          "summary": "Zak-transform-based orthogonal time frequency space (Zak-OTFS) modulation is a recently discovered waveform that is stable in dynamic environments for both communication and sensing. Zak-OTFS is really a family of waveforms, depending on the choice of...",
+          "rank_score": 95.92
         },
         {
           "id": "reddit-RTLSDR-1ykj5oa",
@@ -470,7 +434,43 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/RTLSDR",
           "category_id": "dsp-comms",
           "summary": "I started playing with an RTL-SDR (RTL2832U + R820T) and dump1090 and logged everything my receiver saw over 23 hours near Almaty. Here's what came out of it. **Setup** * RTL2832U + R820T dongle, \\[ANTENNA: describe yours\\], indoors /...",
-          "rank_score": 94.59
+          "rank_score": 89.87
+        },
+        {
+          "id": "reddit-DSP-1ym7qp7",
+          "title": "Looking for space-related project ideas",
+          "url": "https://www.reddit.com/r/DSP/comments/1ym7qp7/looking_for_spacerelated_project_ideas/",
+          "discussion_url": "",
+          "discussion_label": "2 comments",
+          "source_kind": "reddit",
+          "source_label": "r/DSP",
+          "category_id": "dsp-comms",
+          "summary": "I'm a final-year Computer Science undergrad, and after graduation I'm planning to pursue a Master's in Computer/Telecommunications Engineering focused on the space sector. I haven't been coding as heavily as I'd like lately, so I want to...",
+          "rank_score": 88.87
+        },
+        {
+          "id": "reddit-DSP-1ykv69o",
+          "title": "FFT running on the zedboard",
+          "url": "https://v.redd.it/v1ncjasvn97i1",
+          "discussion_url": "https://www.reddit.com/r/DSP/comments/1ykv69o/fft_running_on_the_zedboard/",
+          "discussion_label": "3 comments",
+          "source_kind": "reddit",
+          "source_label": "r/DSP",
+          "category_id": "dsp-comms",
+          "summary": "",
+          "rank_score": 80.32
+        },
+        {
+          "id": "reddit-RTLSDR-1ymgeb2",
+          "title": "Built a 5-layer encrypted ultrasonic modem",
+          "url": "https://i.redd.it/7214lqsvpy7i1.png",
+          "discussion_url": "https://www.reddit.com/r/RTLSDR/comments/1ymgeb2/built_a_5layer_encrypted_ultrasonic_modem/",
+          "discussion_label": "7 comments",
+          "source_kind": "reddit",
+          "source_label": "r/RTLSDR",
+          "category_id": "dsp-comms",
+          "summary": ">Built a 5-layer encrypted ultrasonic modem in the browser (17.5-19.5 kHz sound waves, no Wi-Fi or Bluetooth). > >In the waterfall, the thin orange line is a live 18 kHz jammer and the wide cyan band is my encrypted message sweeping across the...",
+          "rank_score": 89.65
         }
       ]
     },
@@ -490,7 +490,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "Are they preparing to build their own chips?",
-          "rank_score": 176.17
+          "rank_score": 162.91
         },
         {
           "id": "reddit-FPGA-1yltffj",
@@ -502,7 +502,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "I know I chose this but RTL is really fking me up, is it typical among FPGA engineers to need a couple of days just to get their head around a one design? I need to know for my sanity whether this is suppose to be this difficult or am I just...",
-          "rank_score": 159.45
+          "rank_score": 149.07
         },
         {
           "id": "reddit-electronics-1ylrfid",
@@ -514,7 +514,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/electronics",
           "category_id": "embedded-control",
           "summary": "",
-          "rank_score": 144.93
+          "rank_score": 135.6
         },
         {
           "id": "reddit-FPGA-1ymsv2n",
@@ -526,7 +526,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "Hey everyone, I'm a final-year ECE student (2027 graduate) currently looking for internship and full-time opportunities in RTL Design and Design Verification. I know how difficult it can be to find opportunities in the semiconductor industry as a...",
-          "rank_score": 144.08
+          "rank_score": 131.73
         },
         {
           "id": "reddit-ControlTheory-1ylss3s",
@@ -538,7 +538,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "Hi guys. Over the last few years I have started taking mathematics extremely seriously. Building my own frameworks, and actually applying them to all sorts of problems. Trying, failing, sometimes succeeding. But I always have had trouble with...",
-          "rank_score": 136.13
+          "rank_score": 127.3
         },
         {
           "id": "reddit-FPGA-1ylo4q2",
@@ -550,7 +550,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "I'm considering electronic engineering and trying to understand how people get their first FPGA job. If AI takes over more of the routine testbench writing, what would you give a new grad while they learn the design? Would your team still take on...",
-          "rank_score": 130.38
+          "rank_score": 122.14
         },
         {
           "id": "reddit-FPGA-1ymbp8z",
@@ -562,7 +562,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/FPGA",
           "category_id": "embedded-control",
           "summary": "I am digging in to support a 20+ year old MaxPlusII project primarily comprised of AHDL modules (uncommented code) and a spaghetti top level diagram... Comparing this and pin assignments to schematics to reverse-engineer the functionality of the...",
-          "rank_score": 121.1
+          "rank_score": 111.97
         },
         {
           "id": "reddit-ControlTheory-1ymnlpr",
@@ -574,7 +574,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "Dear controllers, I have seen a lot of talk about how power electronics one of the best fields to get into for the future. This and motor controls seem like really interesting areas to exploire and EV's/renewables seem like a great industry to...",
-          "rank_score": 120.05
+          "rank_score": 110.22
         },
         {
           "id": "reddit-ControlTheory-1yl5sw1",
@@ -586,7 +586,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "Hi! First time posting here so I hope this is where it belongs, **For context**: I’m a ME student, and after taking a controls class alongside signals this semester I’ve been looking into controls engineering as a direction. For my signals final...",
-          "rank_score": 113.95
+          "rank_score": 107.56
         },
         {
           "id": "reddit-ControlTheory-1ylen9w",
@@ -598,7 +598,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "Hey everyone, I’m currently building my own FOC controller (firmware and pcb) and I would like some advice with current loop tuning. I am going for double pole placement to tune the PIs, and I am wondering if there is an empirical rule, or a rule...",
-          "rank_score": 93.3
+          "rank_score": 87.72
         },
         {
           "id": "reddit-ControlTheory-1ymp7be",
@@ -610,7 +610,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/ControlTheory",
           "category_id": "embedded-control",
           "summary": "I have 3 weeks to find a dissertation topic but I’m kinda lost on what to do exactly. I’m an MSc Control and Automation student and I have an undergraduate degree in EE. Any ideas would really help.",
-          "rank_score": 93.25
+          "rank_score": 85.52
         },
         {
           "id": "reddit-electronics-1ylr7qv",
@@ -622,7 +622,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "r/electronics",
           "category_id": "embedded-control",
           "summary": "",
-          "rank_score": 57.84
+          "rank_score": 54.12
         }
       ]
     },
@@ -633,148 +633,148 @@ window.__DISTILL_FEED__ = {
       "description": "High-signal Hacker News engineering deep-dives, C++/Rust/Python performance, operating systems, and architecture.",
       "items": [
         {
-          "id": "hn-50965083",
-          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "discussion_url": "https://news.ycombinator.com/item?id=50965083",
-          "discussion_label": "HN (758)",
+          "id": "hn-50983207",
+          "title": "Goodbye, Anthropic",
+          "url": "https://verne.sh/goodbye-anthropic/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50983207",
+          "discussion_label": "HN (389)",
+          "source_kind": "hn",
+          "source_label": "verne.sh",
+          "category_id": "systems-pulse",
+          "summary": "",
+          "rank_score": 507.04
+        },
+        {
+          "id": "hn-50983734",
+          "title": "Anthropic's developer backlash has officially broken a GitHub record",
+          "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+          "discussion_url": "https://news.ycombinator.com/item?id=50983734",
+          "discussion_label": "HN (181)",
           "source_kind": "hn",
           "source_label": "twitter.com",
           "category_id": "systems-pulse",
-          "summary": "See also twitter.com",
-          "rank_score": 450.48
+          "summary": "",
+          "rank_score": 469.69
         },
         {
-          "id": "hn-50972208",
-          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-          "discussion_url": "https://news.ycombinator.com/item?id=50972208",
-          "discussion_label": "HN (125)",
+          "id": "hn-50983657",
+          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+          "discussion_url": "https://news.ycombinator.com/item?id=50983657",
+          "discussion_label": "HN (127)",
           "source_kind": "hn",
-          "source_label": "alphaxiv.org",
-          "category_id": "systems-pulse",
-          "summary": "github.com",
-          "rank_score": 439.6
-        },
-        {
-          "id": "hn-50972693",
-          "title": "Claudnt: A chatbot that refuses every request",
-          "url": "https://www.daniellitt.com/research-preview/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50972693",
-          "discussion_label": "HN (33)",
-          "source_kind": "hn",
-          "source_label": "daniellitt.com",
+          "source_label": "danclark.org",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 435.66
+          "rank_score": 460.19
         },
         {
-          "id": "hn-50965782",
-          "title": "1Password to stop using Linux devices after fake job interview led to breach",
-          "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-          "discussion_url": "https://news.ycombinator.com/item?id=50965782",
-          "discussion_label": "HN (282)",
+          "id": "hn-50984921",
+          "title": "Anthropic designed Rattle to prevent ML research",
+          "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+          "discussion_url": "https://news.ycombinator.com/item?id=50984921",
+          "discussion_label": "HN (50)",
           "source_kind": "hn",
-          "source_label": "theregister.com",
+          "source_label": "twitter.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 376.92
+          "rank_score": 436.13
         },
         {
-          "id": "hn-50965110",
-          "title": "What code looks like when you're blind",
-          "url": "https://quin.fyi/posts/what-code-looks-like.html",
-          "discussion_url": "https://news.ycombinator.com/item?id=50965110",
-          "discussion_label": "HN (38)",
+          "id": "hn-50977627",
+          "title": "Ask HN: What are your predictions for 2027?",
+          "url": "https://news.ycombinator.com/item?id=50977627",
+          "discussion_url": "",
+          "discussion_label": "HN (1027)",
           "source_kind": "hn",
-          "source_label": "quin.fyi",
+          "source_label": "news.ycombinator.com",
           "category_id": "systems-pulse",
-          "summary": "",
-          "rank_score": 322.99
+          "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: news.ycombinator.com 2025: news.ycombinator.com 2024: news.ycombinator.com 2023: news.ycombinator.com 2022: news.ycombinator.com 2021:...",
+          "rank_score": 427.75
         },
         {
-          "id": "hn-50967977",
-          "title": "Brilliant computer chip Diné weaving",
-          "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-          "discussion_url": "https://news.ycombinator.com/item?id=50967977",
-          "discussion_label": "HN (19)",
+          "id": "hn-50976255",
+          "title": "Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic",
+          "discussion_url": "https://news.ycombinator.com/item?id=50976255",
+          "discussion_label": "HN (613)",
           "source_kind": "hn",
-          "source_label": "righto.com",
+          "source_label": "github.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 313.18
+          "rank_score": 417.44
         },
         {
-          "id": "hn-50969998",
-          "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-          "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50969998",
-          "discussion_label": "HN (23)",
+          "id": "hn-50984976",
+          "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+          "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+          "discussion_url": "https://news.ycombinator.com/item?id=50984976",
+          "discussion_label": "HN (41)",
           "source_kind": "hn",
-          "source_label": "resident.ngo",
+          "source_label": "tbsnews.net",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 295.36
+          "rank_score": 391.07
         },
         {
-          "id": "hn-50961166",
-          "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-          "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-          "discussion_url": "https://news.ycombinator.com/item?id=50961166",
-          "discussion_label": "HN (125)",
+          "id": "hn-50982994",
+          "title": "Hacks went exponential in 2026 - CVEs hit a 32x pace",
+          "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+          "discussion_url": "https://news.ycombinator.com/item?id=50982994",
+          "discussion_label": "HN (89)",
           "source_kind": "hn",
-          "source_label": "theguardian.com",
+          "source_label": "petervijeh.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 292.78
+          "rank_score": 390.85
         },
         {
-          "id": "hn-50969462",
-          "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-          "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-          "discussion_url": "https://news.ycombinator.com/item?id=50969462",
-          "discussion_label": "HN (7)",
+          "id": "hn-50983461",
+          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+          "discussion_url": "https://news.ycombinator.com/item?id=50983461",
+          "discussion_label": "HN (43)",
           "source_kind": "hn",
-          "source_label": "en.ara.cat",
+          "source_label": "tokyobrief.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 288.15
+          "rank_score": 369.8
         },
         {
-          "id": "hn-50967788",
-          "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-          "discussion_url": "https://news.ycombinator.com/item?id=50967788",
-          "discussion_label": "HN (8)",
+          "id": "hn-50979750",
+          "title": "A 17 year old macOS bug",
+          "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+          "discussion_url": "https://news.ycombinator.com/item?id=50979750",
+          "discussion_label": "HN (21)",
           "source_kind": "hn",
-          "source_label": "manifold.security",
+          "source_label": "blog.yossarian.net",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 267.49
+          "rank_score": 319.86
         },
         {
-          "id": "hn-50967415",
-          "title": "Precision Clock XL",
-          "url": "https://mitxela.com/projects/precision_clock_xl",
-          "discussion_url": "https://news.ycombinator.com/item?id=50967415",
-          "discussion_label": "HN (6)",
+          "id": "hn-50979538",
+          "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+          "url": "https://luxir.org/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50979538",
+          "discussion_label": "HN (20)",
           "source_kind": "hn",
-          "source_label": "mitxela.com",
+          "source_label": "luxir.org",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 262.01
+          "rank_score": 301.07
         },
         {
-          "id": "hn-50955613",
-          "title": "City Wikis could make the internet kinda fun again",
-          "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-          "discussion_url": "https://news.ycombinator.com/item?id=50955613",
-          "discussion_label": "HN (64)",
+          "id": "hn-50975293",
+          "title": "40C3 - Schedule Calendar",
+          "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50975293",
+          "discussion_label": "HN (44)",
           "source_kind": "hn",
-          "source_label": "weirdgloop.org",
+          "source_label": "fahrplan.events.ccc.de",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 254.02
+          "rank_score": 295.31
         }
       ]
     }
