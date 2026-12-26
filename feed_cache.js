@@ -2,11 +2,11 @@
 window.__DISTILL_FEED__ = {
   "site_title": "Distill",
   "site_subtitle": "Personal technical, research, and Sri Lanka ecosystem reader",
-  "fetched_at_iso": "2026-12-25T11:28:37.753339+05:30",
-  "fetched_at_slst": "2026-12-25 11:28:37 SLST",
-  "fetch_duration_seconds": 8.63,
-  "wire_kb": 214.5,
-  "total_items": 27,
+  "fetched_at_iso": "2026-12-26T11:21:40.663375+05:30",
+  "fetched_at_slst": "2026-12-26 11:21:40 SLST",
+  "fetch_duration_seconds": 8.59,
+  "wire_kb": 197.5,
+  "total_items": 34,
   "categories": [
     {
       "id": "sri-lanka",
@@ -14,6 +14,72 @@ window.__DISTILL_FEED__ = {
       "short_title": "Sri Lanka",
       "description": "Local engineering companies (WSO2, Sysco LABS, LSEG, Zone24x7, Vega, CodeGen), digital economy policy, TRCSL, PUCSL/CEB energy grid, and R&D.",
       "items": [
+        {
+          "id": "sri-lanka-ec457b92b70c",
+          "title": "India and Sri Lanka resume ETCA trade talks stalled since 2024",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOemJMUFY5SmdLbS16anBXcm04cDRhaF9QcGNGUGt1ZFVkQTc1MU5qV1Z1VlVsVW9oN2pGOGlOVFp2dWF0dkY4YWJnc1B2QTBiY1pZRFFPdVBuMDJidGwzN0w1UzhiZVplcE5oRmJKZU5PYmdXQkl2T2dhbWdXeEFVLWFpYVRVb3JwWDB1cm03UFQ1U1dKcmxZTnJBQ2hwQlN5TVZ1OERXUnRCOE1pNG5MNWZtNkkxX2NSd1ppYlp6U0VSTXVSZmdfd3JPeHpWTGt3WVp5NzJqY3JpLU1JcGtSelo4T1haNWRWaVNz?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Decode Civils",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 147.5
+        },
+        {
+          "id": "sri-lanka-c8263fed59a4",
+          "title": "How does Sri Lanka’s executive president share responsibilities with Parliament?",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMWxmdlNxNHQ3LTE4WV91dHRCR1BMVTZTcUtfRVczblp2SUJyUjh0SjF1V2JOdjhVaktVbThOYWxERzR2NWJxNjhuV0JOaEhhaHNpNktHMEJGc01KS1Rsc3F1VzFTX1Q3NFVhSTZVME95cEtQWk5qVkhMbDJDZUszTF9RQjdaOUtLcFRERlRxWS1qT0E3cDk3dUY3UjlGN2VMN0IwZTlWb3BvWHBReWpibQ?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Britannica",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 137.73
+        },
+        {
+          "id": "sri-lanka-91adcf83240b",
+          "title": "Which religions are most closely associated with Sri Lanka’s Sinhalese and Tamil communities?",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUV9aZTZua3JtWXp6XzNmU1VKUFNaZWd6YXhobUJLSHZHTmJDUVB4RGVZU2VGY1VLMmpublREb2NUN2UwbUlLRzBZN29kYjdoVzdyQnFWUEtjSF9aQkNJbkpPbzd3TzlYdV9iV0FuYTBXLS1RWWZpajZYNklIeW44a0x2N2xqMTMtNW9GdlFTeFlpNHZOc0JnT2pIT2R6MjlFSTZjZHRWWlZZZEpWR1dFY0lQTTU5R0w2dzJCRWVIWU51UQ?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Britannica",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 135.23
+        },
+        {
+          "id": "sri-lanka-4528cdce96d6",
+          "title": "Which international organizations did Sri Lanka join after independence?",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLTh2eUF0OU1fVGd6eGFKMEo5eE9XMTYtdWRLZ3pfeWZYdzVxd01HWmZ4aTR6ZUNfUDQzWVdGdHllaG9GWTBhRUgtZWltb085RnNTY1g1cDBqS0tRQVV1c2N5UkxGSmUtV1JBbGQ1Q09xM1prLVk2T19sRXUzaWpuamxoWlY5UTlaNWozOXltdHRyYVdBa3RQMjdMTFBqT3lsTjQwa2FnVQ?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Britannica",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 134.73
+        },
+        {
+          "id": "sri-lanka-89e1bec73480",
+          "title": "Which agricultural crops are most important to Sri Lanka’s economy?",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3ctOS1oczlIbHFJZU5XSFNhWHVtS0hERVQyZjBYZDFBN3hRTFVrT3JIYTFkMmt6MElkX3hnM2FacGdWejhlRkZmbEhLM3UzUlVPWmdEQWxwejRKY0ZsMXk4azY0bXZwTGlJWXVST3B0TmJCVlRKSU5QdmFhcGRkb1N1NXVLRTIwMXNuTzFfYnpNcGlPZkV6aVZIVHlwX2s?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Britannica",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 133.73
+        },
+        {
+          "id": "sri-lanka-033d97a2d831",
+          "title": "Sri Lanka’s Energy Future Advancing Renewable Energy and Strengthening the India-Sri Lanka Partnership - Daily Mirror",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNDNXQ3JCYVRXcENxN2NPN0Z2d25mVDQyb21BV3ZaTUN6Y2ZIN01JQzV5SU1DdXRYR2FaaXRYelNzT1pHMXZFYUtxQjk0TXZNVWwwNDZ5SHA2ZDd0bmdIbVpNLWUtZXhNS1pHSzU5cktHajZDalRMbkRlc1RrSDN0d3BLTTNOTXhSZW51VVJsV2llOThPVmw0TlcycmpWT0d3OUktZnZYQW85UjFUa2NXdkxCakR6eHRXSDNoaGN1TEEzT3ZndnpLM2I4MkNnV2tQV0c1MExfX0RSeWJ2anM4bFBkN1VMREU?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Sri Lanka",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 111.5
+        },
         {
           "id": "sri-lanka-7e9f9574a3d6",
           "title": "Sri Lanka trains exporters to comply with new EU packaging rules",
@@ -23,29 +89,18 @@ window.__DISTILL_FEED__ = {
           "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 143.46
+          "rank_score": 101.3
         },
         {
-          "id": "sri-lanka-68799d20d28c",
-          "title": "BlackRock’s chief billionaire Larry Fink enjoys Sri Lanka in private visit",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRmVlV2pmbk9UbTV1Znk2RE9CMnEydW1USm9KMTVnaHczS2NEOS0tT2doeHNrX1haNW1CZ3hyeTlZa0FkWFRORkxqd2hoOEpma2hCN29Fa2dkX240RF80S3Nvb1ZOUEVnNEZud2ZhNENpblI1Yjk5S05XV2hnYWZwMVZlTkxBaUNBZE11VERzMnF4LWhETkNLQ0EtUS1oYTF4LVhJZnNyYThiSm8zTEhtdTdZMA?oc=5",
+          "id": "sri-lanka-a8933957c76e",
+          "title": "Why did Kishan not come out to the field during India vs Sri Lanka 2nd innings",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0d4MFRBWW80QTZaNWstUDIybkEyZmtjWlRwbTN5ZkFTNDhlZEh6WVBQYllpU00xS2xnNkZqS3g5TjJVRm90ZEN0d0cwaXBZdDJyZTFkbVU1QUZ6bk9OQi1oS2liUHkwMkY2aUV3eWk0c2REcklvWFZUZEtCRjNTbjQ1Q0lOeDBwMDMyYlRLc2ZOTHpCX0pxbXdHQnVnMUthMURNeFJrSi1UX3ZCaFlHc1RXaHPSAbsBQVVfeXFMTkFpMlhVcGRGSHpQcjF0WDNFNndfcnFKazdxTk9ld3ZFVXlXV2dZYVJZLWVtQ0ZUcENKSzAzQjBlTzJ6eEJfQmRxWXZZZWx6TUU4eDJ1ZFFvRWZOREFxV2wxLXpuTGxsQmhKYkpEWEdsbU9zU1BsdnMzVU1ieWNfTFBLazJjZWx3ZXlGaTVhNWZnbThCWERhbnJvcE9zYVl5REtiRFFlVFVvdUxIc1c2R25xbEkxN3VfMWNYQQ?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
-          "source_label": "Daily FT",
+          "source_label": "The Indian Express",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 110.83
-        },
-        {
-          "id": "sri-lanka-b63d3cbda447",
-          "title": "XPENG showcases AI and robotics innovations as Evolution Auto represents Sri Lanka at Global Summit",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczdoS2pHTjYwOWFTNm5BZEZMSkJyT3RrSFdET25CSFdGY1RwNnowaVFPa0JPSTVySkVJWkdHazRDWWJQRHpjYVUxb3gtMWFPLWVzOWhSdW8yQ2hBTnNaS1BsSWtIeUxJVkgzb3JaU2J2bjk3Q19mVWJOYlFJTW1uTm1IUllObVBTdndEY0NGRGNjX2txQm9MODVZX01hYm1LZlYydXdQSWpEc2RMRGgzMDUwcW9ZdEtmUUhYa1VoLXJXU1BfeTFTZ1g5QnJraEpMT3E2US1FVG9lYlQ1cl9LRW9hZnc?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Magzter",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 109.39
+          "rank_score": 99.26
         },
         {
           "id": "sri-lanka-35089bb3fdec",
@@ -56,40 +111,40 @@ window.__DISTILL_FEED__ = {
           "source_label": "Ceylon Daily News",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 107.15
+          "rank_score": 96.08
         },
         {
-          "id": "sri-lanka-d33913d36474",
-          "title": "Tamil Nadu to Sri Lanka in 28 minutes: 30-km road bridge between Dhanushkodi and Talaimannar gets Parliame",
-          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPRjlSV0t5emdLM2JnZzdIQzJvNVlrOGQtM2p1d3RwbUo2Um92QXRYQ0JRaDNZdVdia240X3ZGOG80emNUaWxpcDdPQ2hWYk9DeHRTUHR5ZWxVVk1Kdkg2YWZleXJ4Y2FGbDlNTlJ2MUQzNUhwT3VHcU9FUlhkV1p6M0c0Q2RLMURuTGMtTEhYSTBlT2xVZHRGenNnOHFOR0lsa3N6MXc1eThPRVhnUWlyNWNWVGg4WEE0bF9qVFl0MzA5WTlPMDV5R2QtQldtMnBDSVdYU2RqZEluMnNNaGszbTIyZGVvR2kxSlk2Yi1SUVliN2pwVThXYTlDLThzM0JyT3E1eFltN2tkTGlMMS00SGp6Xy0zQkZrSHIyVTBzNGJWc3luUjU1Yk5WeWJNZ2NTU0tPQkFOWmd4dERQeTBURnJwam9ndzRDc1lnc3dHTWtBQ3pPR1llR05YMi0wRHM2WmltN2IxdmpaNzEzbnZOdEtScHJ0SWNYMF9r0gGAA0FVX3lxTE1uSlRlMlkwdVdXQWZabFhjWDBpSll1b2pReHB1dUxsU2RxTndtVndaODZ2WUNkcW5uZDlkMlFVSW1UX19ST3MxR1RqN3liOHRIYlY5TmpIWjZOUWswV2tqQXZ4VUpaNi1EWXc3bXRqMzY4amFNeHpnRXVYR1B5blUxZkxKZkNEdUhKVl81SGhHQko1YUxCVXg0Z0xKaDhweE9uQmdFRDRxdFc4U05mekViRDBYa1F6TVU1SkdBNDNIX3ZKWTZDNGlXWF9YQWJUalR0UVhvaXFoZjNZNnFfREdpMXluVlJWZHlocFl4TGJSVUFzMFlzdk1vUGpFeTVtanFsaFMxdFg4UHg2amRzZjVZZFU2WGhJVVRHbzlLZEpDeUlucmliT2FOMlpWRFJPMTFMTkpCUElwYjk1OWQ2clpxcHkxYWlEdUNwYVppcnhPOTdabDk5NllsZGxxemFKSW1fQXh1N3VXZVdManRRQzJtaUVYbU5INnIyamdvM0VTUw?oc=5",
+          "id": "sri-lanka-b63d3cbda447",
+          "title": "XPENG showcases AI and robotics innovations as Evolution Auto represents Sri Lanka at Global Summit",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczdoS2pHTjYwOWFTNm5BZEZMSkJyT3RrSFdET25CSFdGY1RwNnowaVFPa0JPSTVySkVJWkdHazRDWWJQRHpjYVUxb3gtMWFPLWVzOWhSdW8yQ2hBTnNaS1BsSWtIeUxJVkgzb3JaU2J2bjk3Q19mVWJOYlFJTW1uTm1IUllObVBTdndEY0NGRGNjX2txQm9MODVZX01hYm1LZlYydXdQSWpEc2RMRGgzMDUwcW9ZdEtmUUhYa1VoLXJXU1BfeTFTZ1g5QnJraEpMT3E2US1FVG9lYlQ1cl9LRW9hZnc?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
-          "source_label": "The Economic Times",
+          "source_label": "Magzter",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 106.83
+          "rank_score": 94.32
         },
         {
-          "id": "sri-lanka-ef7cc37c9ed8",
-          "title": "India vs Sri Lanka 2nd T20I Playing 11 Today Match: Can IND seal another home series win?",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeEJFTXFpYzRNdmJYN2F2cVo3QkxPTTVwUnhBVzEtWjd5Vk1oNkE2OTFZbXBYam16MUxoUmotV0xHN2paN3Ytd1hNTU4tS0RCTHVXLXZaYUhXS0RKZVp3akJlNlZMX25IU2tzYzNGQ3JGWHFpSTFod011VVlrbTlQd2VtUWFITmFTdkNVR2xqQ2lsZW1nOHNva2NZaWpORUtmazN4eEtFU0d0bHVLZUtzT1BCbnVRQdIBvAFBVV95cUxOcHNrSlE0ODFPVWFycE1ZRU1YLXRaQng2RTVNcFRWQ3BlX1JfX2ljbW9sSk11VmtXLXlCS1B4WWtGVDdoVGNmZmpVUnNZRGh1YzlxMktobG5QaDcxT2MwMjF5RzFxTUhFdzB1UExQbjAxMGdtR3FsMWFHRWhBdVZJSWpUeGxPckRka05wZVFGQkpoM1ozR2FtTVNRZjNIaUNNSjc0RnRUdE91UU1CYVUzM0NvZVdZeXVWTDNGOQ?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "The Indian Express",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 102.5
-        },
-        {
-          "id": "sri-lanka-5930b4bf26e2",
-          "title": "Thilan upbeat on new India-SL trade deal",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZnVWSEJLQ3FjS1NjOGNuQ1ZINjdVRUJxbzhYeUc0bm9ERktudDlFZ0Y5X1ZBV1UxVnA2Y0J4U25NMzAtOGFEUVdieFpkb3YySFpoSUJDS1pOYXowOFVocWpLTzIyTjdqYWp4M0Nxb2lTcVJuYkFLU0xsbEVlV1B4NC1iVQ?oc=5",
+          "id": "sri-lanka-8f26a97919d9",
+          "title": "From coastal livelihoods to blue-economy innovation: The rise of Sri Lanka’s seaweed sector",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU2U5ejBSMy1Sb3JsM0pkUUw1ZUxaT2FGdXBSS1Q5Snk2aU1jdVRGcHJGRm9JdE5QZWRCMDRMcnNRdDlLbjhBay1JMGdiemFOMGFSc29yOWhDemZiVnNaT3NGT3lQMnB0SlFpN1Bqb0xWWkpiaEtHcHZZblk5WF9SRFBjek13R1RpeGFseHlETG5TenV5TnlpejB3eVRNLTlkLVJJREhRUENrWjJzQnN2T0lPNW8yZVRGTWxxX2V0ZGNRbkk?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
           "source_label": "Daily FT",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 102.08
+          "rank_score": 93.23
+        },
+        {
+          "id": "sri-lanka-d885867a6680",
+          "title": "Our Elephant in the room - Why we depart after learning",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRC1aTGliTWlSeWlxYm1kN2x5Mkw2c2pQRWRsWFJnQUk4SUszWXNzOHpLWUdRWmsyaklDczA4bzZ6cWZWOU1OcWRkYkYxQWVLeUx0M1pvSmo0dVl0OTh2Q1FTRWQxc2t6UUNiMWFwSkJITXNhd2lCeVRIbFE5SU15b3N3d2NaYjZINDdfOFA2UEVCZw?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "Daily FT",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 92.05
         },
         {
           "id": "sri-lanka-6750d8564908",
@@ -100,18 +155,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "Magzter",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 99.77
-        },
-        {
-          "id": "sri-lanka-7537af61b40b",
-          "title": "Sri Lanka’s digital economy in constrained half-decade (2027-32) | Daily FT - newspaper",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVENjZHJqLVJXOHNnVUxhYnk3Qkg5V3hNUlZ6YnJjVkFlUld4UjBDX1F3aGNuZjlMVlYyNUttdDFPQjJNdDhOMnJ0VDVHVVVHemFTWktSR0ZrTTh2bHRncm9NZ1ptd2lLMU5iUzcyXzRpM1p3RTNycXFYRko1dzF4MVlHNWdVM2VTaVh5U3RJM2VBSlNDa0NqMXdwamlBSU5oTjJGclQwdEtxV0NnWDJr?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Magzter",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 98.27
+          "rank_score": 91.7
         },
         {
           "id": "sri-lanka-1cd6fa6f6d18",
@@ -122,51 +166,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "Daily FT",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 96.67
-        },
-        {
-          "id": "sri-lanka-ad4aa1b7ebfd",
-          "title": "Sri Lanka to get AI data centre through South Korean partnership",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTBJRS02UlI4TTgtNDB2TnJNLUlVRHY3R1hvczBwNk5KMXBveTFZek1uVkg0blJPcWxEanJXQlFfQ0VtNUxMdEN2d0FKcUk1VE1XMERsTjVTUjZBaWZ3WjJBQ0o1WmFWOGhtRWV2RHlHOTRsV2RScFlZOXlNc2FzaXVhbFAtUGR6elpJ?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Island.lk",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 94.0
-        },
-        {
-          "id": "sri-lanka-db27cadae8bc",
-          "title": "Sri Lanka CERT warns of AI-generated festive scams",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXJ4SmVlS0w5WGgwaXF5YjJ5Vzk4ZFFwTW9sRWFyRmtLbDllR1BuNTQ2Mm5udkZTeDJnUnVKNlB0WlR2UXd1TVlOd3plY3BpUGEzNEY4aTdFUWRCQXhzTzRTVzNzbUQ3R21WeHpWNzRzeF93NXI3UmNxa3BCc0tMT013SFpYdWI5YjMyeWxqZw?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Newswire",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 92.86
-        },
-        {
-          "id": "sri-lanka-cf867d71cc32",
-          "title": "Sri Lanka seeks greater Indian investment to achieve $36 billion export target by 2030",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRDBmTE1tb3hzZFVvVTVlS3pKN2Y1RzB4bVR1ZU5ac2RZSUhzUV9yTVVLWWtnS1M1a2tFVUlqQUhPMGY2SmktbGlVcVZ0SUk5enNreGFiMmI1LW1ydnV0eW1qWUkwWmRma3dTellBNExIVkRqNk5zTkk0MTlKdnAwZ0kwZVd2WV90VXhlRzlzWndsVFdNakppYjhEUTNUQWwzV0FXNU5rSGZrNTVUeDZneXg0RnI2NXJ5TmxEYnVkdDJiSmVyTk9qY0RlUGZlSDU1OXRJdnpmaENtMXBSLV9LQ3BrTGJUR0k2UFViR2FwZ1lHOFM3bzdZZVFR0gH_AUFVX3lxTFBPVWZyNjFUa29wTjNnbWVTVUFyV242WmJCWTNwYV9neTZjbjJ2UWNrQUczY0luN19SX0tkMjJpX0M0blZ0Y0hOVHc4bjRKUF9EU0xPVk5RMmhCZGRTZE1WUERiWEVjUmpPY204SHNrWWE0bXVRRm92a2dTVGRBdTNHXzhERVFJLWtIQTB2WGRnWjBuNnEyZzlCR0FPNWdHQ0ZCc09PM0FjQS16RmZpdDdqSDBYNXB4WXprYjJvUXdBV0w4bnAzUnhidGtfWG5hSTFFSU51R2NCM1RhaEQ2NUl5MG16eE50LVRsMktyTy01N1FDVU9SaHFGckw3dGJidw?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "The Economic Times",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 91.57
-        },
-        {
-          "id": "sri-lanka-360f03e17456",
-          "title": "New scorpion species discovered in Sri Lanka after 128 years in its genus",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMEZQRHZSazhxZWIxWlZJYzk4VXA2VVFrbDM1NmwzZHRkWGtBYjdEckwyc0RYTzFxTzV4YTdTNDFCRFM4VWdsaDZnM3ZEOUJiVmpOZGM1SS11d3ZrWnZTZjYwWnpFUUhvbUd2VDZZUGRnampPekJ0UXNGYlp2NGJTV0hvRTFrSkVuRk9EYmZDOXFFcDE5RDBMT0kwN2hsUmlNMXJ0eFNJWGtZQUNMcmc?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Newswire",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 90.54
+          "rank_score": 89.7
         }
       ]
     },
@@ -177,6 +177,54 @@ window.__DISTILL_FEED__ = {
       "description": "Frontier and local LLMs, quantization, inference compilers, multimodal architectures, and machine learning research.",
       "items": [
         {
+          "id": "hn-51054983",
+          "title": "Evil Attractor States in LLMs",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "discussion_url": "https://news.ycombinator.com/item?id=51054983",
+          "discussion_label": "HN (99)",
+          "source_kind": "hn",
+          "source_label": "lesswrong.com",
+          "category_id": "ai-agents",
+          "summary": "",
+          "rank_score": 389.74
+        },
+        {
+          "id": "hn-51050669",
+          "title": "Inference Cooperative",
+          "url": "https://docs.inference.coop/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51050669",
+          "discussion_label": "HN (117)",
+          "source_kind": "hn",
+          "source_label": "docs.inference.coop",
+          "category_id": "ai-agents",
+          "summary": "",
+          "rank_score": 352.1
+        },
+        {
+          "id": "hn-51053272",
+          "title": "I Built a Ruby Compiler",
+          "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51053272",
+          "discussion_label": "HN (75)",
+          "source_kind": "hn",
+          "source_label": "mpov.timmorgan.org",
+          "category_id": "ai-agents",
+          "summary": "",
+          "rank_score": 340.02
+        },
+        {
+          "id": "hn-51055548",
+          "title": "Hardening Neural Networks for Space",
+          "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51055548",
+          "discussion_label": "HN (4)",
+          "source_kind": "hn",
+          "source_label": "bair.berkeley.edu",
+          "category_id": "ai-agents",
+          "summary": "",
+          "rank_score": 248.45
+        },
+        {
           "id": "arxiv-cs-AI-arxiv.org",
           "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
           "url": "https://arxiv.org/abs/arxiv.org",
@@ -186,7 +234,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "arXiv:cs.AI (Kiymet Akdemir et al.)",
           "category_id": "ai-agents",
           "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has...",
-          "rank_score": 133.7
+          "rank_score": 107.36
         }
       ]
     },
@@ -195,14 +243,52 @@ window.__DISTILL_FEED__ = {
       "title": "Signal Processing, RF & Comms",
       "short_title": "DSP & Comms",
       "description": "DSP algorithms, spectral analysis, EEG/biomedical signals, wireless communications, antennas, and electromagnetics.",
-      "items": []
+      "items": [
+        {
+          "id": "hn-51055742",
+          "title": "Thin NbP wires outperform copper in computer chips",
+          "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51055742",
+          "discussion_label": "HN (31)",
+          "source_kind": "hn",
+          "source_label": "asminternational.org",
+          "category_id": "dsp-comms",
+          "summary": "",
+          "rank_score": 327.51
+        },
+        {
+          "id": "hn-51051998",
+          "title": "World's largest telescope dome perform its first half-turn",
+          "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+          "discussion_url": "https://news.ycombinator.com/item?id=51051998",
+          "discussion_label": "HN (39)",
+          "source_kind": "hn",
+          "source_label": "nautil.us",
+          "category_id": "dsp-comms",
+          "summary": "",
+          "rank_score": 301.83
+        }
+      ]
     },
     {
       "id": "embedded-control",
       "title": "Embedded, Silicon & Control",
       "short_title": "Embedded & Control",
       "description": "FPGA/RTL, RISC-V, Edge-AI silicon, microcontrollers, PCB hardware, robotics, control systems, and electrical machines.",
-      "items": []
+      "items": [
+        {
+          "id": "hn-51056331",
+          "title": "In-browser STM32 bare metal Arduino-like IDE",
+          "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51056331",
+          "discussion_label": "HN (2)",
+          "source_kind": "hn",
+          "source_label": "eevblog.com",
+          "category_id": "embedded-control",
+          "summary": "",
+          "rank_score": 249.8
+        }
+      ]
     },
     {
       "id": "systems-pulse",
@@ -211,159 +297,159 @@ window.__DISTILL_FEED__ = {
       "description": "High-signal Hacker News engineering deep-dives, C++/Rust/Python performance, operating systems, and architecture.",
       "items": [
         {
-          "id": "hn-51039205",
-          "title": "Tell HN: Merry Christmas",
-          "url": "https://news.ycombinator.com/item?id=51039205",
+          "id": "hn-51053147",
+          "title": "Ask HN: What fiction books have you been reading in 2026?",
+          "url": "https://news.ycombinator.com/item?id=51053147",
           "discussion_url": "",
-          "discussion_label": "HN (360)",
+          "discussion_label": "HN (491)",
           "source_kind": "hn",
           "source_label": "news.ycombinator.com",
           "category_id": "systems-pulse",
-          "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100...",
-          "rank_score": 419.15
+          "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary...",
+          "rank_score": 429.8
         },
         {
-          "id": "hn-51036098",
-          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51036098",
-          "discussion_label": "HN (1056)",
+          "id": "hn-51054158",
+          "title": "End of an Era",
+          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+          "discussion_url": "https://news.ycombinator.com/item?id=51054158",
+          "discussion_label": "HN (186)",
           "source_kind": "hn",
-          "source_label": "reuters.com",
-          "category_id": "systems-pulse",
-          "summary": "thefirewall.eu",
-          "rank_score": 407.81
-        },
-        {
-          "id": "hn-51036170",
-          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "discussion_url": "https://news.ycombinator.com/item?id=51036170",
-          "discussion_label": "HN (708)",
-          "source_kind": "hn",
-          "source_label": "vectorwire.ai",
+          "source_label": "highcaffeinecontent.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 404.77
+          "rank_score": 397.36
         },
         {
-          "id": "hn-51041924",
-          "title": "Backdoor in upstream anacron since Dec 2025",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-          "discussion_url": "https://news.ycombinator.com/item?id=51041924",
-          "discussion_label": "HN (117)",
+          "id": "hn-51050196",
+          "title": "Found a backdoor on my NixOS laptop",
+          "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+          "discussion_url": "https://news.ycombinator.com/item?id=51050196",
+          "discussion_label": "HN (443)",
           "source_kind": "hn",
-          "source_label": "openwall.com",
+          "source_label": "discourse.nixos.org",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 393.67
+          "rank_score": 396.05
         },
         {
-          "id": "hn-51043296",
-          "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-          "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51043296",
-          "discussion_label": "HN (69)",
+          "id": "hn-51053188",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "discussion_url": "https://news.ycombinator.com/item?id=51053188",
+          "discussion_label": "HN (174)",
           "source_kind": "hn",
-          "source_label": "rewirenewsgroup.com",
+          "source_label": "twitter.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 382.82
+          "rank_score": 391.4
         },
         {
-          "id": "hn-51039008",
-          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51039008",
-          "discussion_label": "HN (214)",
+          "id": "hn-51057482",
+          "title": "Goodbye, Indie Hacking",
+          "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51057482",
+          "discussion_label": "HN (19)",
           "source_kind": "hn",
-          "source_label": "jeffgeerling.com",
+          "source_label": "coryzue.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 375.47
+          "rank_score": 381.13
         },
         {
-          "id": "hn-51043148",
-          "title": "A full 0-click AirDrop chain from a TLS bug",
-          "url": "https://calif.io/research/airdrop",
-          "discussion_url": "https://news.ycombinator.com/item?id=51043148",
-          "discussion_label": "HN (69)",
+          "id": "hn-51049398",
+          "title": "The Grug Brained Developer (2022)",
+          "url": "https://grugbrain.dev/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51049398",
+          "discussion_label": "HN (198)",
           "source_kind": "hn",
-          "source_label": "calif.io",
+          "source_label": "grugbrain.dev",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 375.1
+          "rank_score": 370.01
         },
         {
-          "id": "hn-51045551",
-          "title": "Zerotier Data Security Incident",
-          "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-          "discussion_url": "https://news.ycombinator.com/item?id=51045551",
-          "discussion_label": "HN (27)",
+          "id": "hn-51053511",
+          "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+          "url": "https://github.com/daedlock/hyperbox",
+          "discussion_url": "https://news.ycombinator.com/item?id=51053511",
+          "discussion_label": "HN (80)",
           "source_kind": "hn",
-          "source_label": "status.zerotier.com",
+          "source_label": "github.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 363.73
+          "rank_score": 351.31
         },
         {
-          "id": "hn-51045612",
-          "title": "What's New in Ruby 4.1",
-          "url": "https://nithinbekal.com/posts/ruby-4-1/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51045612",
-          "discussion_label": "HN (13)",
+          "id": "hn-51055724",
+          "title": "Dolphin Progress Release 2612",
+          "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51055724",
+          "discussion_label": "HN (18)",
           "source_kind": "hn",
-          "source_label": "nithinbekal.com",
+          "source_label": "dolphin-emu.org",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 362.44
+          "rank_score": 338.65
         },
         {
-          "id": "hn-51040075",
-          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-          "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-          "discussion_url": "https://news.ycombinator.com/item?id=51040075",
-          "discussion_label": "HN (108)",
+          "id": "hn-51052301",
+          "title": "Challenging projects every programmer should try (2019)",
+          "url": "https://austinhenley.com/blog/challengingprojects.html",
+          "discussion_url": "https://news.ycombinator.com/item?id=51052301",
+          "discussion_label": "HN (82)",
           "source_kind": "hn",
-          "source_label": "nsarchive.gwu.edu",
+          "source_label": "austinhenley.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 345.54
+          "rank_score": 337.54
         },
         {
-          "id": "hn-51027595",
-          "title": "Open-source AI backers are organizing for a Washington fight",
-          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-          "discussion_url": "https://news.ycombinator.com/item?id=51027595",
-          "discussion_label": "HN (454)",
+          "id": "hn-51054657",
+          "title": "150 Years of the Telephone",
+          "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+          "discussion_url": "https://news.ycombinator.com/item?id=51054657",
+          "discussion_label": "HN (23)",
           "source_kind": "hn",
-          "source_label": "semafor.com",
+          "source_label": "spectrum.ieee.org",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 332.64
+          "rank_score": 315.03
         },
         {
-          "id": "hn-51041097",
-          "title": "An Ode to Header Files (2025)",
-          "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-          "discussion_url": "https://news.ycombinator.com/item?id=51041097",
-          "discussion_label": "HN (90)",
+          "id": "hn-51052363",
+          "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+          "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51052363",
+          "discussion_label": "HN (15)",
           "source_kind": "hn",
-          "source_label": "blog.reverberate.org",
+          "source_label": "washingtonpost.com",
+          "category_id": "systems-pulse",
+          "summary": "space.com",
+          "rank_score": 307.08
+        },
+        {
+          "id": "hn-51049698",
+          "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+          "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=51049698",
+          "discussion_label": "HN (55)",
+          "source_kind": "hn",
+          "source_label": "github.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 331.95
+          "rank_score": 299.92
         }
       ]
     }
   ],
   "errors": [
-    "r/electronics (blocked=True): HTTP Error 500: Internal Server Error",
     "r/DSP (blocked=True): HTTP Error 500: Internal Server Error",
-    "r/MachineLearning (blocked=True): HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently",
+    "r/electronics (blocked=True): HTTP Error 500: Internal Server Error",
+    "r/RTLSDR (blocked=True): HTTP Error 500: Internal Server Error",
     "r/FPGA (blocked=True): HTTP Error 500: Internal Server Error",
     "r/LocalLLaMA (blocked=True): HTTP Error 500: Internal Server Error",
-    "r/RTLSDR (blocked=True): HTTP Error 500: Internal Server Error",
+    "r/MachineLearning (blocked=True): HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently",
     "r/ControlTheory (blocked=True): HTTP Error 500: Internal Server Error"
   ],
   "cache_hit": false
