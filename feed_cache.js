@@ -2,11 +2,11 @@
 window.__DISTILL_FEED__ = {
   "site_title": "Distill",
   "site_subtitle": "Personal technical, research, and Sri Lanka ecosystem reader",
-  "fetched_at_iso": "2026-12-26T11:21:40.663375+05:30",
-  "fetched_at_slst": "2026-12-26 11:21:40 SLST",
-  "fetch_duration_seconds": 8.59,
+  "fetched_at_iso": "2026-12-27T11:12:53.302486+05:30",
+  "fetched_at_slst": "2026-12-27 11:12:53 SLST",
+  "fetch_duration_seconds": 8.81,
   "wire_kb": 197.5,
-  "total_items": 34,
+  "total_items": 29,
   "categories": [
     {
       "id": "sri-lanka",
@@ -14,6 +14,17 @@ window.__DISTILL_FEED__ = {
       "short_title": "Sri Lanka",
       "description": "Local engineering companies (WSO2, Sysco LABS, LSEG, Zone24x7, Vega, CodeGen), digital economy policy, TRCSL, PUCSL/CEB energy grid, and R&D.",
       "items": [
+        {
+          "id": "sri-lanka-f1a2816fb349",
+          "title": "India, Sri Lanka Set to Deepen Digital Partnership in AI, UPI and Public Services",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYUJFdnhLUUttN1ZOSS04bEdEa1FXakdaU1czbUNROFlrMHdiSHVjOWRUUDVWX2U0Y2RDMVBycW9iOHJiNFZPd2hELVY5LW4xb21qM2s1OXgwNzRsMUtyUVI4eDcwOUlyYmZ3VFc4aFVRN0lBcm1XMmJRUTFuU2dPNXgxRjBCdS1lU1NjLVRkdE1jMXZHWXZYUGJqX0xPQ0JKY2hZTHRBQ1k?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "DD News",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 132.52
+        },
         {
           "id": "sri-lanka-ec457b92b70c",
           "title": "India and Sri Lanka resume ETCA trade talks stalled since 2024",
@@ -23,7 +34,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "Decode Civils",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 147.5
+          "rank_score": 107.16
         },
         {
           "id": "sri-lanka-c8263fed59a4",
@@ -34,7 +45,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "Britannica",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 137.73
+          "rank_score": 107.13
         },
         {
           "id": "sri-lanka-91adcf83240b",
@@ -45,7 +56,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "Britannica",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 135.23
+          "rank_score": 103.63
         },
         {
           "id": "sri-lanka-4528cdce96d6",
@@ -56,7 +67,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "Britannica",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 134.73
+          "rank_score": 101.13
         },
         {
           "id": "sri-lanka-89e1bec73480",
@@ -67,7 +78,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "Britannica",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 133.73
+          "rank_score": 100.63
         },
         {
           "id": "sri-lanka-033d97a2d831",
@@ -78,7 +89,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "Sri Lanka",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 111.5
+          "rank_score": 94.62
         },
         {
           "id": "sri-lanka-7e9f9574a3d6",
@@ -89,18 +100,18 @@ window.__DISTILL_FEED__ = {
           "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 101.3
+          "rank_score": 90.57
         },
         {
-          "id": "sri-lanka-a8933957c76e",
-          "title": "Why did Kishan not come out to the field during India vs Sri Lanka 2nd innings",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0d4MFRBWW80QTZaNWstUDIybkEyZmtjWlRwbTN5ZkFTNDhlZEh6WVBQYllpU00xS2xnNkZqS3g5TjJVRm90ZEN0d0cwaXBZdDJyZTFkbVU1QUZ6bk9OQi1oS2liUHkwMkY2aUV3eWk0c2REcklvWFZUZEtCRjNTbjQ1Q0lOeDBwMDMyYlRLc2ZOTHpCX0pxbXdHQnVnMUthMURNeFJrSi1UX3ZCaFlHc1RXaHPSAbsBQVVfeXFMTkFpMlhVcGRGSHpQcjF0WDNFNndfcnFKazdxTk9ld3ZFVXlXV2dZYVJZLWVtQ0ZUcENKSzAzQjBlTzJ6eEJfQmRxWXZZZWx6TUU4eDJ1ZFFvRWZOREFxV2wxLXpuTGxsQmhKYkpEWEdsbU9zU1BsdnMzVU1ieWNfTFBLazJjZWx3ZXlGaTVhNWZnbThCWERhbnJvcE9zYVl5REtiRFFlVFVvdUxIc1c2R25xbEkxN3VfMWNYQQ?oc=5",
+          "id": "sri-lanka-078260fd08c3",
+          "title": "Vietjet to add 14 aircraft in two weeks, expand Asian routes",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWMxV0JCZ2dVOGNyZHRITWlvQ1h4dU9vOElyRFZDTVVXQmhuZkIwZ2EwTHQxejN1aWtkTEZHcmJmRHB6QmRncHZrN20zSEpvcXg4SlZfY2ZsM2lRTzYxQTQ5eU94cnA4ZHBydGt2TTloSlk2ZVZ6cThmSGNWbXBGRG1YRU56aXVSSXNGNDVCbm5QMEpiTHc?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
-          "source_label": "The Indian Express",
+          "source_label": "EconomyNext",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 99.26
+          "rank_score": 89.09
         },
         {
           "id": "sri-lanka-35089bb3fdec",
@@ -111,7 +122,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "Ceylon Daily News",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 96.08
+          "rank_score": 88.48
         },
         {
           "id": "sri-lanka-b63d3cbda447",
@@ -122,7 +133,18 @@ window.__DISTILL_FEED__ = {
           "source_label": "Magzter",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 94.32
+          "rank_score": 88.25
+        },
+        {
+          "id": "sri-lanka-a8933957c76e",
+          "title": "Why did Kishan not come out to the field during India vs Sri Lanka 2nd innings",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0d4MFRBWW80QTZaNWstUDIybkEyZmtjWlRwbTN5ZkFTNDhlZEh6WVBQYllpU00xS2xnNkZqS3g5TjJVRm90ZEN0d0cwaXBZdDJyZTFkbVU1QUZ6bk9OQi1oS2liUHkwMkY2aUV3eWk0c2REcklvWFZUZEtCRjNTbjQ1Q0lOeDBwMDMyYlRLc2ZOTHpCX0pxbXdHQnVnMUthMURNeFJrSi1UX3ZCaFlHc1RXaHPSAbsBQVVfeXFMTkFpMlhVcGRGSHpQcjF0WDNFNndfcnFKazdxTk9ld3ZFVXlXV2dZYVJZLWVtQ0ZUcENKSzAzQjBlTzJ6eEJfQmRxWXZZZWx6TUU4eDJ1ZFFvRWZOREFxV2wxLXpuTGxsQmhKYkpEWEdsbU9zU1BsdnMzVU1ieWNfTFBLazJjZWx3ZXlGaTVhNWZnbThCWERhbnJvcE9zYVl5REtiRFFlVFVvdUxIc1c2R25xbEkxN3VfMWNYQQ?oc=5",
+          "discussion_url": "",
+          "source_kind": "gnews",
+          "source_label": "The Indian Express",
+          "category_id": "sri-lanka",
+          "summary": "",
+          "rank_score": 88.02
         },
         {
           "id": "sri-lanka-8f26a97919d9",
@@ -133,40 +155,18 @@ window.__DISTILL_FEED__ = {
           "source_label": "Daily FT",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 93.23
+          "rank_score": 86.42
         },
         {
-          "id": "sri-lanka-d885867a6680",
-          "title": "Our Elephant in the room - Why we depart after learning",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRC1aTGliTWlSeWlxYm1kN2x5Mkw2c2pQRWRsWFJnQUk4SUszWXNzOHpLWUdRWmsyaklDczA4bzZ6cWZWOU1OcWRkYkYxQWVLeUx0M1pvSmo0dVl0OTh2Q1FTRWQxc2t6UUNiMWFwSkJITXNhd2lCeVRIbFE5SU15b3N3d2NaYjZINDdfOFA2UEVCZw?oc=5",
+          "id": "sri-lanka-3d519e33a3bd",
+          "title": "Sri Lanka denies fresh India talks on proposed Palk Strait bridge, says topic shelved since 2024",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcGxiMTdhSThEMzlSTmJJS3A3VXpFZDNOYy1rLTRDR0pMSkhxb0xDSG1MdDZGYXc5bUkxT1dHcF9aSjhramRtb2t3MFJMTE9MZm44R0plc3p6SVNMdFlvTkFUaDVzM29ZUlBoa0hJX0RleWdpSmt4emZZNV92UUJmeUhNUDRtNHhCS3BxbXV4ZWNTb3NsV1p2SV9rVk1zWEdTbkg2ZkpzaTIzRDk2WGhNcmRPX0VpdElyNTR6cGFqR1pXWUZTVVkzVFhOaFdCMVY2MEtaTmJIS1VGUVlkaWo3bS1fcnBMeDYzS3YxZGktMnNjZ9IB9wFBVV95cUxOV2FHc0xxcGxOTDVxVUVFcURvLV9HZzJWcEhWM09LZGNYMm9ENzI5SGtETGJaQTlTNTJVV2t2UFYzX0F2TUNWSWdmd1dVdnpfWVlPUDZIMUxCcm5pal9SZ3ZGeEdVcDk3cl80UjhsYW5PVGloR01nQUczYUd4ZmI1RGl5SkFFM0xFSTk3T2xmX0tmdm9zVi1oOXFhSXRnTmduMDRnQzdCbkhkM1k3ajBJNnFabVlTZ1FLUnVwOHU2bUQ5bS1velFzZm5Hcl91TUpkWkR0Qm9oenRvemhaY3RTTEVkRUtsWEhNdXIwYUN0VXpma2pKRU5V?oc=5",
           "discussion_url": "",
           "source_kind": "gnews",
-          "source_label": "Daily FT",
+          "source_label": "The Economic Times",
           "category_id": "sri-lanka",
           "summary": "",
-          "rank_score": 92.05
-        },
-        {
-          "id": "sri-lanka-6750d8564908",
-          "title": "Can BESS and pumped storage hydropower solve Sri Lanka’s renewable energy curtailment? | Daily FT - newspaper",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTl9DRk9fQjZHajZfS0F2a2hfbE52WjA1d1I5ZEZ1MGJTejRDVmlCY0c3NU9yYzZZV29jSDVtMDRaSjFpTm9TcHVkRU1xOHpwZnQ2emthb1V4Y21IQmgwaG9kSFJTTE9lcDZHOGllNjZ3dzEwNXg5cVpoMWxEWHZfNm1oTEV5cjNpcmJIemRxeGxBUVhlOUdSWUJ0U2kwalQ1UFk0RmFrZzFsdndZMUFoeGV5UHZnMWtfZnc1bF9rQ1NYM1FweE9meGwxV1oyak9V?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Magzter",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 91.7
-        },
-        {
-          "id": "sri-lanka-1cd6fa6f6d18",
-          "title": "Sri Lanka’s digital economy in constrained half-decade (2027-32)",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNmJtY3E0VE5ndW5CcVpFSW1pNzRLbVNEUHdtTmVIZzlFdEhNMjR2c0tmOXNSRHlpbjF6VlYtMGtYQl9UbnpyQmFYeGc3U1lNSWJkMWNVRG5WMDAzUVVWdW9kQmlCb0p1bk1PSlF5TmNPTGxWaDBfQmRLLTFZWVpMRUx5b3hZX3ZiSUJhMk1tTnNuZVpTaWJ3bzRJNHQ?oc=5",
-          "discussion_url": "",
-          "source_kind": "gnews",
-          "source_label": "Daily FT",
-          "category_id": "sri-lanka",
-          "summary": "",
-          "rank_score": 89.7
+          "rank_score": 86.01
         }
       ]
     },
@@ -177,52 +177,16 @@ window.__DISTILL_FEED__ = {
       "description": "Frontier and local LLMs, quantization, inference compilers, multimodal architectures, and machine learning research.",
       "items": [
         {
-          "id": "hn-51054983",
-          "title": "Evil Attractor States in LLMs",
-          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-          "discussion_url": "https://news.ycombinator.com/item?id=51054983",
-          "discussion_label": "HN (99)",
+          "id": "hn-51066798",
+          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+          "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+          "discussion_url": "https://news.ycombinator.com/item?id=51066798",
+          "discussion_label": "HN (34)",
           "source_kind": "hn",
           "source_label": "lesswrong.com",
           "category_id": "ai-agents",
           "summary": "",
-          "rank_score": 389.74
-        },
-        {
-          "id": "hn-51050669",
-          "title": "Inference Cooperative",
-          "url": "https://docs.inference.coop/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51050669",
-          "discussion_label": "HN (117)",
-          "source_kind": "hn",
-          "source_label": "docs.inference.coop",
-          "category_id": "ai-agents",
-          "summary": "",
-          "rank_score": 352.1
-        },
-        {
-          "id": "hn-51053272",
-          "title": "I Built a Ruby Compiler",
-          "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51053272",
-          "discussion_label": "HN (75)",
-          "source_kind": "hn",
-          "source_label": "mpov.timmorgan.org",
-          "category_id": "ai-agents",
-          "summary": "",
-          "rank_score": 340.02
-        },
-        {
-          "id": "hn-51055548",
-          "title": "Hardening Neural Networks for Space",
-          "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51055548",
-          "discussion_label": "HN (4)",
-          "source_kind": "hn",
-          "source_label": "bair.berkeley.edu",
-          "category_id": "ai-agents",
-          "summary": "",
-          "rank_score": 248.45
+          "rank_score": 338.15
         },
         {
           "id": "arxiv-cs-AI-arxiv.org",
@@ -234,7 +198,7 @@ window.__DISTILL_FEED__ = {
           "source_label": "arXiv:cs.AI (Kiymet Akdemir et al.)",
           "category_id": "ai-agents",
           "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has...",
-          "rank_score": 107.36
+          "rank_score": 95.93
         }
       ]
     },
@@ -243,32 +207,7 @@ window.__DISTILL_FEED__ = {
       "title": "Signal Processing, RF & Comms",
       "short_title": "DSP & Comms",
       "description": "DSP algorithms, spectral analysis, EEG/biomedical signals, wireless communications, antennas, and electromagnetics.",
-      "items": [
-        {
-          "id": "hn-51055742",
-          "title": "Thin NbP wires outperform copper in computer chips",
-          "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51055742",
-          "discussion_label": "HN (31)",
-          "source_kind": "hn",
-          "source_label": "asminternational.org",
-          "category_id": "dsp-comms",
-          "summary": "",
-          "rank_score": 327.51
-        },
-        {
-          "id": "hn-51051998",
-          "title": "World's largest telescope dome perform its first half-turn",
-          "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-          "discussion_url": "https://news.ycombinator.com/item?id=51051998",
-          "discussion_label": "HN (39)",
-          "source_kind": "hn",
-          "source_label": "nautil.us",
-          "category_id": "dsp-comms",
-          "summary": "",
-          "rank_score": 301.83
-        }
-      ]
+      "items": []
     },
     {
       "id": "embedded-control",
@@ -277,16 +216,16 @@ window.__DISTILL_FEED__ = {
       "description": "FPGA/RTL, RISC-V, Edge-AI silicon, microcontrollers, PCB hardware, robotics, control systems, and electrical machines.",
       "items": [
         {
-          "id": "hn-51056331",
-          "title": "In-browser STM32 bare metal Arduino-like IDE",
-          "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51056331",
-          "discussion_label": "HN (2)",
+          "id": "hn-51069573",
+          "title": "Show HN: An ESP32 Car Gauge",
+          "url": "https://github.com/zhengnanli/round-gauge",
+          "discussion_url": "https://news.ycombinator.com/item?id=51069573",
+          "discussion_label": "HN (12)",
           "source_kind": "hn",
-          "source_label": "eevblog.com",
+          "source_label": "github.com",
           "category_id": "embedded-control",
           "summary": "",
-          "rank_score": 249.8
+          "rank_score": 315.27
         }
       ]
     },
@@ -297,159 +236,159 @@ window.__DISTILL_FEED__ = {
       "description": "High-signal Hacker News engineering deep-dives, C++/Rust/Python performance, operating systems, and architecture.",
       "items": [
         {
-          "id": "hn-51053147",
-          "title": "Ask HN: What fiction books have you been reading in 2026?",
-          "url": "https://news.ycombinator.com/item?id=51053147",
+          "id": "hn-51061881",
+          "title": "Tell HN: Everyone is building something and no one is using anything",
+          "url": "https://news.ycombinator.com/item?id=51061881",
           "discussion_url": "",
-          "discussion_label": "HN (491)",
+          "discussion_label": "HN (1081)",
           "source_kind": "hn",
           "source_label": "news.ycombinator.com",
           "category_id": "systems-pulse",
-          "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary...",
-          "rank_score": 429.8
+          "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person...",
+          "rank_score": 451.35
         },
         {
-          "id": "hn-51054158",
-          "title": "End of an Era",
-          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-          "discussion_url": "https://news.ycombinator.com/item?id=51054158",
-          "discussion_label": "HN (186)",
+          "id": "hn-51062875",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "discussion_url": "https://news.ycombinator.com/item?id=51062875",
+          "discussion_label": "HN (371)",
           "source_kind": "hn",
-          "source_label": "highcaffeinecontent.com",
+          "source_label": "epoch.ai",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 397.36
+          "rank_score": 416.96
         },
         {
-          "id": "hn-51050196",
-          "title": "Found a backdoor on my NixOS laptop",
-          "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-          "discussion_url": "https://news.ycombinator.com/item?id=51050196",
-          "discussion_label": "HN (443)",
+          "id": "hn-51061657",
+          "title": "The bitter lesson of biology: Compute doesn’t always win",
+          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+          "discussion_url": "https://news.ycombinator.com/item?id=51061657",
+          "discussion_label": "HN (356)",
           "source_kind": "hn",
-          "source_label": "discourse.nixos.org",
+          "source_label": "aaronfeller.substack.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 396.05
+          "rank_score": 378.23
         },
         {
-          "id": "hn-51053188",
-          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-          "discussion_url": "https://news.ycombinator.com/item?id=51053188",
-          "discussion_label": "HN (174)",
+          "id": "hn-51066416",
+          "title": "UK Pirate Radio - Archive of British pirate radio stations",
+          "url": "https://ukpirateradio.co.uk/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51066416",
+          "discussion_label": "HN (43)",
           "source_kind": "hn",
-          "source_label": "twitter.com",
+          "source_label": "ukpirateradio.co.uk",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 391.4
+          "rank_score": 343.62
         },
         {
-          "id": "hn-51057482",
-          "title": "Goodbye, Indie Hacking",
-          "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51057482",
-          "discussion_label": "HN (19)",
+          "id": "hn-51063954",
+          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+          "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+          "discussion_url": "https://news.ycombinator.com/item?id=51063954",
+          "discussion_label": "HN (79)",
           "source_kind": "hn",
-          "source_label": "coryzue.com",
+          "source_label": "stepsecurity.io",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 381.13
+          "rank_score": 333.19
         },
         {
-          "id": "hn-51049398",
-          "title": "The Grug Brained Developer (2022)",
-          "url": "https://grugbrain.dev/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51049398",
-          "discussion_label": "HN (198)",
-          "source_kind": "hn",
-          "source_label": "grugbrain.dev",
-          "category_id": "systems-pulse",
-          "summary": "",
-          "rank_score": 370.01
-        },
-        {
-          "id": "hn-51053511",
-          "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-          "url": "https://github.com/daedlock/hyperbox",
-          "discussion_url": "https://news.ycombinator.com/item?id=51053511",
-          "discussion_label": "HN (80)",
+          "id": "hn-51069516",
+          "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+          "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+          "discussion_url": "https://news.ycombinator.com/item?id=51069516",
+          "discussion_label": "HN (9)",
           "source_kind": "hn",
           "source_label": "github.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 351.31
+          "rank_score": 314.56
         },
         {
-          "id": "hn-51055724",
-          "title": "Dolphin Progress Release 2612",
-          "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51055724",
-          "discussion_label": "HN (18)",
+          "id": "hn-51065904",
+          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+          "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51065904",
+          "discussion_label": "HN (7)",
           "source_kind": "hn",
-          "source_label": "dolphin-emu.org",
+          "source_label": "media.mit.edu",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 338.65
+          "rank_score": 307.95
         },
         {
-          "id": "hn-51052301",
-          "title": "Challenging projects every programmer should try (2019)",
-          "url": "https://austinhenley.com/blog/challengingprojects.html",
-          "discussion_url": "https://news.ycombinator.com/item?id=51052301",
-          "discussion_label": "HN (82)",
+          "id": "hn-51068052",
+          "title": "The Art of the Holzhausen",
+          "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+          "discussion_url": "https://news.ycombinator.com/item?id=51068052",
+          "discussion_label": "HN (10)",
           "source_kind": "hn",
-          "source_label": "austinhenley.com",
+          "source_label": "slate.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 337.54
+          "rank_score": 286.45
         },
         {
-          "id": "hn-51054657",
-          "title": "150 Years of the Telephone",
-          "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-          "discussion_url": "https://news.ycombinator.com/item?id=51054657",
-          "discussion_label": "HN (23)",
+          "id": "hn-51057952",
+          "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+          "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51057952",
+          "discussion_label": "HN (51)",
           "source_kind": "hn",
-          "source_label": "spectrum.ieee.org",
+          "source_label": "archaeologymag.com",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 315.03
+          "rank_score": 276.1
         },
         {
-          "id": "hn-51052363",
-          "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-          "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-          "discussion_url": "https://news.ycombinator.com/item?id=51052363",
-          "discussion_label": "HN (15)",
+          "id": "hn-51055663",
+          "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+          "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+          "discussion_url": "https://news.ycombinator.com/item?id=51055663",
+          "discussion_label": "HN (72)",
           "source_kind": "hn",
-          "source_label": "washingtonpost.com",
-          "category_id": "systems-pulse",
-          "summary": "space.com",
-          "rank_score": 307.08
-        },
-        {
-          "id": "hn-51049698",
-          "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-          "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-          "discussion_url": "https://news.ycombinator.com/item?id=51049698",
-          "discussion_label": "HN (55)",
-          "source_kind": "hn",
-          "source_label": "github.com",
+          "source_label": "michiganmedicine.org",
           "category_id": "systems-pulse",
           "summary": "",
-          "rank_score": 299.92
+          "rank_score": 275.78
+        },
+        {
+          "id": "hn-51053815",
+          "title": "Roughly Here: Finds where you are from network delay alone",
+          "url": "https://roughlyhere.com/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51053815",
+          "discussion_label": "HN (110)",
+          "source_kind": "hn",
+          "source_label": "roughlyhere.com",
+          "category_id": "systems-pulse",
+          "summary": "",
+          "rank_score": 270.23
+        },
+        {
+          "id": "hn-51070142",
+          "title": "Dither is a programming language for creative coding",
+          "url": "https://dither-lang.netlify.app/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51070142",
+          "discussion_label": "HN (2)",
+          "source_kind": "hn",
+          "source_label": "dither-lang.netlify.app",
+          "category_id": "systems-pulse",
+          "summary": "",
+          "rank_score": 269.56
         }
       ]
     }
   ],
   "errors": [
-    "r/DSP (blocked=True): HTTP Error 500: Internal Server Error",
-    "r/electronics (blocked=True): HTTP Error 500: Internal Server Error",
     "r/RTLSDR (blocked=True): HTTP Error 500: Internal Server Error",
-    "r/FPGA (blocked=True): HTTP Error 500: Internal Server Error",
+    "r/electronics (blocked=True): HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently",
     "r/LocalLLaMA (blocked=True): HTTP Error 500: Internal Server Error",
-    "r/MachineLearning (blocked=True): HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently",
+    "r/MachineLearning (blocked=True): HTTP Error 500: Internal Server Error",
+    "r/DSP (blocked=True): HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently",
+    "r/FPGA (blocked=True): HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently",
     "r/ControlTheory (blocked=True): HTTP Error 500: Internal Server Error"
   ],
   "cache_hit": false
